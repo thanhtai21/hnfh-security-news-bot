@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-11-29T11:06:41.304203+07:00",
+  "last_run": "2026-11-29T15:06:55.914767+07:00",
   "daily_posts": {
     "2026-10-31": 3,
     "2026-11-01": 3,
@@ -31,7 +31,7 @@
     "2026-11-26": 2,
     "2026-11-27": 2,
     "2026-11-28": 2,
-    "2026-11-29": 1
+    "2026-11-29": 2
   },
   "daily_hot_posts": {
     "2026-11-01": 1,
@@ -1622,6 +1622,19 @@
       "keys": [
         "bybit"
       ]
+    },
+    {
+      "title": "Tin tặc tấn công nền tảng điện toán đám mây quan trọng của Không quân Mỹ",
+      "link": "https://www.vietnam.vn/tin-tac-tan-cong-nen-tang-dien-toan-dam-may-quan-trong-cua-khong-quan-my",
+      "source": "GNews VN Tan cong mang",
+      "score": 55,
+      "fingerprint": "32a85aeccd70fd50",
+      "day": "2026-11-29",
+      "posted_at": "2026-11-29T15:06:55.914165+07:00",
+      "kind": "normal",
+      "keys": [
+        "vietnam"
+      ]
     }
   ],
   "ai_rejected": [
@@ -1811,6 +1824,55 @@
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSjdGWVY4d3ZMLXI1UDM5U0ptUmo4WHVwT2VkRkhhNTRtc0RsY0NnYjVfNUVsaUVKeWUycDZpNmNwUmFhcGduU3ZLZ3JVRWxmQWFZcGMtdE1WZmFtaXpSWGpuSHJVVU1JVGZSc29rZ0NNVHM3RkF6UHN1eklROGNITGNCR2tENDd5X09wNzVEdGp5aHEyQUgzSjhR?oc=5",
       "fingerprint": "744df2337bad8c28",
       "rejected_at": "2026-11-29T11:06:41.304157+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTGZ4OHlWeUtYV0M4VjRKQk1haVAyVFluQ1BMOTl3dlpOWUhIM1hoTS1BV2xLOGpxMlY5MWgzRzhtb2RjVjJuTHlxQ1VUY3RFbU03UlRXZmd0bmR2cjFkWVJUdDRabk5mYXpfclI0X3ppakdCR3JNeGJQRWpKT280MjVVWFdiSnpo?oc=5",
+      "fingerprint": "19f4c04db7f0c46e",
+      "rejected_at": "2026-11-29T15:06:55.914350+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1OMzBqajRLVy1jazFNUm93VGMtcERGRGJmWktlbmptU25oNEs2MTVicnB5TFJSU3BWYWVZ?oc=5",
+      "fingerprint": "d68f9663a6e6138f",
+      "rejected_at": "2026-11-29T15:06:55.914424+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1Z3lVOGo5anlIZkVhWFBFLTlMTlNXZ2FjeGRGVUZEV1dsQTRKNXhackF4U2kzRGFSM2dqTmZud2ZqUzdvT04yd1JiNk50SENLLVlsSGRWaXJTT0NsMGJpMDFua3pSbjDSAWdBVV95cUxQNWd5VThqOWp5SGZFYVhQRS05TE5TV2dhY3hkRlVGRFdXbEE0SjV4WnJBeFNpM0RhUjNnak5mbndmalM3b09OMndSYjZOdEhDSy1ZbEhkVmlyU09DbDBiaTAxbmt6Um4w?oc=5",
+      "fingerprint": "a01551104368d209",
+      "rejected_at": "2026-11-29T15:06:55.914480+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSGxURTlDeHJoLTNocjc3c1pLOUNESDZ5SDUzSGU3WnF4ZVBseW5KU19zZjJ6MHlNR0hzZkR6SFhjN1l6MktmaGJVbl96czNPZks5SERuZmlzNGNUTHZOVlFCNTRuQXo3Q21Zc2hGUzFtT3pzRnpmRHFOYmFjaFFtSFFuUFdXbkpTcGpmSUNsckJXNzQ2SE40WUN3?oc=5",
+      "fingerprint": "e4d655c263f9a782",
+      "rejected_at": "2026-11-29T15:06:55.914530+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbi04eGFrdV9sTUVZTDBvaWVUbVFVZDVHTDJ6Qm5Yb0ZxSE1jbnF2YlhxdWxTUlJZOTlXYUJyazZTOUpxUXhVRWlOY2c3eE5jRHJFaWt4SUpjNHJ2Y09hbHVQN3hxYkUzMzhMalh5UmZxdmJLMGxZRS1HejM5ZHcwUDNYLUVROVZ2VmU2bktaT19VanFmUks3c2h4bmluODdVVzN3?oc=5",
+      "fingerprint": "fdaba903551a395a",
+      "rejected_at": "2026-11-29T15:06:55.914578+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSXVHMDRkZEJwMVpHTmNfRE5RVVppTFcxWnNZVWxJOGFKS3BEV1JBZTVmOEhMNmZhZE5WSVkzWmdNbnpkakx0d1U5UXpzRVFNMjBTNXVGOVd0ZmlYUklkQVRwbXJLUXdQZ3VnYVM3YXBUd3JlNkR0MnVJYnFjUkhwYzJwZUNEU2YwVmdhQUtUZG9OZXFIZWx4S21IV3pCMWJNR0w5X3hMTmR1V3hESmRNeEx2b2E0cEdwR0NheksxblI4d2xP?oc=5",
+      "fingerprint": "7827778f907bf68b",
+      "rejected_at": "2026-11-29T15:06:55.914625+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQclAta2FFTXpPeVR4MXdkMm9zdXJCMVR5bjBLLUZ3amk0TmJaU1Rhb0sxc05MMGozS253Vmg4NlVlVnpzbk13bDEzbnR5UlltOVM2RDVOZlAyY19DcHFuSjBtdTNKcHhhcjU1SzA0WFM1VW0wSEh3RVFJRFpUUm9aS0l3eEZqWFJyOW0yZ0w4R2Uyel8xekZ4dlNZcGM3TlU3TmxZeVJ4cXpzeGJidUQtUTVsQzk?oc=5",
+      "fingerprint": "09d8f5c520b7ccd2",
+      "rejected_at": "2026-11-29T15:06:55.914675+07:00",
       "scope": "all",
       "ttl_hours": 36
     }
