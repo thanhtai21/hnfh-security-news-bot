@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-11-30T21:06:01.446640+07:00",
+  "last_run": "2026-12-01T01:05:59.798789+07:00",
   "daily_posts": {
     "2026-11-01": 3,
     "2026-11-02": 1,
@@ -1683,62 +1683,6 @@
   ],
   "ai_rejected": [
     {
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYWEwLThWUE1jWjNyQUtLeFBsMGphQW9rNVF0V2Y0Ym9rTjVSamZkaHlyQ3dBcHJmQWNMb1htSWQtRlJJWDBDYVZ1MF9FNFpUZWdlMkpNbWpKVVBld2xUYTdZWVFLNzdnVmRCcWhXelllaW8tcDl1Z1Q3WU04cWtqNm9aaFBjdnAtbnlhdGxB?oc=5",
-      "fingerprint": "e0cabb975636ab4a",
-      "rejected_at": "2026-11-29T11:06:41.303922+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYW0xRlU1VFRvMS14ZkdQX1lsSHJGNG80Um1LNGh0OXo4cWVKbVQ2MjRVNm5iZV9TYlVPUGJfRmViLXNxTzdXR3BaWmJSRnJ0NUVpeDJ0YjF3ZXgwano4LWNJRnloai1YZEdYTy1LVzhUenBkbDVDdHMwX3Q1Uy02TkFvbmY4MENlUFFDYnA2X0N2d2xQRVhDRHJ5aVdqX2s?oc=5",
-      "fingerprint": "c3e564af21bdd88b",
-      "rejected_at": "2026-11-29T11:06:41.303973+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMjFQeG9YOC04YmhlOURNZ3U3eHJMSHJ6NWhuZG1KRUxJR0xvYTM2RXhTNl83MEhGT3U0Q05jR2lZZVJLMTl6M2hWZklGMmhvZ2VQdHBobS1CRmMzX1dWVmNFS0VwVUVmM3oyZkV2NVUxLU9ybnFnaG1qYmhKY1hlZk1Ma3dwN0stV0dTWl9vWlJpQjZzaURRZk1oRDhZSjU0U0ZUWVB6N25UU3hl?oc=5",
-      "fingerprint": "9674c42cf7b44a26",
-      "rejected_at": "2026-11-29T11:06:41.304008+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUTJCOXdJdVNNQ01ScXJBR2NXTklzclFUSktGdDdPNXJrNnkyM0Zoc2Jtb2RGUXktem1uMjNTMHBSaGhsTjVpUXNZQklpdVg5WUFCUlU3dS03dWY1M1RFVTRrRVMwWmFvSFZHSTFaVS1HOFg5eHZGYjNHc3kzUHc3ZUhJS0xxR3RtLXRiZ01pSWd5TV9uS18yTmctLUVkNzFUZkI4M1p5aFN6VG8?oc=5",
-      "fingerprint": "60e3ca0e89b5f893",
-      "rejected_at": "2026-11-29T11:06:41.304038+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUGFtdlV1S2ZDMW5vV0ZTZmQ4VXlXa0VOQS14QmxUVGFMNF9NVTlySVRmUFRQN3RXbUVhSjh2dXlicEN2eXdnVDR2dFh0d28ybnlzN3JzMG1FWEIwOUVGYk5iQ0E4VFdvMUxKbmlsd0pqaEE0SjlyaXJCUEJpSkdmbHBjZnBxY1ZDamJnckFkLTZ5QQ?oc=5",
-      "fingerprint": "02a3a4b5ca610682",
-      "rejected_at": "2026-11-29T11:06:41.304068+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdDZMaFRZbXVtQnRGcmJKWnJDQmViSWFrLWdkeWdiRk4wdGNia3JoZmhIdW82eVVWb0hyT3dBT185aXVkaTdwZjVfU05MckdrVVRqQjY4eGxFZmxDM1VKS0FpZXd1aGppM2xhMVhNZXRleW9sMUtUQVYtZ2pWLVZEN19tVlgxcnY1N0NPUUFXc3A0Y1Y3blhV?oc=5",
-      "fingerprint": "6507b553e457fcea",
-      "rejected_at": "2026-11-29T11:06:41.304097+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNT2FzbkptaC1lODNna3YzZXhSWnlFQkE0MzVyZThHVFZfMGdST1ROZTZkLUozMF8yZHNfdzVIUkdYUVdYSW9iRVI3SEl4b053SjRmX3hSRjJpcHdwVkE2LVFGTWVzY1hhd0pUTWZ5WTc0Y2JvblN6XzM2ODd2SW1iSzROT245U0dMV25BY2pLOTlJNVFlUXZqeHZXRE5CRVlBUDBKdnRKNXZpUHBYc3NNYlA5R3VZSUx3cHfSAboBQVVfeXFMTU9hc25KbWgtZTgzZ2t2M2V4Ulp5RUJBNDM1cmU4R1RWXzBnUk9UTmU2ZC1KMzBfMmRzX3c1SFJHWFFXWElvYkVSN0hJeG9Od0o0Zl94UkYyaXB3cFZBNi1RRk1lc2NYYXdKVE1meVk3NGNib25Tel8zNjg3dkltYks0Tk9uOVNHTFduQWNqSzk5STVRZVF2anh2V0ROQkVZQVAwSnZ0SjV2aVBwWHNzTWJQOUd1WUlMd3B3?oc=5",
-      "fingerprint": "b445889261bb26d6",
-      "rejected_at": "2026-11-29T11:06:41.304129+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSjdGWVY4d3ZMLXI1UDM5U0ptUmo4WHVwT2VkRkhhNTRtc0RsY0NnYjVfNUVsaUVKeWUycDZpNmNwUmFhcGduU3ZLZ3JVRWxmQWFZcGMtdE1WZmFtaXpSWGpuSHJVVU1JVGZSc29rZ0NNVHM3RkF6UHN1eklROGNITGNCR2tENDd5X09wNzVEdGp5aHEyQUgzSjhR?oc=5",
-      "fingerprint": "744df2337bad8c28",
-      "rejected_at": "2026-11-29T11:06:41.304157+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTGZ4OHlWeUtYV0M4VjRKQk1haVAyVFluQ1BMOTl3dlpOWUhIM1hoTS1BV2xLOGpxMlY5MWgzRzhtb2RjVjJuTHlxQ1VUY3RFbU03UlRXZmd0bmR2cjFkWVJUdDRabk5mYXpfclI0X3ppakdCR3JNeGJQRWpKT280MjVVWFdiSnpo?oc=5",
       "fingerprint": "19f4c04db7f0c46e",
       "rejected_at": "2026-11-29T15:06:55.914350+07:00",
@@ -1952,6 +1896,13 @@
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdVNqVkk5VUllOUZtSGsyUkJkdnpGVzNCX0tWNmdTNTZhVjJjU09aWGNyRlN3ZjRFYU9UaGVYTDU2MGtuWTJvWHFrREVjbGlLNlZuTWxnMkNmWU5oS2JxY2JLR0xZV2FaYUlNMHBuTVRET2dOYjl6VWlldzZVa2FYeTdSdTJtcUVmTU5pQkpWcXRPaWJTb0RkNmNxdnR3Q3VrVFBjZG1fV19QMzdncDBqNFpoR0ZGLWh5aktTZTdvMG5PMjZISmRWSGFGN09qbU9sSXhqbnJmb0ZlYmEwc2N3U2Z3?oc=5",
       "fingerprint": "334062bca437cefb",
       "rejected_at": "2026-11-30T21:06:01.446477+07:00",
+      "scope": "hot_only",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+      "fingerprint": "be2bcfdc80f2d1a7",
+      "rejected_at": "2026-12-01T01:05:59.798668+07:00",
       "scope": "hot_only",
       "ttl_hours": 6
     }
