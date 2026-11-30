@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-11-30T19:06:50.062083+07:00",
+  "last_run": "2026-11-30T21:06:01.446640+07:00",
   "daily_posts": {
     "2026-11-01": 3,
     "2026-11-02": 1,
@@ -1683,55 +1683,6 @@
   ],
   "ai_rejected": [
     {
-      "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-      "fingerprint": "3f275e9ce0dd8cb9",
-      "rejected_at": "2026-11-29T07:07:14.801590+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTUYxT2M1OFRfZDlORTFiTE5zemVYLWFwZlhJTkdGaXJVYlM2OXZEbGhtd1JMajBPNDdZQTFiV2o4bDdfbGpmNnhJaDVqMjh3T3VJRlRqckt2RVdZbGd2U1FlXzY4Q2RlODhlTlUyWXJMemQ1SjFnekNVZVZMWU00ZGIxYTlSeWNOYWVINzZGeHlPVXBzeW5WX0lyekpkXzVmVHZMdWZXSENqeFQ3TlVlVUs3ZHU?oc=5",
-      "fingerprint": "e8be846275cd2076",
-      "rejected_at": "2026-11-29T07:07:14.801693+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQN1M5S1NKd3Blb1BrRWZJcERHRDNkNXY2NzFiOXB5YTVQVnVvZG1EZ1ZBWGl5N2FSWmhQUUpwZTE1aDZ6V19Qb1pwZ0VVU0dsaG05cFNxN3duV3JndzJFdnN0OFNwNUF4YXktRmNRRG1XYU8yTm03LTFzRFBUc3JQYlRON3paUFAxd0lCZ1Izc0xYeWUyYjdrVzZhbVAyN3AyYnNDaWphNA?oc=5",
-      "fingerprint": "66d56ba5124212fe",
-      "rejected_at": "2026-11-29T07:07:14.801776+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52M2laNnBmWEZQWER0SWJsTWhQeVdFdE9IU2J4VE5sRmFYRzZnZzdYM3JRWGhCekZYSExBVFg5RVdncjBOYl9xT0lOUm1jblNQa0dNTzc1S1JEanpHbzJST2oxWDdSbFFwWWUwbC1TOV8?oc=5",
-      "fingerprint": "775cb7683ed5535e",
-      "rejected_at": "2026-11-29T07:07:14.801859+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdk5mUGpqSlh1aDZGRVFVc3hwNmZkemJNNjYtUXVucnBCY2pqZGNUN0p4UWFUbW1IUFdGMWRGMzkyZFdzdk1WcDB2MmM4cWFBQnNFcWdRZ1pNT0xFT05EdVItUTZpVlRpU3BRUFlZT3F6T180WUE0cVpmbnFsNkZQVHFSaUJLTEJtaVF2RFdsLUZaaXY2MjNZNkE3dkpIc0ltZi16U3E2dXZPaTRFZURWSkh4QnVZZnky?oc=5",
-      "fingerprint": "f38b6b2e1e210de9",
-      "rejected_at": "2026-11-29T07:07:14.801936+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdlQyVXNOb0t3ZEpHRmxIdlZzOWFzRzMzNjdwUmh6MnFSQTB3eGs5cEpxMklEdmJHR2h2cTRPNk5ra040Nnotb0JtVXNPNjJseHBDWFVsczJMRGphMjVQWGNHcGk1YXk3N0IwdndGcHZjN1F3am9GN2x2dDFIVmhuYlB5NNIBiAFBVV95cUxNcHVVY0RXWXpBQ1RBTGVHRUlMMGpvR3lXRUNUMExtTTBwOE5sOF9QVS1EYXIzME0ySmt1bXh6YV8wSTdkdFZwX0VPNDV3d2tzU3FHeHVlNUNIelNQcVJhcWRkVVAtYldiS3d5Wk03QWZ2N2xFbHNfa1Vqcnd4SE9XUU1xMTBtYTh6?oc=5",
-      "fingerprint": "90dd3cb86893f136",
-      "rejected_at": "2026-11-29T07:07:14.802014+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV3NaSTZkSWpyMG1PZjlkT0ZpdUx6blNrdmxMYU16SFRYNDhwTHltRDhudkhHcVZLdmo4MVFYLXNqSFZNN1BTckNld3JlV0JVaXlMeFhHcTdXbE8xUFRjR3Zkd0Ffb3ZvaUZnRVRIQkNoUEpOZHR0UkoxWktQbUJOcVdpYWQtQ19PckVvZGx0RGFGM2hI?oc=5",
-      "fingerprint": "351f28ff7a4a8366",
-      "rejected_at": "2026-11-29T07:07:14.802117+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYWEwLThWUE1jWjNyQUtLeFBsMGphQW9rNVF0V2Y0Ym9rTjVSamZkaHlyQ3dBcHJmQWNMb1htSWQtRlJJWDBDYVZ1MF9FNFpUZWdlMkpNbWpKVVBld2xUYTdZWVFLNzdnVmRCcWhXelllaW8tcDl1Z1Q3WU04cWtqNm9aaFBjdnAtbnlhdGxB?oc=5",
       "fingerprint": "e0cabb975636ab4a",
       "rejected_at": "2026-11-29T11:06:41.303922+07:00",
@@ -1994,6 +1945,13 @@
       "link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
       "fingerprint": "6387780b19483d15",
       "rejected_at": "2026-11-30T19:06:50.061972+07:00",
+      "scope": "hot_only",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdVNqVkk5VUllOUZtSGsyUkJkdnpGVzNCX0tWNmdTNTZhVjJjU09aWGNyRlN3ZjRFYU9UaGVYTDU2MGtuWTJvWHFrREVjbGlLNlZuTWxnMkNmWU5oS2JxY2JLR0xZV2FaYUlNMHBuTVRET2dOYjl6VWlldzZVa2FYeTdSdTJtcUVmTU5pQkpWcXRPaWJTb0RkNmNxdnR3Q3VrVFBjZG1fV19QMzdncDBqNFpoR0ZGLWh5aktTZTdvMG5PMjZISmRWSGFGN09qbU9sSXhqbnJmb0ZlYmEwc2N3U2Z3?oc=5",
+      "fingerprint": "334062bca437cefb",
+      "rejected_at": "2026-11-30T21:06:01.446477+07:00",
       "scope": "hot_only",
       "ttl_hours": 6
     }
