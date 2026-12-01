@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-02T01:06:15.110424+07:00",
+  "last_run": "2026-12-02T03:05:26.049793+07:00",
   "daily_posts": {
     "2026-11-02": 1,
     "2026-11-03": 3,
@@ -1758,69 +1758,6 @@
     }
   ],
   "ai_rejected": [
-    {
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9paldRT0ZJeVVnNF90ZVdUWkI4MkplY2paLVRiY0NlSVFnNkVTeTR1MGxlWDJRakF6VVVER1hzSjdGblQxSGZINjZ4LUkxTVV0WjI0NU94Z01UVjUtelFlcFpsV09DVXFNTFN6VzZjY2ZMWmdT?oc=5",
-      "fingerprint": "31e84401a19f9f63",
-      "rejected_at": "2026-11-30T13:06:34.702371+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://www.helpnetsecurity.com/2026/11/30/ciso-cybersecurity-strategy-opportunity/",
-      "fingerprint": "e03d8a338d4dd015",
-      "rejected_at": "2026-11-30T13:06:34.702471+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYThzS0lGV2xnZzVyb1U1SGFPR1hqNnFjZnV2UW85ZzdZSjBGWjhra0RWcmVaY3d3eXBRMjRGWFl4czhTbWZNNlp1cy1qNWIzdTVtMFpLTXR2SkxDR1VUYkV5NTM1VVlFOVpxS1NVY3BXT3huODlma1dzSDdWTzFxTDV3Tjh3S29walZiRUg0V2NuSGdQWU4tRzczN2VmT1JfdzNpNDJzb1Nrak9vOXlPT0E3aw?oc=5",
-      "fingerprint": "35541fd0ba87b3af",
-      "rejected_at": "2026-11-30T13:06:34.702580+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQczRsNUdVbVpzSFFxOUVhcmhvOEwxd2dndVE5U2RlSm00dThGV2VuYk1jYjg2am9rNkpuOWQ2MXdOUHJ2d3BZc09HZXl5aDNQRXR3cV9wZFRZNE5GcE5DcEYwc0lKRHVVd0tOeS1iZ01Fc0U3a1JHaWEwaVdFaGNDNFFpd1k3RU5NWDBiWTItaEtjYm1qVkFNbTNxNXIxalk?oc=5",
-      "fingerprint": "5a0ce3ea9f90467e",
-      "rejected_at": "2026-11-30T13:06:34.702671+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSWhURmozdERHbnNJMEZiWUt2VXB6QWREcDVQMVUxS3FjQ0VhWktLRFo0X0ZDRUcxbFFmSW5UX3RSN0V0SGlhVnBiellERDFWQUE2RzhRZ0s0YmtIeTNNSkxkZGVRdTI5Q1hIa3ZjR1dENkc3U2l0N0xsV3NHa29KTXRtWEJTLXpuS0g4S3VscEpnYkd2MlYxcDJBQVZBSno2OVlBZVBBaVdjVC03UHp4MHo2ZnMyTkp2dFdNN1RHZTdRZw?oc=5",
-      "fingerprint": "21f8b644d1963cce",
-      "rejected_at": "2026-11-30T13:06:34.702750+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQVR1R2lnbnhTc2dpbjJWN3g4QWZPc0w2VGowQmpxUzlwMTVCbXBReUZWN2xzMGsya0llU2RDbF9ROWw2WUJJRDBQQV9XOGtnOW93VWx6b1JlNHNUR0dJdlU5ZlJnMThVODNzZ0g4ZHZJeVNtdG90X3k2M2ItRkJwZy03bi16UkZJSjh2bHNOZDNTaER1Q2xrTGxnTXNScV9DVDk2blZNMUs2akViOTVCMzh3dDZJRWhuLURxYWdaR3FveVJMZjZMallxdWcxQQ?oc=5",
-      "fingerprint": "002d41a0821cd760",
-      "rejected_at": "2026-11-30T13:06:34.702830+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQVloS2ZYMEszay15SXU3STlHdWhDMThyb2ROUEgwY3U3TkFZRWQ2Zmt3VnQyM29NZkJ0bWFmRkVaSHl0SmlVSUR3aUlvMy1rRDItQnRxdHFjYzRJdi1OdHpjOXdEWkRHZG1VWHAwX2hLWmduVkF5MlYyNkk4bFI5RER6eTFYeUVNTjlKTlVXUk9qdE4tMVRJdEFOZ2s1U3hLemctTVdvSVdRNW5TQ0hRWXBmWnpJVUp1RlHSAb8BQVVfeXFMT01uQ2NYOGtERTlwcF9KRVhsTXlQSDFvTlg5OV9Sb0c1VUdMbmNmWmFNQWFEaHhHQkhtTkdFUF9PYWFrdjkwNDZTWVhFbDBJN2syT1NkbWJMak5Cci1XZy1mUnFGMHBFZkkzZThibDBRM3hmanRMWElPZFFpaGs4MEhNWlJjaUJIUHJCNkVodDNuTHFRTXBTWGQ5WGhtNGs1cU1INW14djVWeGN0WThITjdSTlJhcnpuSnJkZXhVd1k?oc=5",
-      "fingerprint": "ec8840cf70765417",
-      "rejected_at": "2026-11-30T13:06:34.702932+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVzRiRk9ZVFpIa0FFU0c4S3VzSGt4ZWZhX1pocV9hWlFVYWNNdjJuR2MwYXZMa0YyeFV3ZE1POGhjWUVqWkF6dUFZNjBVRnl2WEEwQmh4emIyaUwwWWZrMTFkQTZJVEVZSDU4c2FFVWZ0OThVYUlBMHJLdEdUUGljX2dyWGRNZ3lHLVJLbzc4dU85N3R5OWIyNlVFVlB3VVlrbHlBcGJMeXMtdllkSmhyMTZUZ3hmaUR4cVRmNWh1S0lqaDBZVUdNcjBiOGdjWlBrYU1TRW54djlGZ3PSAeABQVVfeXFMTWxPSzM0aUU4NU5uYllQOUl2RDNhMS1iZjlfRy1FT2phYS04Ui02ak5CcjBlbDFETTdEQVQ1V1l1MnBIQm40WWo5dlN1bERHTnhLZWdZaG5BMHdLSWN2UjBqR2VITnFnSFlRTEtpVTJLN1hYREljZ3M0QUFRTE5UNC1EZUtRU3hZZi1EMGNpOThtVjVVd1ZuSnhVbDZPeEhkWUpqM2x0UUxfTEcwT2xYaDc3SUo5LXFTRzVCZndMYXoyOTZrelZSNmI1MVJDU1NkSktVa2tKUWEtRkU5V0xSUXE?oc=5",
-      "fingerprint": "0d0e7e6de13df12c",
-      "rejected_at": "2026-11-30T13:06:34.703015+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ERFNFZGhUVkRIV1E5Z3BZVW5FV3k1R0JCUFV2TjdxVl8tOXozclU2Wi1ONTFTaGhmbzE0aE1nZXVsVXZvMWxibFN3ZktOdW56dEJOTE5XYlltOEpEMDJVa1pwZ0tyeDQ?oc=5",
-      "fingerprint": "c948b71f1209ea55",
-      "rejected_at": "2026-11-30T13:06:34.703092+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
     {
       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOSm9DdF8xTGlvOHpRUTVYNzVuQnc3enNFelc3dmlJR2RjSjM2SXBZdTBxRVN3MjRQTzNRcFdQTTdZb1VYcG5waU9VUU9ET3Rrb2JYMW5xMW42THpsR2R1MVFZQnJ1LUlIT2o4eldfcnJJMUxpV3MxazBQekg4VTBnT3h2UDRFaFJMV2JiaGNpV0NnT1g5RHU0dm9UR0VmbGJ6TFZaQVZXZEdPbHhUa0dHclB3aE5TdVNTTnctVlVYS2lsQUlYNVB4ZzdfNmQ4cGpZb1A4UkNYZm5CWFdBMWJmWW9WSWtlXzk5ek9RT3Nn?oc=5",
       "fingerprint": "afc2ea2783d2419d",
