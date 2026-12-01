@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-01T11:06:47.014433+07:00",
+  "last_run": "2026-12-01T15:07:26.266926+07:00",
   "daily_posts": {
     "2026-11-02": 1,
     "2026-11-03": 3,
@@ -56,7 +56,7 @@
     "2026-11-27": 1,
     "2026-11-29": 2,
     "2026-11-30": 1,
-    "2026-12-01": 1
+    "2026-12-01": 2
   },
   "posts": [
     {
@@ -1708,6 +1708,19 @@
         "registry",
         "rubygems"
       ]
+    },
+    {
+      "title": "Canada phát hiện tấn công mạng sử dụng AI nhằm vào hệ thống cơ quan chính phủ",
+      "link": "https://twaslnews1.twaslnews.com/8590101/",
+      "source": "GNews VN Tan cong mang",
+      "score": 83,
+      "fingerprint": "a723485804e4ac72",
+      "day": "2026-12-01",
+      "posted_at": "2026-12-01T15:07:26.266229+07:00",
+      "kind": "hot",
+      "keys": [
+        "canada"
+      ]
     }
   ],
   "ai_rejected": [
@@ -1967,6 +1980,69 @@
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObHhVZW90NWlwZXhjQ3EyMnBUVHdNUVFIRHlIM2dQQTJFQm83WnF2N2Zabzl4dE9ucUplb0hTLUVLVjNhb3Q5QVZEUFRKb1k4aFhTSFBGSHdkXzFXYTAxczg4Z0FJNW1QWnlkMnpLVWNFSTJkRHVWcGJvdFp6bUwtMlYxSm1YVTM3cnNKbE8xcVZ6QQ?oc=5",
       "fingerprint": "3cf1b54df401618b",
       "rejected_at": "2026-12-01T11:06:47.014360+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://www.helpnetsecurity.com/2026/12/01/kela-u-s-banks-phishing-report/",
+      "fingerprint": "93bc61c5634222cf",
+      "rejected_at": "2026-12-01T15:07:26.266441+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSEpYZ1VVT1NZV2RzTnNBUGVOVXBmNzBQVkEyVWtobWdzMllOWG5HSklNVTB5UzFhclppLVZmN2R4SmF1d2tWNW9DakROdjhvRDJMLXZZa1VLYW8tMTFkR2VwTEdqSVlNWXFFTnNIXzdMZzhXMjU5NHBFOXR2THVXRjhUY296ZXJ4OVl3aXZEMnQ0UDFOa2NFdGxHYV8xcGpNRVpDU3FHMW0xaDFxaDRv0gG0AUFVX3lxTFBCdzhQYjNrb2dVWDI4QUFNTHdMckhWdW8xdUxJUy1QX2JOZDdaMzNRbDJrVlNZczdMLVBORWwwdTVEclVUYTZjNzhRR3plQUpCNXltYlBaQm54dFdpM1puS3BWckpjY0xrbWhjTDhHLWdQYWx4MzNUczd1YWg1cF8zYllCd1RzZUlSM0xLNHF0T3FZYlRCajZHbUdBRTFGZk53Yng5M2FpLUdlNTJBR0NKNnlrOQ?oc=5",
+      "fingerprint": "7e12d6f682f17071",
+      "rejected_at": "2026-12-01T15:07:26.266518+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSjQxVE5WLW1LMVVyYVItMVQ5OHFqN3dTWHNyRmtVYm9hZFBvZUlUYjBQLXNUdjBHQTVXTUlDSnRMaDNmYXJweTlFd2VrcGItYzJfX25naWxmc3VlVHJCSmF3bkhma2hNZGFCcWNnaTlXTHlDVkhpSmtZS1R2bEFkZmtvWVl5OXN0bzIwU1dTanRSN1ZsQXZwSllHYTJNRDJyd0lfbGNvdnVrNVNaNTJXVnRxcmY?oc=5",
+      "fingerprint": "8938d423d8623cae",
+      "rejected_at": "2026-12-01T15:07:26.266570+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVUVYV0V5SmtrOXBFOVZzc2lVQUJBcEREeGFXSllCOXlZZXpUdkRSSlFHTnhWbUZxZzF5VVhFVFFBYXlEcUNDdW1UajJFVHdza1ZoZ3UxdzNBUWkxTzk2WHhGSnFaVUduYzgxNjVIbE1MaTNjY3Z0Y1FaSnVneWRQdWRaZENzYlZVbHJBX193WVpWSTU3SXNFV2RteE00WXlaWVNBOGo2ZVhuVFY0QkpncE9HdTdtM0pxY1NHaEVfdzFsVGlIT2pUdw?oc=5",
+      "fingerprint": "529e4c77cc2fb0cc",
+      "rejected_at": "2026-12-01T15:07:26.266619+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR3Npc3RQQkVNeDBPTlB2Mjh6RXJkSU9FSFQ4enZrRkphbU9teEdNZEl0aVhQaUFVQ3dmX0I1bUlna2w5cTJmVUd6eVRPa0pvelBIekZqOVhaT292ZVV5WDhLeTc5cjZCaVM4Y1lHbi0yNUlaYmNfUDlFVUpWOHYxU0VOMDUwRDNS?oc=5",
+      "fingerprint": "2a8beb5e36668691",
+      "rejected_at": "2026-12-01T15:07:26.266665+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://therecord.media/ghana-cyberattack-financial-system",
+      "fingerprint": "08004b0f0b912a1a",
+      "rejected_at": "2026-12-01T15:07:26.266712+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://www.theregister.com/security/2026/11/30/malware-devs-weaponize-tool-that-hinders-ai-assisted-reverse-engineering/5313478",
+      "fingerprint": "8744149e6baa76b5",
+      "rejected_at": "2026-12-01T15:07:26.266759+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://thecyberexpress.com/fbi-countershift-6-ways-to-defend/",
+      "fingerprint": "7f340f36741d172d",
+      "rejected_at": "2026-12-01T15:07:26.266805+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+      "fingerprint": "3ffbfbdb23e4c4ca",
+      "rejected_at": "2026-12-01T15:07:26.266851+07:00",
       "scope": "all",
       "ttl_hours": 36
     }
