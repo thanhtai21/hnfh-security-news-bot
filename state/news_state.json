@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-01T15:07:26.266926+07:00",
+  "last_run": "2026-12-01T19:07:31.975879+07:00",
   "daily_posts": {
     "2026-11-02": 1,
     "2026-11-03": 3,
@@ -31,7 +31,7 @@
     "2026-11-28": 2,
     "2026-11-29": 2,
     "2026-11-30": 2,
-    "2026-12-01": 1
+    "2026-12-01": 2
   },
   "daily_hot_posts": {
     "2026-11-01": 1,
@@ -1721,65 +1721,26 @@
       "keys": [
         "canada"
       ]
+    },
+    {
+      "title": "Dexus Says Airport Data Breach Didn't Warrant $4B Stake Sale",
+      "link": "https://www.law360.com/articles/2561073/dexus-says-airport-data-breach-didn-t-warrant-4b-stake-sale",
+      "source": "GNews EN Breach",
+      "score": 91,
+      "fingerprint": "a9121aef68335790",
+      "day": "2026-12-01",
+      "posted_at": "2026-12-01T19:07:31.975156+07:00",
+      "kind": "normal",
+      "keys": [
+        "airport",
+        "dexus",
+        "law360",
+        "stake",
+        "warrant"
+      ]
     }
   ],
   "ai_rejected": [
-    {
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdWt3dlJDR29lV29Nano0S0x5R2NZejhNRURUbDZEcTdrMTdJUXd6M3FDRUJkTUhSRnV2UkFtVTJtVl9yTEdMMTNaN1RQc00zSDFuZlloOHJtZlROSDVJekxWZGxPZFB2TklXM3VsTmtFbnhMWjZqMGoyYzhtMWk0UFpybFBKZlVVNUt4aWZreHJUaGpOcjd0Zk5KWS1tVE5faXJKdkNMOXo1VjdEdHdyRmRzUHlzc1k?oc=5",
-      "fingerprint": "1ec59b03ff95d936",
-      "rejected_at": "2026-11-30T07:06:52.124620+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-      "fingerprint": "d5ab3d20b9b8ed15",
-      "rejected_at": "2026-11-30T07:06:52.124681+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOC05NHNvOERnZ0tZMXU1ZkZRRmpkeGxYN2hQQnZSc1p6MHMtWWtRSWJXZkdVMldPVmtQaDZRcll1X3VjTGZBUWpjQ1Y5NDhuSXhLVzdWT0xqMWdULWhoTko0bWdwTUEzcGhHZTlyZ3ViM24yNmtMclR3dmt3aFVpRVFsRWw3MjY0MFhPb0hFbDRId1hWalVEa2xaa3JSMUlnMUVZYtIBqgFBVV95cUxQbW1xOE03elp4X1o1QjFOWWlZZEVreV93cnJzMGYzWHJTYmtMaDVjZ1Z4bUVpRGNCeE1UYTlzZ28zUzRGR2ttT3h1QjRvaWw5UWJPaWRJb1phWWc2eGw3RTFYS3lkYXhOSkppd0sxajgySTNnZXNDc1pyaUloQV9obGhGXzZ1SkkxT1R0QnZOcjRuSjdaSjRGQktJQkRMZVZwVXJzenFjck9sdw?oc=5",
-      "fingerprint": "c187bb60bab808b5",
-      "rejected_at": "2026-11-30T07:06:52.124724+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZ2FpcFA3OGxtZlpvdG1FSlkzNzRrZHA1eU5jZmxYVFMxVmFwZWUxdy1nZ1gxc1RRVzFFVFZTWWYtOHp1aG9naDN2QXF2X19tNkdycXlwQUhoVmNjWHh2SHBpWEswQ1M2R1NsSzZBT0FOTVNEMERuZ2t0dGQ3OWJfUjF5dkk4Y2N0ZW5GdWN5TFh5dC1wNmJ5QzN4dHIzeTBHRlNNTXRIYXJQTlVtNXVFM043M1VCanlpUWRaZTBqYTF1cnQ4dTFFNEZQbHl0cWpw?oc=5",
-      "fingerprint": "3e8112e04273a32f",
-      "rejected_at": "2026-11-30T07:06:52.124760+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNX3kzdmNIbUo2T1Z4bktTRC1tNzZQSDI1MlAzVXhaR3lVZVhwQkd0dWVEUHZDMDBJS0lfMXFNREJ1c0RhSWxCbWFOUmpTUXJ5LWFNUmxXeHVKVzZKdmZrNktaMFFKQ0prMThIdmlYal9CNzhIaHpNaU5KWFVGcFF2YTNudw?oc=5",
-      "fingerprint": "b9655c8022cc3174",
-      "rejected_at": "2026-11-30T07:06:52.124797+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://thanhnien.vn/canh-bao-khan-toi-nguoi-dung-iphone-doi-cu-dang-su-dung-telegram-185261129152145919.htm",
-      "fingerprint": "18bec95520f8cce7",
-      "rejected_at": "2026-11-30T07:06:52.124847+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5LYTZlUUp3c0Nxd0M5Vmg3WElqRzFNalZjTE9CMWNVRHdPSDk1Slh1OEVWZjd4TmhrQUlhMEVyNmQ?oc=5",
-      "fingerprint": "7d8299650746af27",
-      "rejected_at": "2026-11-30T07:06:52.124886+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR3VjMWk5SzRLUW1uQXhGYm9yLWI0VDk1VmM1WDUxR1NYbG1peklobUdmNnNKelBLZUp3ZlNmS0gzRjhaTDhGb1hvYUpzVDFfRlZfNklBNnU3UGpJaEk4RUdTYTItNDFNd0hLb21VaC1xZUdzck1Hdy1mUk1UWDhWNDF4UW1pRjZvaTU2OW1ZalJYeEM1YmVsWTQtRGcwLW9ITEVj?oc=5",
-      "fingerprint": "904483a08eccb26c",
-      "rejected_at": "2026-11-30T07:06:52.124920+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
     {
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9paldRT0ZJeVVnNF90ZVdUWkI4MkplY2paLVRiY0NlSVFnNkVTeTR1MGxlWDJRakF6VVVER1hzSjdGblQxSGZINjZ4LUkxTVV0WjI0NU94Z01UVjUtelFlcFpsV09DVXFNTFN6VzZjY2ZMWmdT?oc=5",
       "fingerprint": "31e84401a19f9f63",
@@ -2043,6 +2004,69 @@
       "link": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
       "fingerprint": "3ffbfbdb23e4c4ca",
       "rejected_at": "2026-12-01T15:07:26.266851+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLUFqY1hReFpHUnI2dnBKZk9VRG81U3VXdTc4MkhDQXJLa0xJU095QjNZNjJ4NklSRHprRUs3aE5yLUFzTFk1OW9uTVZvVnFTRFk5bVNpLUpPa1RlczAtOWZ4Nmo5ZVRWNnVQdjdSWG9OblVtV0tKcVpKQVZHYVJKZVE5NklteEozejF4WElTc1NnUDFUZ3A2RUpUVFY1aHUtR3dJRl9VWnRlQzhPOEtr?oc=5",
+      "fingerprint": "c01b4204c11986c7",
+      "rejected_at": "2026-12-01T19:07:31.975365+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://www.helpnetsecurity.com/2026/12/01/canada-ai-cyberattack-nexcol-breach/",
+      "fingerprint": "847f54b86959533a",
+      "rejected_at": "2026-12-01T19:07:31.975445+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://tuoitre.vn/tin-tac-dung-ai-tan-cong-don-dap-cong-ty-an-ninh-mang-qua-tai-phai-tu-choi-khach-100261201111900908.htm",
+      "fingerprint": "38ad510aad21ee7e",
+      "rejected_at": "2026-12-01T19:07:31.975502+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM2tQLUltWkR1NU5yVC1fRFBlN3pJZnJnVC1TNVdWYlE2U2RFcXN2MWRfeEk3TURvaVo3TXhOeXBUOWNUWWpmT2piOGpMQVA0ZDNaM1pSd1pZaWY1cVpwWDI0WFllelJQbWZxRkowUWRhVVF1T0VBRkRuYUhSQjQtSGpSd0dIZ3NCVXBLd1pHdFk0ZjBQT1RuSHlmeVJBN20yaHloeEI5QUpDb3M1TUNiT2VR?oc=5",
+      "fingerprint": "98010be2cf40d15d",
+      "rejected_at": "2026-12-01T19:07:31.975551+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSkhHM1drYmJqaTZnSHd5NE1RX1VLdjVubmMxTkZfLVlVelFyd2tqeXRMak1IVUd4UnNHSG5wQUt1N2xZQ2VCd0loTjVKX2tXc3c2VGRENHVuaUNyQ0Y3ZGc0UWhoV1FGRi1HMmZ2RW96RGR3NlJyYnItM3AyalNRdFhn?oc=5",
+      "fingerprint": "56f9f60d326b47c8",
+      "rejected_at": "2026-12-01T19:07:31.975599+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FZnduVVo4ZVV4a18wRXJkZW1wU1ZwTDBKRUg0TjdVSk1mRXpqS08waXlGNE8tR0tCWU9KV0RZSXRYOWc5d1VfcEVZRURVdk9zVkRiUWNRYWNDUkFZZVcwdmZIWE55R3NP?oc=5",
+      "fingerprint": "2adc13a3d32f9ea6",
+      "rejected_at": "2026-12-01T19:07:31.975665+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeGt4YUthWVRWdnJiaHh1YW9ZUjJVOTkzbE43TThYeDB6Z2VQWUpGaEhqZE5zMlpVQUhMWjlVTkctUmtZT1BWRjRBVm1KdkVWMmJvVk5qOUFFa1BONjVRRTZBM2J2N1daTVVYR0RtRXBUVS1KM0I2eHR6Y0c5RUgyZ2FuRXN1aFVlZ0Y2VUE1SlBhX2hnWFJYQ1Rvaw?oc=5",
+      "fingerprint": "23b08b85fc120446",
+      "rejected_at": "2026-12-01T19:07:31.975713+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
+      "fingerprint": "3fa389fc1d75677b",
+      "rejected_at": "2026-12-01T19:07:31.975760+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+      "fingerprint": "ce13138303f021be",
+      "rejected_at": "2026-12-01T19:07:31.975807+07:00",
       "scope": "all",
       "ttl_hours": 36
     }
