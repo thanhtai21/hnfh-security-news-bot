@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-02T12:45:32.423207+07:00",
+  "last_run": "2026-12-02T13:06:48.236828+07:00",
   "daily_posts": {
     "2026-11-03": 3,
     "2026-11-04": 3,
@@ -31,7 +31,7 @@
     "2026-11-29": 2,
     "2026-11-30": 2,
     "2026-12-01": 2,
-    "2026-12-02": 1
+    "2026-12-02": 2
   },
   "daily_hot_posts": {
     "2026-11-01": 1,
@@ -1782,6 +1782,26 @@
       "keys": [
         "beinsure"
       ]
+    },
+    {
+      "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+      "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+      "source": "The Hacker News",
+      "score": 67,
+      "fingerprint": "870057950a463877",
+      "day": "2026-12-02",
+      "posted_at": "2026-12-02T13:06:48.236129+07:00",
+      "kind": "normal",
+      "keys": [
+        "according",
+        "allowing",
+        "cve-2026-125812",
+        "november",
+        "rocket",
+        "unauthenticated",
+        "wordpress",
+        "#125812"
+      ]
     }
   ],
   "ai_rejected": [
@@ -2076,6 +2096,69 @@
       "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
       "fingerprint": "7196fe32c821c1ab",
       "rejected_at": "2026-12-02T09:06:59.494335+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOHpEUHdJT3M1dWs1ODIzdVVCNmZIU3IxdEtTMThJZ2JQWXJWVEFwQjdscDN0VHB0ZlJickYtSVdqcUlNZWRfdmw0SmJzMkdLczZWb3ppWlItUjJmYzhIeExfXzNybC1vWnc0UDM4U0hTLUlZTkZ3dVU1R2J6S0hsbDRrNWpGdk5zTlVGVjhOckpLb1RWQ2ZFag?oc=5",
+      "fingerprint": "b80079ad2520f153",
+      "rejected_at": "2026-12-02T13:06:48.236384+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOdHBhVkFnWFhyQXFVc3Z3M0tpT0lHZDlxN1RKWVhyb01fcmZ3aHNUbGh2S3VmeHcydEFjc0VuQUlCaTc5WkVGX3hSY0ZSaDMwUGpuR0k3bS1ROVpPZWRPQmVQZ01OaWZmTlQwQUhsQmtleWYyM1haallwVzVCQnpFdkhnUzlXNmdaNmM5VTcwb01vSzBQNTc3Y1BXZVlOQ0MxWXJkdm5VVkwtZV9PMldJQTF3T2FVbGVOUWN5a3hLVzA2Tjd2Y3FnaXFwMVV4UDNyOXhzQnNsVHZNakRsa3dtRVE1c3M2Ym5JVUFlODVydm5LM0cwaU5TVUdzTUpWOWRJU2h6ZGdVNlYtdw?oc=5",
+      "fingerprint": "ae9a4fca0ac107bf",
+      "rejected_at": "2026-12-02T13:06:48.236457+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://www.helpnetsecurity.com/2026/12/02/zscaler-iot-malware-attacks-report/",
+      "fingerprint": "6cba2ada4bba6ed5",
+      "rejected_at": "2026-12-02T13:06:48.236505+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaVA2dHcwdTY0NTgwMjVBMVEwYnhKRFZwLU1mYW5xemRlUHBjZUFGM21vZ2hNZkJobUNIYVB1OWc2UzlUNVBET25VVEQyRU9YcnpJejFNSzdnU2xhaEJyQ2J3VjY5QnBPNWVILUZ1aWlROVM2dHR6V0h6UlVJdHNBU2E3ai0xcVl0ZlRlTkJMcHJPMHZEa2c?oc=5",
+      "fingerprint": "67582d9ebdf040e7",
+      "rejected_at": "2026-12-02T13:06:48.236549+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZTVxaktQYmJnT2ZMWVBkUEhDNG1FbnNha2RHSmlDU21NWEw4RnI5S0xZc3BmdFExSzJCb201ZlFtUHl1eDhiTlJqRTNtZWhYeTgweG8yaF9ESjAwZzlNYmZveFAtUDMwUjQwNXRYTVlHU2d5eE5hdkQ0ZmtGTTYtRktuSXBPUGVkWUE?oc=5",
+      "fingerprint": "e459ed036667d587",
+      "rejected_at": "2026-12-02T13:06:48.236597+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+      "fingerprint": "e46730ce67cbd4fe",
+      "rejected_at": "2026-12-02T13:06:48.236639+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdl9pVXduOHFPczNHY19tOTJBaHlmdG5KblpLNXZqNFVuaUVMSXU0SklBbGZCbDVqZlpfSENxLTdfclBoSnVKMmN4OUppelRBdVlBNGNrY1dOVUFpSWhhRTB3WVdkY2UzVjN0dERxOXg0WjlpOG50a0hzT3g5cDF3NlY2VkFSaE0tbXIzWWd4dDRsWWd0VC0wdEpaQXlGMG42SVdoRHgzZ2VmVkt4NnR6Tk5GWQ?oc=5",
+      "fingerprint": "640673c512eb8ad3",
+      "rejected_at": "2026-12-02T13:06:48.236682+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcFlVQzVyczNDZkdXZC1vaXlNSV9mZnRKVDBYWHQyRWh0M3pNMTVaSExYMUVQdmFkVDRJV2dVSkV5Y3pMUXZWSjNNaE9vc3ZkMkEtX0tOdWpLeXlYTkV5VFZPa3VVYklhbHFZTGhiVTl6dWotUEN4US1vX3ZoaUhzLVpZbVhzYUYyREFlVlFicHNacnJSZW9jVGk4ODUyNXZOcWRHRi11Wkc0bFJ3YXJj?oc=5",
+      "fingerprint": "465efd5660ecdc67",
+      "rejected_at": "2026-12-02T13:06:48.236724+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSlRMdFZ6WkxJdXFyUksxVkNXZEVrTk1kQzZpWkZ3NG5ta1Jsd29sUDZoc0FsZ0lDVk1Rb09tSmIxQW83dGdTSVRMNEx3TFZscEhMbG43R1JmbE11eVhLS3RGMU9DZDZTNkZFby1nLWNMNVB2TFZpVkdJXzJER2VkS0ZSRzNzYWJUMlhLbkZzYk1iekxidzNreUNHVlMzOGV0UFZWVEJyR3N2dlRCZ1kxMy1hcGt1OW9EOEkxSW5hMExxS05LclE?oc=5",
+      "fingerprint": "9a46d64f227134f5",
+      "rejected_at": "2026-12-02T13:06:48.236763+07:00",
       "scope": "all",
       "ttl_hours": 36
     }
