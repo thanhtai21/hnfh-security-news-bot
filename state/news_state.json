@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-03T01:06:12.680088+07:00",
+  "last_run": "2026-12-03T05:06:08.768621+07:00",
   "daily_posts": {
     "2026-11-03": 3,
     "2026-11-04": 3,
@@ -1824,69 +1824,6 @@
     }
   ],
   "ai_rejected": [
-    {
-      "link": "https://www.helpnetsecurity.com/2026/12/01/kela-u-s-banks-phishing-report/",
-      "fingerprint": "93bc61c5634222cf",
-      "rejected_at": "2026-12-01T15:07:26.266441+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSEpYZ1VVT1NZV2RzTnNBUGVOVXBmNzBQVkEyVWtobWdzMllOWG5HSklNVTB5UzFhclppLVZmN2R4SmF1d2tWNW9DakROdjhvRDJMLXZZa1VLYW8tMTFkR2VwTEdqSVlNWXFFTnNIXzdMZzhXMjU5NHBFOXR2THVXRjhUY296ZXJ4OVl3aXZEMnQ0UDFOa2NFdGxHYV8xcGpNRVpDU3FHMW0xaDFxaDRv0gG0AUFVX3lxTFBCdzhQYjNrb2dVWDI4QUFNTHdMckhWdW8xdUxJUy1QX2JOZDdaMzNRbDJrVlNZczdMLVBORWwwdTVEclVUYTZjNzhRR3plQUpCNXltYlBaQm54dFdpM1puS3BWckpjY0xrbWhjTDhHLWdQYWx4MzNUczd1YWg1cF8zYllCd1RzZUlSM0xLNHF0T3FZYlRCajZHbUdBRTFGZk53Yng5M2FpLUdlNTJBR0NKNnlrOQ?oc=5",
-      "fingerprint": "7e12d6f682f17071",
-      "rejected_at": "2026-12-01T15:07:26.266518+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSjQxVE5WLW1LMVVyYVItMVQ5OHFqN3dTWHNyRmtVYm9hZFBvZUlUYjBQLXNUdjBHQTVXTUlDSnRMaDNmYXJweTlFd2VrcGItYzJfX25naWxmc3VlVHJCSmF3bkhma2hNZGFCcWNnaTlXTHlDVkhpSmtZS1R2bEFkZmtvWVl5OXN0bzIwU1dTanRSN1ZsQXZwSllHYTJNRDJyd0lfbGNvdnVrNVNaNTJXVnRxcmY?oc=5",
-      "fingerprint": "8938d423d8623cae",
-      "rejected_at": "2026-12-01T15:07:26.266570+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVUVYV0V5SmtrOXBFOVZzc2lVQUJBcEREeGFXSllCOXlZZXpUdkRSSlFHTnhWbUZxZzF5VVhFVFFBYXlEcUNDdW1UajJFVHdza1ZoZ3UxdzNBUWkxTzk2WHhGSnFaVUduYzgxNjVIbE1MaTNjY3Z0Y1FaSnVneWRQdWRaZENzYlZVbHJBX193WVpWSTU3SXNFV2RteE00WXlaWVNBOGo2ZVhuVFY0QkpncE9HdTdtM0pxY1NHaEVfdzFsVGlIT2pUdw?oc=5",
-      "fingerprint": "529e4c77cc2fb0cc",
-      "rejected_at": "2026-12-01T15:07:26.266619+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR3Npc3RQQkVNeDBPTlB2Mjh6RXJkSU9FSFQ4enZrRkphbU9teEdNZEl0aVhQaUFVQ3dmX0I1bUlna2w5cTJmVUd6eVRPa0pvelBIekZqOVhaT292ZVV5WDhLeTc5cjZCaVM4Y1lHbi0yNUlaYmNfUDlFVUpWOHYxU0VOMDUwRDNS?oc=5",
-      "fingerprint": "2a8beb5e36668691",
-      "rejected_at": "2026-12-01T15:07:26.266665+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://therecord.media/ghana-cyberattack-financial-system",
-      "fingerprint": "08004b0f0b912a1a",
-      "rejected_at": "2026-12-01T15:07:26.266712+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://www.theregister.com/security/2026/11/30/malware-devs-weaponize-tool-that-hinders-ai-assisted-reverse-engineering/5313478",
-      "fingerprint": "8744149e6baa76b5",
-      "rejected_at": "2026-12-01T15:07:26.266759+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://thecyberexpress.com/fbi-countershift-6-ways-to-defend/",
-      "fingerprint": "7f340f36741d172d",
-      "rejected_at": "2026-12-01T15:07:26.266805+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
-      "fingerprint": "3ffbfbdb23e4c4ca",
-      "rejected_at": "2026-12-01T15:07:26.266851+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
     {
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLUFqY1hReFpHUnI2dnBKZk9VRG81U3VXdTc4MkhDQXJLa0xJU095QjNZNjJ4NklSRHprRUs3aE5yLUFzTFk1OW9uTVZvVnFTRFk5bVNpLUpPa1RlczAtOWZ4Nmo5ZVRWNnVQdjdSWG9OblVtV0tKcVpKQVZHYVJKZVE5NklteEozejF4WElTc1NnUDFUZ3A2RUpUVFY1aHUtR3dJRl9VWnRlQzhPOEtr?oc=5",
       "fingerprint": "c01b4204c11986c7",
