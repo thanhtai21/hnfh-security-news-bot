@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-02T21:05:37.014006+07:00",
+  "last_run": "2026-12-03T01:06:12.680088+07:00",
   "daily_posts": {
     "2026-11-03": 3,
     "2026-11-04": 3,
@@ -57,7 +57,8 @@
     "2026-11-29": 2,
     "2026-11-30": 1,
     "2026-12-01": 2,
-    "2026-12-02": 2
+    "2026-12-02": 2,
+    "2026-12-03": 1
   },
   "posts": [
     {
@@ -1802,65 +1803,27 @@
         "wordpress",
         "#125812"
       ]
+    },
+    {
+      "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
+      "link": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
+      "source": "SecurityWeek",
+      "score": 82,
+      "fingerprint": "d187a541c92bbffa",
+      "day": "2026-12-03",
+      "posted_at": "2026-12-03T01:06:12.679679+07:00",
+      "kind": "hot",
+      "keys": [
+        "affect",
+        "insurance",
+        "payouts",
+        "proliance",
+        "securityweek",
+        "surgeons"
+      ]
     }
   ],
   "ai_rejected": [
-    {
-      "link": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
-      "fingerprint": "b5cf78693114b1dd",
-      "rejected_at": "2026-12-01T11:06:47.013991+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTkJZRERwNUQxeVoxZEY5bjNlc1hGRTdDVXRpTGpRU0VBSWR0MEtTdnBLeHdZZ2kyaUVLZmhKUzJUNVpFVnZBaGpXYm9hdThVMVNscVlmc094THlBaU9JcnFFaVJ3OTdDRjRhMUdaa1g3TXAwMmZYX3BCSEpDTWlxcC1FaEpBWDZKcGQzUHhKSEpWYWtKaWlUSXhhTWdZblY4N1BUUkxteGhWLWN0NXNDVFlIdnl5VGo3YWttaXlKRW9hNnlKazdwWHNXSUlibG85WXF2Q29SVHBlQQ?oc=5",
-      "fingerprint": "226b51ebf2140882",
-      "rejected_at": "2026-12-01T11:06:47.014068+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa1IzLTNNOWw4NG5PbEwtREhEWTFmT1JzVUdOM2MxS1lSSTJuRzZpa2x2aXlJX0hRbjZZalA3VzVJV1d3a3VjT1BSS1E0amtQRTFLeGNBSVM0Q1lIOE1CT0t5eTRnS3gzTnhMUlRfZUR0VGVyVzRUZ01IRk5GWWdoOGZPdmFLMXhIanJmVmpPMGNmQWVrWEp0UUZtc294ak44UXFtcmJBT0lEVlU?oc=5",
-      "fingerprint": "149d614f5e975c35",
-      "rejected_at": "2026-12-01T11:06:47.014123+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORnNMYWw2R0oya1ZtYUF4NFpDRG5uekJMNHhzTVlweEZSSHhjQW5NX18tQXV4dVEyRndIR2pjLVViQTBoeWpiN1UtUlR4WHFUVEZHN0VuMVVQc2tmWmRKdFRnNXFldmE0Wkh2QUxhMGIwM3BBMGVvX0loUGFicW1fSkZfSzZqelBlZ3kyLW5aR0F2NWxzYmpaTVlJcEExT0VqcXFTLS12VG5tQnZfS3c?oc=5",
-      "fingerprint": "5b4027260f6d7a5d",
-      "rejected_at": "2026-12-01T11:06:47.014172+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORXNKRG15WFJkYkY2S3p2RU5GOS1HSXI4Y2tPNXY5QjlBMDZxRFlLc1Bjc1gxTmpHRTdTVE85RUIwb1NUcWRpa3BZSUlyU0UzZV9fR0tvUVJyQW5lTFIwWG05ZV9MNnViZEdnT3BCZy1jX29MZFBTSUtlQ2N5ODJGelBoUEgxWEd5ZTViNGtSTzVscjJpaVdDRW1NZnhYRzItOF9FOHMxRVdmeTQ?oc=5",
-      "fingerprint": "dfab54ff8e517428",
-      "rejected_at": "2026-12-01T11:06:47.014218+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX3FnQzZoeHZRemRhS3E2SDU5VkRLWGtTVWgzNHh0WU5UZVFURlBOZFhiQWQ2TjVBYjU3T29DYkdtdGJSR0I5NjNfbVFveFFuaWFmVDFHS2I4cWg5SEIwc3hESFE0UjAxbnRHdHlCN2UtdllvMndmMGZ2enM2b1puNDA0ZzdiZVVlMFQwb18ydmR1Q1hj?oc=5",
-      "fingerprint": "ec22a0c854f8079c",
-      "rejected_at": "2026-12-01T11:06:47.014264+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zMW91N2NIZGFseXNrVXBZNzcwbDNtOENyWUpjMUYwYTlfZjY5WmJnWTRzRThPNzVNNEVNRmc5Z09fQkR5bVQxaURuN0dWQWdSTVFRcENDTXpXMHRaR2Q4MDdUMVQ4QTI0V1hBa3lVY2YtODlaSDhTX2xBYzFYZ0U?oc=5",
-      "fingerprint": "a2f7ff388c9809d8",
-      "rejected_at": "2026-12-01T11:06:47.014313+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObHhVZW90NWlwZXhjQ3EyMnBUVHdNUVFIRHlIM2dQQTJFQm83WnF2N2Zabzl4dE9ucUplb0hTLUVLVjNhb3Q5QVZEUFRKb1k4aFhTSFBGSHdkXzFXYTAxczg4Z0FJNW1QWnlkMnpLVWNFSTJkRHVWcGJvdFp6bUwtMlYxSm1YVTM3cnNKbE8xcVZ6QQ?oc=5",
-      "fingerprint": "3cf1b54df401618b",
-      "rejected_at": "2026-12-01T11:06:47.014360+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
     {
       "link": "https://www.helpnetsecurity.com/2026/12/01/kela-u-s-banks-phishing-report/",
       "fingerprint": "93bc61c5634222cf",
@@ -2112,6 +2075,13 @@
       "rejected_at": "2026-12-02T13:06:48.236763+07:00",
       "scope": "all",
       "ttl_hours": 36
+    },
+    {
+      "link": "https://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "fingerprint": "36493b85af9bbd5f",
+      "rejected_at": "2026-12-03T01:06:12.679941+07:00",
+      "scope": "hot_only",
+      "ttl_hours": 6
     }
   ]
 }
