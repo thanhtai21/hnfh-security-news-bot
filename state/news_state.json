@@ -1,8 +1,7 @@
 {
   "version": 1,
-  "last_run": "2026-12-03T05:06:08.768621+07:00",
+  "last_run": "2026-12-03T07:06:49.295408+07:00",
   "daily_posts": {
-    "2026-11-03": 3,
     "2026-11-04": 3,
     "2026-11-05": 3,
     "2026-11-06": 3,
@@ -31,7 +30,8 @@
     "2026-11-29": 2,
     "2026-11-30": 2,
     "2026-12-01": 2,
-    "2026-12-02": 2
+    "2026-12-02": 2,
+    "2026-12-03": 1
   },
   "daily_hot_posts": {
     "2026-11-01": 1,
@@ -1821,6 +1821,24 @@
         "securityweek",
         "surgeons"
       ]
+    },
+    {
+      "title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
+      "link": "https://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "score": 68,
+      "fingerprint": "36493b85af9bbd5f",
+      "day": "2026-12-03",
+      "posted_at": "2026-12-03T07:06:49.294273+07:00",
+      "kind": "normal",
+      "keys": [
+        "barraford",
+        "bybit",
+        "ether",
+        "exclusive",
+        "nodes",
+        "thorchain"
+      ]
     }
   ],
   "ai_rejected": [
@@ -2014,11 +2032,60 @@
       "ttl_hours": 36
     },
     {
-      "link": "https://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "fingerprint": "36493b85af9bbd5f",
-      "rejected_at": "2026-12-03T01:06:12.679941+07:00",
-      "scope": "hot_only",
-      "ttl_hours": 6
+      "link": "https://www.theblock.co/news/regulation/2026-12-02-fbi-warns-fake-european-vcs-are-targeting-us-startups-in-crypto-theft-scheme-449026",
+      "fingerprint": "f906c762affd4a07",
+      "rejected_at": "2026-12-03T07:06:49.294589+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQYW0yelM3dmlFQTRiOWo0czVjbE0zUlh4dEhUbG9acE0zM3lfalZ3RmdZUEx6eUMydV9RS05QVWlyRWFBcWVyb1FRazQzeC1ZbEw4QllkNzZ1bFhhOEhrSWJoZlhpVEp1cVUtLUNybVdIYzVxM0lfLXpqa2hiNl9YRDBpRHJXSkdGM1lmSnVoaHVmX29fY1FNWktmNjZuQnlsN0hDbFdyOUxkRUphVGtqdF9Vd0swWVhMcVB5SFNucUw5b0VUcnNhS3l6VXVHTXVjc0pzNzk0TVRDQVY5ZTR2SEFqcHc4eDZPY2lUREtHUE9wREpYOGx2ZWVhQXpwTmVE?oc=5",
+      "fingerprint": "f728183d98b87d4a",
+      "rejected_at": "2026-12-03T07:06:49.294717+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWGtDNVAyNExkcndCTTYzdHk5c2hOQ09LcmVoZU00WXRWQWVSakN1VTRubzlOa3hhenJ6NlMwV1FRLUIwWF9GQWt1UWRDX2tOR1RwQnR0TUFMYThKOENFWUZBdEZ0eDgyUjNVdHR4YXg4ZjNBZGh4d3Z6TkJPODJwWG1KUVM0M1FsaWRHUUhEckpoemw5NDM5bG4xbU9wbzA0bkE?oc=5",
+      "fingerprint": "9428c652303909c5",
+      "rejected_at": "2026-12-03T07:06:49.294831+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://thecyberexpress.com/ransomware-recovery-india-first-72-hours/",
+      "fingerprint": "6fab9530b0b732e1",
+      "rejected_at": "2026-12-03T07:06:49.294922+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYThYbTVJcTc0TnJPQnpsWGFCd1hBQTJyQ2JiWjdBaS02UUNCX0dxUGZ6WnAxcHR0Ql9fT1g0VHB4VWpVNlRYMzI3NVFaNUg3WUx3V2JFN05vLXMzU1VTOXJuek9TMEwycmtPUjZZQjQxYVZuOW95elRucUhwTnR6UlQ1QU0tcndKSU8xalpDZVR6QU9tdkhsNmdELWdRUWs?oc=5",
+      "fingerprint": "e4b02bc36685b002",
+      "rejected_at": "2026-12-03T07:06:49.295018+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS054S2pZQ2M5YklGSnJCWGxWUjl5MUJRM2VGMWl4a0tvSm80cXBBS0xveFJ6QlllVXR6bnIzTmQwZ3ozYmkxSFdOMFpMODJjX0RGMFBEWWdFekZfSEdTa09pZE80Wk9FSFdXcnRscFhkemZ6SVZDc1VRbmJoVE5hdTZGOFRtTWkyVWFIV0lpUXZpeWQ1azNqZWlIc3RUYzFEdEVobDFoczZJY05KUlA0Q013?oc=5",
+      "fingerprint": "45ca14b4367260a2",
+      "rejected_at": "2026-12-03T07:06:49.295100+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbU5mVkJ2Mm1DVkpuWVpTaWE5SHd2dXY3MHBwdVBFcS1aU1pFTHhrQ3VfaHBFRzJlR3drVFJrNTZ6bDhEclhUOUY5Vmp4a0ZCb2licl96YTJFZkp3dVY3QkNNWDBpTFdiOW1vNlF0X1BhUmVUa0hzZ19TbjlfWGx3akRQTUp1QVlRQzVJZG5TWHpWOFdkT1hRbVNKTVJVREE?oc=5",
+      "fingerprint": "00e16d9ea662d624",
+      "rejected_at": "2026-12-03T07:06:49.295185+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+      "fingerprint": "a461fa5839e26dbe",
+      "rejected_at": "2026-12-03T07:06:49.295267+07:00",
+      "scope": "all",
+      "ttl_hours": 36
     }
   ]
 }
