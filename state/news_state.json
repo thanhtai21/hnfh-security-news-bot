@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-03T21:06:29.198632+07:00",
+  "last_run": "2026-12-03T23:05:28.686903+07:00",
   "daily_posts": {
     "2026-11-04": 3,
     "2026-11-05": 3,
@@ -1875,69 +1875,6 @@
     }
   ],
   "ai_rejected": [
-    {
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSVZhRGpId3ZnSFhaU2Etb0YzRDNjNHZGUzR2Sm80NHE5N1FuelZENWxoVnV4TFVJOENaSHNrTlNJMEo5NGw0MlJMQVJQRjUtNlJ0NWJpRU9PdWJkOFF4VTlKcHFrUDlsUG92bkxwM201Yk1tQW9qamV5VmREOTNMR2FrVV9fUUk3ZW41dlk5OE5BNXhsb0E?oc=5",
-      "fingerprint": "f54c0311b013c3e8",
-      "rejected_at": "2026-12-02T09:06:59.493629+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning",
-      "fingerprint": "00b20d670eaf49df",
-      "rejected_at": "2026-12-02T09:06:59.493735+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://www.helpnetsecurity.com/2026/12/01/the-com-sextortion-recruiter-jailed-uk/",
-      "fingerprint": "8304d5c0fe1389a8",
-      "rejected_at": "2026-12-02T09:06:59.493820+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOVUtRXcyRk5idEEwc25tZC1sOGxwVTBaQzdhZ3R6ZE5FZFJuUi0tbGhjSlI1cE84Ymd4NDVEWEJLWEE0YUQ2TGJFV1BZZ1lSMWVnNjlSVzh0SVlBYW1ybWhQSTBoRjY5ZWF3aFhoa0V4cHlZOWtVdkRLTTVSSWpXZEtqTEZ2elVrcnN1MWJwNDJlNXVZdkVDREJCbEJQOWZ4UzRhRk9qQVp1R2M?oc=5",
-      "fingerprint": "499f76523da7ef3d",
-      "rejected_at": "2026-12-02T09:06:59.493904+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSFNqWG12WmJZdktXWlFsMWJ6ZS1KR3RwelBqRC1BY2gyRzBqWHJXU2xlVkgtRG0xeG5hNEJIRklPb1g5Smotc0ZNcFRkYThBWkVJMlR0ZWdQQzZwLXRyY0JpTlJ2Q3RFclZNMlUtbVlNaEdQNVRLbk1nZXR0VUlSQmtQekRKeWJkU2xjTzJoUmNfSzF3TEY4M2RURjRXYXE4Z3paRndtSzJmWDA1M3ZZ?oc=5",
-      "fingerprint": "68987bd1b7727984",
-      "rejected_at": "2026-12-02T09:06:59.493984+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site",
-      "fingerprint": "d8a121145c401e54",
-      "rejected_at": "2026-12-02T09:06:59.494064+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxU3p6Tmw4bkRxX3FTY0I0VzN3RjRVelJtXy1RMFppTVFIaWpzUUJuOTZ4M3BQeVlBRVc2OEtWY19KWndoVFI5Z29iV2l3SkJNZmRNRG5pV2tPTzhIRzk2dnZhUG40RGQ5LWwteWNVaFN6QTQ?oc=5",
-      "fingerprint": "32d8e3d886610455",
-      "rejected_at": "2026-12-02T09:06:59.494148+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZjVpUnVOMkJjWHN3OHAtLUpYLVZqdmhRZ3BSaElUSkNzTVh0OGg5TkNRQ1dlZkpNNDJZRktvaFF0RUVmWHV0SFFoT05KSzJyMUhQNlh4MTF1Y2U1TjZ3M1pPR0xtSmJxWF9YcFFwVEszWXgxdkdHX1NDd19BSXhFT0hBSnBSRlhHRXRXZU1URVJ3RVNkT1M4Tm1qYnc2YkZkMzVqR1MxUEt1QkRNbE9NSmphNERDUWxWSTJPalNBbnFFLTBwU3Y0Q1dBMEFkMlgtbFpXNHc4R2ZhbHZPaW9ZeFFBOE55dVh0Q216Q2xQM3k5SW5CZVFXUWNhSQ?oc=5",
-      "fingerprint": "9fcb6b998ea8dace",
-      "rejected_at": "2026-12-02T09:06:59.494229+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
-      "fingerprint": "7196fe32c821c1ab",
-      "rejected_at": "2026-12-02T09:06:59.494335+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
     {
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOHpEUHdJT3M1dWs1ODIzdVVCNmZIU3IxdEtTMThJZ2JQWXJWVEFwQjdscDN0VHB0ZlJickYtSVdqcUlNZWRfdmw0SmJzMkdLczZWb3ppWlItUjJmYzhIeExfXzNybC1vWnc0UDM4U0hTLUlZTkZ3dVU1R2J6S0hsbDRrNWpGdk5zTlVGVjhOckpLb1RWQ2ZFag?oc=5",
       "fingerprint": "b80079ad2520f153",
