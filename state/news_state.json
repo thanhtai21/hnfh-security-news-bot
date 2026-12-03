@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-03T07:06:49.295408+07:00",
+  "last_run": "2026-12-03T09:05:29.379419+07:00",
   "daily_posts": {
     "2026-11-04": 3,
     "2026-11-05": 3,
@@ -1842,69 +1842,6 @@
     }
   ],
   "ai_rejected": [
-    {
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLUFqY1hReFpHUnI2dnBKZk9VRG81U3VXdTc4MkhDQXJLa0xJU095QjNZNjJ4NklSRHprRUs3aE5yLUFzTFk1OW9uTVZvVnFTRFk5bVNpLUpPa1RlczAtOWZ4Nmo5ZVRWNnVQdjdSWG9OblVtV0tKcVpKQVZHYVJKZVE5NklteEozejF4WElTc1NnUDFUZ3A2RUpUVFY1aHUtR3dJRl9VWnRlQzhPOEtr?oc=5",
-      "fingerprint": "c01b4204c11986c7",
-      "rejected_at": "2026-12-01T19:07:31.975365+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://www.helpnetsecurity.com/2026/12/01/canada-ai-cyberattack-nexcol-breach/",
-      "fingerprint": "847f54b86959533a",
-      "rejected_at": "2026-12-01T19:07:31.975445+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://tuoitre.vn/tin-tac-dung-ai-tan-cong-don-dap-cong-ty-an-ninh-mang-qua-tai-phai-tu-choi-khach-100261201111900908.htm",
-      "fingerprint": "38ad510aad21ee7e",
-      "rejected_at": "2026-12-01T19:07:31.975502+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM2tQLUltWkR1NU5yVC1fRFBlN3pJZnJnVC1TNVdWYlE2U2RFcXN2MWRfeEk3TURvaVo3TXhOeXBUOWNUWWpmT2piOGpMQVA0ZDNaM1pSd1pZaWY1cVpwWDI0WFllelJQbWZxRkowUWRhVVF1T0VBRkRuYUhSQjQtSGpSd0dIZ3NCVXBLd1pHdFk0ZjBQT1RuSHlmeVJBN20yaHloeEI5QUpDb3M1TUNiT2VR?oc=5",
-      "fingerprint": "98010be2cf40d15d",
-      "rejected_at": "2026-12-01T19:07:31.975551+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSkhHM1drYmJqaTZnSHd5NE1RX1VLdjVubmMxTkZfLVlVelFyd2tqeXRMak1IVUd4UnNHSG5wQUt1N2xZQ2VCd0loTjVKX2tXc3c2VGRENHVuaUNyQ0Y3ZGc0UWhoV1FGRi1HMmZ2RW96RGR3NlJyYnItM3AyalNRdFhn?oc=5",
-      "fingerprint": "56f9f60d326b47c8",
-      "rejected_at": "2026-12-01T19:07:31.975599+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FZnduVVo4ZVV4a18wRXJkZW1wU1ZwTDBKRUg0TjdVSk1mRXpqS08waXlGNE8tR0tCWU9KV0RZSXRYOWc5d1VfcEVZRURVdk9zVkRiUWNRYWNDUkFZZVcwdmZIWE55R3NP?oc=5",
-      "fingerprint": "2adc13a3d32f9ea6",
-      "rejected_at": "2026-12-01T19:07:31.975665+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeGt4YUthWVRWdnJiaHh1YW9ZUjJVOTkzbE43TThYeDB6Z2VQWUpGaEhqZE5zMlpVQUhMWjlVTkctUmtZT1BWRjRBVm1KdkVWMmJvVk5qOUFFa1BONjVRRTZBM2J2N1daTVVYR0RtRXBUVS1KM0I2eHR6Y0c5RUgyZ2FuRXN1aFVlZ0Y2VUE1SlBhX2hnWFJYQ1Rvaw?oc=5",
-      "fingerprint": "23b08b85fc120446",
-      "rejected_at": "2026-12-01T19:07:31.975713+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
-      "fingerprint": "3fa389fc1d75677b",
-      "rejected_at": "2026-12-01T19:07:31.975760+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
-      "fingerprint": "ce13138303f021be",
-      "rejected_at": "2026-12-01T19:07:31.975807+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
     {
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSVZhRGpId3ZnSFhaU2Etb0YzRDNjNHZGUzR2Sm80NHE5N1FuelZENWxoVnV4TFVJOENaSHNrTlNJMEo5NGw0MlJMQVJQRjUtNlJ0NWJpRU9PdWJkOFF4VTlKcHFrUDlsUG92bkxwM201Yk1tQW9qamV5VmREOTNMR2FrVV9fUUk3ZW41dlk5OE5BNXhsb0E?oc=5",
       "fingerprint": "f54c0311b013c3e8",
