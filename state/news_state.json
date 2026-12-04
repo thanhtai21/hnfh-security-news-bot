@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-04T13:50:35.902381+07:00",
+  "last_run": "2026-12-04T17:06:04.991837+07:00",
   "daily_posts": {
     "2026-11-05": 3,
     "2026-11-06": 3,
@@ -2061,20 +2061,6 @@
       "ttl_hours": 36
     },
     {
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQczRlNVl3SlNYZUJUdzhXM3NBc1FrOWxWelBaYXpCaDk2Zy1YczNXNUgzQmFsQ1FrSjN3TlJzbU5CMWdOODJxXzlnZmF4ZkIzaDA5V2w1ME1BMFRpeFJRQUpPQk5fOXhUWmNONWlLNnRYRlFTX0tVd0Z1NnZHcHA1YzVxMVVhdDZQTHczdnZNZEJwNU5vMWxrZWJQbXM2R1E5UDItQ3ZGVjJqdzhGMVFzYkRzaEF4blFLUXVPX3RzQnZnUE1JdUxyYzYxZzVmV01xeko1YzNHUzJlWjl4NTFTa180SEY0UQ?oc=5",
-      "fingerprint": "0b7f4386fad0ea07",
-      "rejected_at": "2026-12-04T11:05:59.332887+07:00",
-      "scope": "all",
-      "ttl_hours": 6
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QcnR5Mk1DUXZ5OFM0Y3RaNEQzamFhbUtjb2ctQXJxSW1FOHotejltd0tMNWhnMWxIcWNvcG1vLU41bVd2NURqMWZNajlRTkFEa1NaaGhwbHh6a0RSYy1YQWJGOWR0ZUNhN09meXIxYS14bVhoT1lFVVRNdjctUQ?oc=5",
-      "fingerprint": "7046661eb2555466",
-      "rejected_at": "2026-12-04T11:05:59.332941+07:00",
-      "scope": "all",
-      "ttl_hours": 6
-    },
-    {
       "link": "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627",
       "fingerprint": "5cfbb904da210708",
       "rejected_at": "2026-12-04T13:06:42.522783+07:00",
@@ -2113,6 +2099,13 @@
       "link": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
       "fingerprint": "cadaf88a8f5ca4ed",
       "rejected_at": "2026-12-04T13:06:42.523240+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+      "fingerprint": "0e850d165409be0f",
+      "rejected_at": "2026-12-04T17:06:04.991712+07:00",
       "scope": "all",
       "ttl_hours": 36
     }
