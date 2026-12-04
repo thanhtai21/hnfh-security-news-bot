@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-04T19:06:23.723365+07:00",
+  "last_run": "2026-12-04T21:05:25.254071+07:00",
   "daily_posts": {
     "2026-11-05": 3,
     "2026-11-06": 3,
@@ -1922,62 +1922,6 @@
   ],
   "ai_rejected": [
     {
-      "link": "https://www.theblock.co/news/regulation/2026-12-02-fbi-warns-fake-european-vcs-are-targeting-us-startups-in-crypto-theft-scheme-449026",
-      "fingerprint": "f906c762affd4a07",
-      "rejected_at": "2026-12-03T07:06:49.294589+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQYW0yelM3dmlFQTRiOWo0czVjbE0zUlh4dEhUbG9acE0zM3lfalZ3RmdZUEx6eUMydV9RS05QVWlyRWFBcWVyb1FRazQzeC1ZbEw4QllkNzZ1bFhhOEhrSWJoZlhpVEp1cVUtLUNybVdIYzVxM0lfLXpqa2hiNl9YRDBpRHJXSkdGM1lmSnVoaHVmX29fY1FNWktmNjZuQnlsN0hDbFdyOUxkRUphVGtqdF9Vd0swWVhMcVB5SFNucUw5b0VUcnNhS3l6VXVHTXVjc0pzNzk0TVRDQVY5ZTR2SEFqcHc4eDZPY2lUREtHUE9wREpYOGx2ZWVhQXpwTmVE?oc=5",
-      "fingerprint": "f728183d98b87d4a",
-      "rejected_at": "2026-12-03T07:06:49.294717+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWGtDNVAyNExkcndCTTYzdHk5c2hOQ09LcmVoZU00WXRWQWVSakN1VTRubzlOa3hhenJ6NlMwV1FRLUIwWF9GQWt1UWRDX2tOR1RwQnR0TUFMYThKOENFWUZBdEZ0eDgyUjNVdHR4YXg4ZjNBZGh4d3Z6TkJPODJwWG1KUVM0M1FsaWRHUUhEckpoemw5NDM5bG4xbU9wbzA0bkE?oc=5",
-      "fingerprint": "9428c652303909c5",
-      "rejected_at": "2026-12-03T07:06:49.294831+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://thecyberexpress.com/ransomware-recovery-india-first-72-hours/",
-      "fingerprint": "6fab9530b0b732e1",
-      "rejected_at": "2026-12-03T07:06:49.294922+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYThYbTVJcTc0TnJPQnpsWGFCd1hBQTJyQ2JiWjdBaS02UUNCX0dxUGZ6WnAxcHR0Ql9fT1g0VHB4VWpVNlRYMzI3NVFaNUg3WUx3V2JFN05vLXMzU1VTOXJuek9TMEwycmtPUjZZQjQxYVZuOW95elRucUhwTnR6UlQ1QU0tcndKSU8xalpDZVR6QU9tdkhsNmdELWdRUWs?oc=5",
-      "fingerprint": "e4b02bc36685b002",
-      "rejected_at": "2026-12-03T07:06:49.295018+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS054S2pZQ2M5YklGSnJCWGxWUjl5MUJRM2VGMWl4a0tvSm80cXBBS0xveFJ6QlllVXR6bnIzTmQwZ3ozYmkxSFdOMFpMODJjX0RGMFBEWWdFekZfSEdTa09pZE80Wk9FSFdXcnRscFhkemZ6SVZDc1VRbmJoVE5hdTZGOFRtTWkyVWFIV0lpUXZpeWQ1azNqZWlIc3RUYzFEdEVobDFoczZJY05KUlA0Q013?oc=5",
-      "fingerprint": "45ca14b4367260a2",
-      "rejected_at": "2026-12-03T07:06:49.295100+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbU5mVkJ2Mm1DVkpuWVpTaWE5SHd2dXY3MHBwdVBFcS1aU1pFTHhrQ3VfaHBFRzJlR3drVFJrNTZ6bDhEclhUOUY5Vmp4a0ZCb2licl96YTJFZkp3dVY3QkNNWDBpTFdiOW1vNlF0X1BhUmVUa0hzZ19TbjlfWGx3akRQTUp1QVlRQzVJZG5TWHpWOFdkT1hRbVNKTVJVREE?oc=5",
-      "fingerprint": "00e16d9ea662d624",
-      "rejected_at": "2026-12-03T07:06:49.295185+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-      "fingerprint": "a461fa5839e26dbe",
-      "rejected_at": "2026-12-03T07:06:49.295267+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
       "link": "https://www.helpnetsecurity.com/2026/12/03/sophos-enterprise-ransomware-recovery-report/",
       "fingerprint": "59993fbee5ebc3b4",
       "rejected_at": "2026-12-03T13:06:50.606604+07:00",
@@ -2074,13 +2018,6 @@
       "rejected_at": "2026-12-04T07:07:14.971111+07:00",
       "scope": "all",
       "ttl_hours": 36
-    },
-    {
-      "link": "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627",
-      "fingerprint": "5cfbb904da210708",
-      "rejected_at": "2026-12-04T13:06:42.522783+07:00",
-      "scope": "all",
-      "ttl_hours": 6
     },
     {
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTnNTbkRob2VPd29COEV0bGgyVWVKclZqdVZyVGxTNDB5VWFPc3ZVb01UWDM5a3RsZFBhQTloY1Mybm1YT09KUGtXVVcxSWYxVE0wYXFoVnprOE1RbEZjc3Z4RHpZTkczMGJXdkJZbllURTBkT2IxY1p3UzhHNW5TTGZWLTJOS3RXbWtYaFpIdFdGM2xFVkk0ekgyRnFqOXAyQlpqUUVjRHYzMjRMcDJrZjNR?oc=5",
