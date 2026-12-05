@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-06T01:06:03.418363+07:00",
+  "last_run": "2026-12-06T03:06:06.360449+07:00",
   "daily_posts": {
     "2026-11-06": 3,
     "2026-11-07": 2,
@@ -1986,41 +1986,6 @@
     }
   ],
   "ai_rejected": [
-    {
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTnNTbkRob2VPd29COEV0bGgyVWVKclZqdVZyVGxTNDB5VWFPc3ZVb01UWDM5a3RsZFBhQTloY1Mybm1YT09KUGtXVVcxSWYxVE0wYXFoVnprOE1RbEZjc3Z4RHpZTkczMGJXdkJZbllURTBkT2IxY1p3UzhHNW5TTGZWLTJOS3RXbWtYaFpIdFdGM2xFVkk0ekgyRnFqOXAyQlpqUUVjRHYzMjRMcDJrZjNR?oc=5",
-      "fingerprint": "c1d45dbb4696e55e",
-      "rejected_at": "2026-12-04T13:06:42.522893+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://therecord.media/ransomware-united-kingdom-ban",
-      "fingerprint": "24e38966447191f3",
-      "rejected_at": "2026-12-04T13:06:42.522979+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ3hxNXpITkdHTldTNEtrRl9LZnJ6V3dVTVRMM2thM0szdDFKWk9idWhtcFp6NlE4ZnZ1eU9Oa3pobUg5NWNQaGFJSHYyb3ducmNXMEdMUHA2UFBlV0YwWmVieXRXLTFjdUFFOHVsWkVwbENCQzRfc1dvTXhNN1Z4UA?oc=5",
-      "fingerprint": "9f88fe4f073e3d2a",
-      "rejected_at": "2026-12-04T13:06:42.523059+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdWJwRG11MTJuaHhJcUs5dHZRRWd2cmc3VmNlRFRBck9lUEVIc3F0Q3Z2aGxaWFB5UGJxcU1nc3ZPcTNlbVAwM1U5RVlycHFFT2VLSDBmRzZSM01fT3VQREZZTnVqRUozWGFIdHl0VlNrS0dlRVp1c19wNWF4RjJNOEE4M25fQ01aU1ZIbzkwbjU2YWR5c0dnSTktbllHSTM3N0hjSllhVFNWMnVTbkZ4Wjln?oc=5",
-      "fingerprint": "1ad4e360956ec155",
-      "rejected_at": "2026-12-04T13:06:42.523138+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
-      "fingerprint": "cadaf88a8f5ca4ed",
-      "rejected_at": "2026-12-04T13:06:42.523240+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
     {
       "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
       "fingerprint": "0e850d165409be0f",
