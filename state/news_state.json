@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-05T11:06:48.669523+07:00",
+  "last_run": "2026-12-05T15:06:49.728099+07:00",
   "daily_posts": {
     "2026-11-06": 3,
     "2026-11-07": 2,
@@ -31,7 +31,7 @@
     "2026-12-02": 2,
     "2026-12-03": 2,
     "2026-12-04": 2,
-    "2026-12-05": 1
+    "2026-12-05": 2
   },
   "daily_hot_posts": {
     "2026-11-01": 1,
@@ -1966,6 +1966,23 @@
         "openmage",
         "shells"
       ]
+    },
+    {
+      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+      "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "score": 70,
+      "fingerprint": "7036be0231b62647",
+      "day": "2026-12-05",
+      "posted_at": "2026-12-05T15:06:49.727443+07:00",
+      "kind": "normal",
+      "keys": [
+        "acronis",
+        "backup",
+        "manager",
+        "plesk",
+        "webhost"
+      ]
     }
   ],
   "ai_rejected": [
@@ -2068,13 +2085,6 @@
       "ttl_hours": 36
     },
     {
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNXZzSU1DNG1ycjFqd2FWeENQSEpGYjItbVllS1dwYXVJZDJiVGlQNF9wcWRTX3BsY1c2THpoTXBobjdLTTctVDVfOEpYNkgyT2lING9UMDJCa2txZ3B0b0l4YnpYOVF5T1NGWEFJaXZsTkg4a2RVc1haVGx6NF9vUmJB?oc=5",
-      "fingerprint": "9cf4fc1f662b5deb",
-      "rejected_at": "2026-12-05T07:07:07.494583+07:00",
-      "scope": "all",
-      "ttl_hours": 6
-    },
-    {
       "link": "https://thecyberexpress.com/weekly-roundup-canada-ai-breach-fbi/",
       "fingerprint": "2c797047dcccf27e",
       "rejected_at": "2026-12-05T07:07:07.494640+07:00",
@@ -2169,6 +2179,62 @@
       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOLWpjSnU0NHUtMkRtUGVNTTZ1MFVzb2t4VHctLVM4dDFYbWRvU01XMTBJME1UaEthbzNsbFBnQjM3RWUyd1hhZFFWWFNjQ1M0MXZNUXo2Y1Z3ZFNVNXRNUGFxNVQ5SVgyczY3WWljM2lYd29zZ0RhTkpyUllQTWVEdlljOHhQZm9FWlNEZ3dza09Dc295QV9OQmdySFphckd3VW1EQ3dLRXV2ZVhhLTVYR1dRRG9lZ1JYRU9OWXVHbHV6dEZQb3lRbVNOWTlmMUxFMmhSUkZiZDFZYlZtcGNaZnlTT3AxdTBrRG1McXB5OFU?oc=5",
       "fingerprint": "e0b15cb43d2f5e43",
       "rejected_at": "2026-12-05T11:06:48.669401+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNM3E4bFpQQ092V0h4U0Y3TEpYRXNSWmdDR3docFdhWEVkQktNaG1vRkRYX0xtdFotTWtPaHN6Y3ZyVEl3clBRdTRuZ1JTcnZDNy05YVVSR1Vxa1NEZnpiZ2FWcTVxZ2ctMm5BU3RBN0VHTkhZSzhvWGFVVVNtZTVOblEyalZHSWJaTERNUER0YXI0NjNvQWt2aENKN2dWQ2twLWJHcjhaU3Q5RWQycVVOaU5NLXVsSGxfMC1Qczk1Y1JPYjRpRlE?oc=5",
+      "fingerprint": "83de5b6fd71edc91",
+      "rejected_at": "2026-12-05T15:06:49.727673+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNXZzSU1DNG1ycjFqd2FWeENQSEpGYjItbVllS1dwYXVJZDJiVGlQNF9wcWRTX3BsY1c2THpoTXBobjdLTTctVDVfOEpYNkgyT2lING9UMDJCa2txZ3B0b0l4YnpYOVF5T1NGWEFJaXZsTkg4a2RVc1haVGx6NF9vUmJB?oc=5",
+      "fingerprint": "9cf4fc1f662b5deb",
+      "rejected_at": "2026-12-05T15:06:49.727751+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVDlNT2s4NnF3alozWmxNRWZVRnZNNGJWY0FYd0hvdGM0ZjlLWDhwVFRxeW01X3hsNk50MHZzOWF5eEo2ay1vVHJGYlpTSDhmSjh0WDdEMVl3SFA1TnlDVEJTWGx5dGlhVzV3VnJMR3NOcklCTk01MjY2MlZIcVdQd0hZS3UtdGxDRXNaUVY0ZktTd1Q2LWpOd0JaS1doSXY4c2VTQ25Pa1Q4YVprSEV3?oc=5",
+      "fingerprint": "0e3c20f990ae42d7",
+      "rejected_at": "2026-12-05T15:06:49.727800+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
+      "fingerprint": "b61ab94a3c37f086",
+      "rejected_at": "2026-12-05T15:06:49.727849+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHSjVGZmtIZkNyQmkzbTdQTnVJeWJOVjlub1dzYnlzWEhzb25JTFJoa2dFZjRlSzIydno4NGdGUHR1WFMyR01GTGdwSkJZSVVCX1NzejUxbkNhRGxNUG41WUZpOEN0a0U?oc=5",
+      "fingerprint": "32afe5abcea550bb",
+      "rejected_at": "2026-12-05T15:06:49.727893+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONV9pVkljM0tfaDlFQV93cFRTdzB4UldLYWw2ZUJYYlpFX1lzS2xOUEpGTVo4dmp5T0Q1aVFTNWlCRHNHYzlqMFFXU21PN0IxcTV6cEU0Y1VvSUtyOWQ4MmRWd2F2QzhMd1h6N3JiaG12ckNPcXF1MWozOWhXSnRpaDZMYjRDU3k4SHZNMDd2NTVhLTJveTh1TlJhOTVsRlI3VGNTczdmbVJQTklDbGc?oc=5",
+      "fingerprint": "ab9381016e159b92",
+      "rejected_at": "2026-12-05T15:06:49.727937+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQRk5BS0Y4TG5acG52bnUxdWhENzk2YnBUNk9IbkNFXzVnc2pDVEdRUk5oN0d3dmJRekE3aEtzXy1FS004NGZRa2g1N1hLRzFRX1E1Mi11MjM2RnJFTWhqVnYzdF9TZjNHTTYzcTc4MVhUcWhGbTZmOHNzQWdENlU?oc=5",
+      "fingerprint": "69e37c8d81e1b2db",
+      "rejected_at": "2026-12-05T15:06:49.727983+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZS04YXZTNGZHbkRUQlY0SjVLYjNpV1lsNDVwR2JuaUpuTHJTemhIUzh2ekY0c25wSVBKcVlkNXNkQ3RVVHVYQW9EcFVlYWVSeEdaRDNEQVpoU0lIYmxzcUZJNTlEblhnSTdvU2ktU1Y2bURqbmJSODhqc1lzX1k1dnY1TVJ4WTQyVmUzeVpvUWhmNmJZM3RndVN1bDZXdlpkR09ONGJkRWtEMHM?oc=5",
+      "fingerprint": "3d2e378624a5508d",
+      "rejected_at": "2026-12-05T15:06:49.728028+07:00",
       "scope": "all",
       "ttl_hours": 36
     }
