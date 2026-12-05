@@ -1,8 +1,7 @@
 {
   "version": 1,
-  "last_run": "2026-12-05T07:07:07.494877+07:00",
+  "last_run": "2026-12-05T11:06:48.669523+07:00",
   "daily_posts": {
-    "2026-11-05": 3,
     "2026-11-06": 3,
     "2026-11-07": 2,
     "2026-11-08": 1,
@@ -31,7 +30,8 @@
     "2026-12-01": 2,
     "2026-12-02": 2,
     "2026-12-03": 2,
-    "2026-12-04": 2
+    "2026-12-04": 2,
+    "2026-12-05": 1
   },
   "daily_hot_posts": {
     "2026-11-01": 1,
@@ -1949,6 +1949,23 @@
         "vulncheck",
         "#200"
       ]
+    },
+    {
+      "title": "OpenMage Magento Zero-Day Vulnerability Actively Exploited to Deploy Web Shells on Online Stores",
+      "link": "https://gbhackers.com/openmage-magento-zero-day-vulnerability/",
+      "source": "GNews EN Zero-day",
+      "score": 68,
+      "fingerprint": "433733d80f1894a3",
+      "day": "2026-12-05",
+      "posted_at": "2026-12-05T11:06:48.668578+07:00",
+      "kind": "normal",
+      "keys": [
+        "deploy",
+        "gbhackers",
+        "magento",
+        "openmage",
+        "shells"
+      ]
     }
   ],
   "ai_rejected": [
@@ -2103,6 +2120,55 @@
       "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
       "fingerprint": "1dc192ac338d3bbc",
       "rejected_at": "2026-12-05T07:07:07.494824+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+      "fingerprint": "a0f5272a1a53ea9a",
+      "rejected_at": "2026-12-05T11:06:48.668867+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNVJyaE1wU1NJS0otZVlEZi1DRHdKa3EwRVF0THY1bTRwNXE5WVBRZnNJdmlLWFl4LWJfamZ0dUJ3NklsTVlBcDNlSE9rTFdBTnZ1YjVIRDA1UlJEZlB3dElmYmVGUllLNXZvdXJ1MDMySGRDanVUUVpIVGZTaHRpOVA5MVhqbTZhNHotUHhKdURWMzk0Njhwam9UWS01WU9NYkc0dW9CcndtTWJDSDV4LW1Nd3dkLXFVVGRndFY5RFVVaEtYTVhqYjJnUWJzejFIazU4OTJwOTN6N0Zl?oc=5",
+      "fingerprint": "7730582f4b15873e",
+      "rejected_at": "2026-12-05T11:06:48.668972+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcEZvTUh4SkJ2SkZWSTJIaU9XU2w4UFZWclNrWGRWeklYTThPdXZzbjFyRWdCTnpWZ0ktMHotYjZtNlAwVFNSanZiazQyb2VlOG0xazFIdHk5TWtEV3FZYzVnMzJ4Nm8xa0tqWmIwdVRRazM1OGMwSVc0R2ZtYWJVbDRrbDRUU2xRcXZDY1F4YWlqRFRJNjU2VFR4WTVFaEhaYUxV?oc=5",
+      "fingerprint": "a5a1c94b42569fc5",
+      "rejected_at": "2026-12-05T11:06:48.669052+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://thecyberexpress.com/canada-cyberattacks-armed-forces-portal/",
+      "fingerprint": "322885bcc0d345b0",
+      "rejected_at": "2026-12-05T11:06:48.669133+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+      "fingerprint": "6f819282b8a2da0c",
+      "rejected_at": "2026-12-05T11:06:48.669233+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTFVKV3o2eDJRR3ZMejhZbG5JMWx3UFpIWVMycl8yWXdNRWVMZGVGNTF6WkFUVlhtVjBqLTRtOFgzenl4WkZ4QUliZzQ5SXZoTmFaV3RxV3pqUUlJX3hPOXNkenU4eUx5Wjh0czRvR0hUZ3FUbkVFOURXa0ttM0YxMTd4ME1GYVNmMmdHUEF2cC10LUVvZ1NUVHhjTTFlLWtncklOaGdzaWZwOEYzOEsyRGRmLTdiSWZXTW1ndXdNVkxlQ2pycE8xa0lxSEtXdw?oc=5",
+      "fingerprint": "a59d229433294cc9",
+      "rejected_at": "2026-12-05T11:06:48.669319+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOLWpjSnU0NHUtMkRtUGVNTTZ1MFVzb2t4VHctLVM4dDFYbWRvU01XMTBJME1UaEthbzNsbFBnQjM3RWUyd1hhZFFWWFNjQ1M0MXZNUXo2Y1Z3ZFNVNXRNUGFxNVQ5SVgyczY3WWljM2lYd29zZ0RhTkpyUllQTWVEdlljOHhQZm9FWlNEZ3dza09Dc295QV9OQmdySFphckd3VW1EQ3dLRXV2ZVhhLTVYR1dRRG9lZ1JYRU9OWXVHbHV6dEZQb3lRbVNOWTlmMUxFMmhSUkZiZDFZYlZtcGNaZnlTT3AxdTBrRG1McXB5OFU?oc=5",
+      "fingerprint": "e0b15cb43d2f5e43",
+      "rejected_at": "2026-12-05T11:06:48.669401+07:00",
       "scope": "all",
       "ttl_hours": 36
     }
