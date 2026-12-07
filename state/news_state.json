@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-07T17:05:22.795167+07:00",
+  "last_run": "2026-12-07T19:06:02.941235+07:00",
   "daily_posts": {
     "2026-11-08": 1,
     "2026-11-09": 2,
@@ -2349,6 +2349,13 @@
       "rejected_at": "2026-12-07T15:07:00.032340+07:00",
       "scope": "all",
       "ttl_hours": 36
+    },
+    {
+      "link": "https://thanhnien.vn/dung-ai-tao-600-trieu-ho-so-ca-nhan-gia-de-gai-bay-tin-tac-185261206082548515.htm",
+      "fingerprint": "dbc7ce42b9be172e",
+      "rejected_at": "2026-12-07T19:06:02.941095+07:00",
+      "scope": "all",
+      "ttl_hours": 6
     }
   ]
 }
