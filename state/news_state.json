@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-07T21:06:03.898393+07:00",
+  "last_run": "2026-12-07T22:12:55.010515+07:00",
   "daily_posts": {
     "2026-11-08": 1,
     "2026-11-09": 2,
@@ -61,7 +61,7 @@
     "2026-12-03": 2,
     "2026-12-04": 1,
     "2026-12-05": 2,
-    "2026-12-07": 1
+    "2026-12-07": 2
   },
   "posts": [
     {
@@ -2066,6 +2066,21 @@
         "sunday",
         "#145693",
         "@microsoft"
+      ]
+    },
+    {
+      "title": "DoorDash hack allegedly exposed 274 million email addresses",
+      "link": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+      "source": "BleepingComputer",
+      "score": 75,
+      "fingerprint": "4a54f7d34b166421",
+      "day": "2026-12-07",
+      "posted_at": "2026-12-07T22:12:55.010222+07:00",
+      "kind": "hot",
+      "keys": [
+        "doordash",
+        "pwned",
+        "#274"
       ]
     }
   ],
