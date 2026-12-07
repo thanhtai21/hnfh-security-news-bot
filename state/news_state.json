@@ -1,8 +1,7 @@
 {
   "version": 1,
-  "last_run": "2026-12-07T07:06:53.501422+07:00",
+  "last_run": "2026-12-07T10:28:11.818840+07:00",
   "daily_posts": {
-    "2026-11-07": 2,
     "2026-11-08": 1,
     "2026-11-09": 2,
     "2026-11-10": 3,
@@ -31,7 +30,8 @@
     "2026-12-03": 2,
     "2026-12-04": 2,
     "2026-12-05": 2,
-    "2026-12-06": 2
+    "2026-12-06": 2,
+    "2026-12-07": 1
   },
   "daily_hot_posts": {
     "2026-11-01": 1,
@@ -2030,6 +2030,21 @@
         "times",
         "trung"
       ]
+    },
+    {
+      "title": "LG Energy Solution halts battery production at every plant worldwide after suspected ransomware attack",
+      "link": "https://app.dealroom.co/news/note/lg-energy-solution-halts-battery-production-at-every-plant-worldwide-after-suspected-ransomware-attack",
+      "source": "GNews EN Breach",
+      "score": 70,
+      "fingerprint": "5f8da6d81d9f966c",
+      "day": "2026-12-07",
+      "posted_at": "2026-12-07T10:28:11.817999+07:00",
+      "kind": "normal",
+      "keys": [
+        "dealroom",
+        "energy",
+        "solution"
+      ]
     }
   ],
   "ai_rejected": [
@@ -2139,13 +2154,6 @@
       "ttl_hours": 36
     },
     {
-      "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOTVZ6bWNhM3diUl9Wb05TMVpsUEpHQ1dIck1GblczODFJUUl6bjl2QlZkUE9PVzhjYklST3hGZTZkalljcERDM0Q3cURITHduWWdDVFZqeV9pMENqSlN1RE1kbGJxX2d5clBISlQ5WXlOU3J0dUJRVXNlTi1rbmNEbXpQdEtLV0ZJNHFlNVVCZV9mYk5LZk5mbW1jQjNBcTR2RnZZaW9sSWJHWndxRkRmcjc4ZEc0TlAyUW52OU8wTlJsYmRTS1lBR0FBd3IydklUazJWQWVlNlhmY0RJbzBDaVlUMjRSYklOWkdaQzMyaDlWRmlaQk5lWjRhWlE5RmZFdkdlT2xKSjVRdFRLcWtGcVplbzRxZkJfdDRSS3VCWU16VGNoTHVIeGJaTk9pR3RBVWlJZFE5dUJ1eXJ3WGdHdzMya1lza3c?oc=5",
-      "fingerprint": "5f88c9e6f97cc503",
-      "rejected_at": "2026-12-07T03:06:03.988171+07:00",
-      "scope": "hot_only",
-      "ttl_hours": 6
-    },
-    {
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92U3dFQVMyc2w2YktQaFZtVWtNa2EtQ21oTkthbmRtRWpGR3NRdlB5WDNyWG9rSUIyd1ZnNUh1ejBGMlNNNG02c0ZucXJ6dGlIT1BWelpjTUNURjE0am96WkVKWFFUNkk?oc=5",
       "fingerprint": "473b1f741273d81d",
       "rejected_at": "2026-12-07T07:06:53.500892+07:00",
@@ -2212,6 +2220,69 @@
       "link": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "fingerprint": "e897a03ea0fe1fb8",
       "rejected_at": "2026-12-07T07:06:53.501348+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://thanhnien.vn/dung-ai-tao-600-trieu-ho-so-ca-nhan-gia-de-gai-bay-tin-tac-185261206082548515.htm",
+      "fingerprint": "dbc7ce42b9be172e",
+      "rejected_at": "2026-12-07T10:28:11.818238+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTC15ajJ6MzVVTkRSUTdxMXFHbE51czY0UkpLOExEQ0dVSFBPY2Z6VGRyUVRKbzJReTA5YkJBYm1TUUdDeU01SmRfbWQ1ZkpmX2hMNXJYVEpENUNUT2JTaTEzYTEwcndDQi1KS2hqdDhRSS1kSzVwdjBQNXNraS1fU0lZSjQ1b3lGa2x1Njg3N2pJX0kxSEdueDloUHZDRGVoRFA2dEJSeHkzOFhtRGptaGRR0gGyAUFVX3lxTE5MLXlqMnozNVVORFJRN3ExcUdsTnVzNjRSSks4TERDR1VIUE9jZnpUZHJRVEpvMlF5MDliQkFibVNRR0N5TTVKZF9tZDVmSmZfaEw1clhUSkQ1Q1RPYlNpMTNhMTByd0NCLUpLaGp0OFFJLWRLNXB2MFA1c2tpLV9TSVlKNDVveUZrbHU2ODc3aklfSTFIR254OWhQdkNEZWhEUDZ0QlJ4eTM4WG1Eam1oZFE?oc=5",
+      "fingerprint": "2b0062814a1537d4",
+      "rejected_at": "2026-12-07T10:28:11.818329+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQnhISVRMRW1aT2RKcTlXXy1vSWxDTDZORmpxbFZMRGM0Z2tjajF3T3kyWHdfcjRWWTBMVnh5em8tZFRDaElnT0tCUEhKd1RhYjFIakpMV1IwaDFZSDhNRGhxNVo4cmtKX3BFZ3VaZHFhVWlieXRvSDA3czBFbTJxdEw2ZnV0VWJROU4xTkl4OWR2T3h5VHpV?oc=5",
+      "fingerprint": "6ca6130b3bf63763",
+      "rejected_at": "2026-12-07T10:28:11.818392+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcHFzNjNJTGNzOEg1ajNpenE0N0x0VnN0eVhnYlp0dW5BUkZTU1JsalpqcklRZW9kelI3V0pKTW94eWNwOEV1S3E1Z0VLejByX0k0Q2F3Nm15T3pvbXdqN0NEMGhiUFk5ajhJdm0xWDNkQlVwby1BZzRINUJvUnZKY0ZxaGN4SWJMcHBHakdJMFU2d3YzTS1RUmpST0tIU3BVMk9iQUtXQmxZNElCcnJyY1FlUGMwOVZ1MGhmTml4ekJoTmJoNXhjcVdRcDhJbER1RF9XNmJScw?oc=5",
+      "fingerprint": "f2547995a50d54ce",
+      "rejected_at": "2026-12-07T10:28:11.818449+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRVc3VktmUW9lYUxzdGhUT1c3aWJIX2FzUUxZXzRST3c1Z3ZJOFlFSGFWeklHUVZ3YTZudG1RWU5CdGhvb1dOYVd4c1N0ZkFIbFgxVldxT0dIN1Jid3FMS1YxZU5WaG1pdGxFejZfQ0J0VHRRM2VMVngtUDZlWjFkamRBUE14aGtWWl8wSl9JRTZpd3Q3MWNoZHI2S2tYM3RBMk1KRzBRU2Y5QjhjZUZZ?oc=5",
+      "fingerprint": "e7ab0d0dc45dc868",
+      "rejected_at": "2026-12-07T10:28:11.818504+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbDBXSG5YcW5SZFUtY3lraXJnRG9WQW1YajNSQlBLRWZIWDVYMl9kUGhpMWR3Y3Vyem9QVFdZNXkxbjUxcGFWS1V6ODlLYW5nMldBbGREdm92VVJKMXc2ZHNoejZGel8tVmdfVTBLT3BkM21odjRIVEdDMDRiaEd1VkpIdUhDTkNfYTZoY2R5M3JXelg0N1BlZnNqeVVFLTR1ZHBFSmxySjVlNVIxSGRKQkhn0gG3AUFVX3lxTE5BWjRhR0J3WUs1U2dmSUUzdDQ1YnhWR0ptcXY0WkV6bG9ITERRMVN5aU1ycEdmTkZ0Z20ycnNPdlZzelRaUjlQV0M4T29rSVRCaG9hX2drMVA4SUtTR2dMRnFjclBfa3hnRUpweFlhWUNjZDI3Zm1Oc0F6dlRCV2ZGdTRMdl96dHNjWjA3WFdscWZZRXNLbXRqS0lhTlFTS3pLMVN4VXFFOGRiMW1aOFk1TWdIc3VBMA?oc=5",
+      "fingerprint": "78ff4742858ed823",
+      "rejected_at": "2026-12-07T10:28:11.818559+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR0Zkb0x0djBBV0xBX2dZRHAtSG03ZTF6ZWZHNG1tcWpsWDVoNGRVX2ZxY1BjQVpjcGo3YjB4OXdwMTgycXE1clhZWDhVdGN0eV9QRTN6T0lZV0xPR2Nfay1FYWNxTUhwRkVEOElqZmJRYzV3ZmVMSnhHd2R3bHQwdXBBMzZ1dDdBR0N6NHR3?oc=5",
+      "fingerprint": "6223ef801c219346",
+      "rejected_at": "2026-12-07T10:28:11.818614+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+      "fingerprint": "80314175594bf0f8",
+      "rejected_at": "2026-12-07T10:28:11.818670+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWnM0U0w0YkFiOWNHTDQtMWJwVVZFcC1OZHRDNkQ4U04yZ1ZZcnZLQlEyYWFMaTlfNVFiT2pHOHVEOVcxNHgxb1U2WWx6ZGltZ0lGTmhReHI2MEVKdjNZQVVwZW9nbWFtZ2lrSkhJcGVQZzBBN05mM1Y4cWNhb0VTN0FyY1N4OUFJNmRWcHZ3UXhPOTUtZ1NOWkJNWVVKMVpJWTczXzNJSWV5ZWR1MWxTbTdUWVpYaW52MXE4bQ?oc=5",
+      "fingerprint": "d7c7fcf76cccd9de",
+      "rejected_at": "2026-12-07T10:28:11.818724+07:00",
       "scope": "all",
       "ttl_hours": 36
     }
