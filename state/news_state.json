@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-07T04:50:47.158765+07:00",
+  "last_run": "2026-12-07T07:06:53.501422+07:00",
   "daily_posts": {
     "2026-11-07": 2,
     "2026-11-08": 1,
@@ -60,7 +60,8 @@
     "2026-12-02": 2,
     "2026-12-03": 2,
     "2026-12-04": 1,
-    "2026-12-05": 2
+    "2026-12-05": 2,
+    "2026-12-07": 1
   },
   "posts": [
     {
@@ -2015,6 +2016,20 @@
         "teamcity",
         "#136858"
       ]
+    },
+    {
+      "title": "New York Times : Tin tặc Trung Quốc sử dụng AI đứng sau các tấn công cơ quan chính phủ Mỹ",
+      "link": "https://www.rfi.fr/vi/ch%C3%A2u-%C3%A1/20261206-new-york-times-tin-t%E1%BA%B7c-trung-qu%E1%BB%91c-s%E1%BB%AD-d%E1%BB%A5ng-ai-%C4%91%E1%BB%A9ng-sau-c%C3%A1c-t%E1%BA%A5n-c%C3%B4ng-c%C6%A1-quan-ch%C3%ADnh-ph%E1%BB%A7-m%E1%BB%B9",
+      "source": "GNews VN Tan cong mang",
+      "score": 80,
+      "fingerprint": "5f88c9e6f97cc503",
+      "day": "2026-12-07",
+      "posted_at": "2026-12-07T07:06:53.500666+07:00",
+      "kind": "hot",
+      "keys": [
+        "times",
+        "trung"
+      ]
     }
   ],
   "ai_rejected": [
@@ -2124,32 +2139,81 @@
       "ttl_hours": 36
     },
     {
-      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5jdVhVcXFYVDk2X0xrMzhaNUVPNjZkd1R5by10WEFTRlZ3MkNobW5XaU5PeUhJVDBpVlU2SUR6Y0Q?oc=5",
-      "fingerprint": "adb2417137c3e75b",
-      "rejected_at": "2026-12-06T23:06:08.751923+07:00",
-      "scope": "hot_only",
-      "ttl_hours": 6
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSWwyb29fNWN5eGFxSDZvSW1rNjNzRHRyeE5oT1dWT1VUemxjdktNR1lMQzdRN0UxSmhIVXNWdjh5a25JRlI3WFk1cWtLanREcHEzQlQ4d0lQQjRtRzZFeUZ4UW9oOElKSU05NzVjOUNkMk53ckFrR1VlUS05MjFpbnVXMGdBOUd4eEdFY1U5VVVINERsamkxQnQ2aVFld0dvQVFtcFFiUm1fbWJ1czB5SNIBtgFBVV95cUxPZkc2N1ZIMTF1a0FVUzd3d2JsQkNYZk5BTmRNQXJjY21kTUZ3cVk1LWNMTVdnMmhrZEhUTHY3ekgtWUU4MGU5RUZWeXZpWk4xTWNQLWZFbmJSQmhqVUR4eVd5U01FSjRaV0Y3eHN3N1dOd0c0YUVfWWpVazZUcmJPZlFMb2lCUGNUa3JxdG9CcUxFb1dVSXhsbURSQjlTOW9IN016YXpXMW1BZjJlV05Pc0Y4dlVYUQ?oc=5",
-      "fingerprint": "b11b79e9820ea9f3",
-      "rejected_at": "2026-12-07T01:06:03.823839+07:00",
-      "scope": "hot_only",
-      "ttl_hours": 6
-    },
-    {
-      "link": "https://thanhnien.vn/dung-ai-tao-600-trieu-ho-so-ca-nhan-gia-de-gai-bay-tin-tac-185261206082548515.htm",
-      "fingerprint": "dbc7ce42b9be172e",
-      "rejected_at": "2026-12-07T01:06:03.823933+07:00",
-      "scope": "all",
-      "ttl_hours": 6
-    },
-    {
       "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOTVZ6bWNhM3diUl9Wb05TMVpsUEpHQ1dIck1GblczODFJUUl6bjl2QlZkUE9PVzhjYklST3hGZTZkalljcERDM0Q3cURITHduWWdDVFZqeV9pMENqSlN1RE1kbGJxX2d5clBISlQ5WXlOU3J0dUJRVXNlTi1rbmNEbXpQdEtLV0ZJNHFlNVVCZV9mYk5LZk5mbW1jQjNBcTR2RnZZaW9sSWJHWndxRkRmcjc4ZEc0TlAyUW52OU8wTlJsYmRTS1lBR0FBd3IydklUazJWQWVlNlhmY0RJbzBDaVlUMjRSYklOWkdaQzMyaDlWRmlaQk5lWjRhWlE5RmZFdkdlT2xKSjVRdFRLcWtGcVplbzRxZkJfdDRSS3VCWU16VGNoTHVIeGJaTk9pR3RBVWlJZFE5dUJ1eXJ3WGdHdzMya1lza3c?oc=5",
       "fingerprint": "5f88c9e6f97cc503",
       "rejected_at": "2026-12-07T03:06:03.988171+07:00",
       "scope": "hot_only",
       "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92U3dFQVMyc2w2YktQaFZtVWtNa2EtQ21oTkthbmRtRWpGR3NRdlB5WDNyWG9rSUIyd1ZnNUh1ejBGMlNNNG02c0ZucXJ6dGlIT1BWelpjTUNURjE0am96WkVKWFFUNkk?oc=5",
+      "fingerprint": "473b1f741273d81d",
+      "rejected_at": "2026-12-07T07:06:53.500892+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "fingerprint": "5a713200df9b7927",
+      "rejected_at": "2026-12-07T07:06:53.500962+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYnJIS3BscDZtMHVPcEJjZnhEMkg3ZUZEb3RYeDNHbjhqdmVxbzJmdE51OHZuSTQ0dW5GREtSbE9lRlVQbDQwUFZkX3pSblZrN005dUl5LUJOS0thbHVFWTFycVBvSEZzRzlOTVRVWmRmcFNHZEIxb3BNVzVYYkVrOXJnWWxMMFBOR19KVWFIVXZmaUpwVV9Z?oc=5",
+      "fingerprint": "487933daf25d80e7",
+      "rejected_at": "2026-12-07T07:06:53.501012+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "fingerprint": "32b463f1e7ebf51c",
+      "rejected_at": "2026-12-07T07:06:53.501076+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNmd6eHVkdi1aSC1OdVJVVnVuMGNMbjZVYmgxNXhORUNkckpGbHBTdzF1QTloUlJIRWNKd0ZxR3lGd3lvOWVNZHVrOWx2VlI1cGVMTkg3Zy1fUWpBd0E2Wko1RThLTDJHdlVmdGFvRVI2dG52dm43b1Y1OHJFSEoyS095d2gzTnljdW8yMlZqNmYwZmxIQXZOY1R3S0p2Z3NXeENaaEtQRQ?oc=5",
+      "fingerprint": "bc689540a9c8080c",
+      "rejected_at": "2026-12-07T07:06:53.501123+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTTVPc1JMQlBsbW9qdFBmbkloTjFWVWNCVGp2VHlQUmhMeDU4cTBqS2dvZkplVlhIbnJ6blZBdzJjRlh3TGR1ekl6MUNidnV3YzA5bXdpd3dGTWNZa2p5VG1vR1Y2eXlCUHJJbmFVb2l0bkRCLWpZQ1VCcjQxOWdtQXU3WnQ4RE5qV3dCQ0V6aWx2MlFMU1VuaVlIbk1WMEI2Nk1zN3VTSUdVS01hQ0dka09WcXd4VkpZc0N3cE5HMnl2TkR6U0ktekdHTktKQXVlRVFfMm1iQXV4LTlxa3NOd2szeTlrUGEtVHc?oc=5",
+      "fingerprint": "4c8ec5eee8525b5a",
+      "rejected_at": "2026-12-07T07:06:53.501168+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1zTjNzLUtyU2ZlT252VjhYYkFKMnE2dkNqTUtCcDZJR0t1OUpuMEM1SE1xWjV3YlFVMXpyZHBQS0ROblV2TVR5UTctNkpfTkl0d2xDbUY2VFFCbDdibEQ0SjVTZVh4YkhSLXNjVWpCLXVrN3gtd1J1VlhvRUxqUdIBfkFVX3lxTE1zTjNzLUtyU2ZlT252VjhYYkFKMnE2dkNqTUtCcDZJR0t1OUpuMEM1SE1xWjV3YlFVMXpyZHBQS0ROblV2TVR5UTctNkpfTkl0d2xDbUY2VFFCbDdibEQ0SjVTZVh4YkhSLXNjVWpCLXVrN3gtd1J1VlhvRUxqUQ?oc=5",
+      "fingerprint": "1ef506c2e1aa19ff",
+      "rejected_at": "2026-12-07T07:06:53.501215+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVDZrcVVqdHEyU284Z2Z6WHl0VDlwMnE2MzhIM3psOFBaRDBrOG1YWGtOakY1TFBZYUVsaGtudmVNMF92MFJObnlVQjBxN1VWanJzZklJSmVJeU5RM1N0bTB0eW9vckU3VUd2MTZkQXBIZ29EZmwxNlhhX0pCTmp0ZXFpTWd6UQ?oc=5",
+      "fingerprint": "ef730193f378f0a6",
+      "rejected_at": "2026-12-07T07:06:53.501260+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaVlFWmVQS21jOVNiajBkTDF3ZWs1NjRBNXE3V0V4ZzNlQVZ1VlpjRi1SQzJEMy0xazU3Z09FODJUNWdDSU5wbkR6THVXMi04ZGJOWUFVd1pTMWN6VlVUZTdrT21rUEhVRl9ITG1zazBiU0ZpeEtRaEg4WTlPRlpaU0xCUmJYN1k50gGOAUFVX3lxTE42c3d1U3pvQXhqU2hmQUxnU2VPV0VoQWxqclBDb0dSU1ZEX0tRVWk5ZGxIbkY1U1lTeVBmLVFNRFBTWmFCSVdtLU9PdllkT2FNV3ZPVVQxRm1vTnZMSUxxN3g5aTFHdlgxRjFDYlJXRHJLZVhPQ0MyX0YxWEdSOGlxQW04ZVJ5UFp6QTBxS0E?oc=5",
+      "fingerprint": "c1cb1d11778a25aa",
+      "rejected_at": "2026-12-07T07:06:53.501303+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "fingerprint": "e897a03ea0fe1fb8",
+      "rejected_at": "2026-12-07T07:06:53.501348+07:00",
+      "scope": "all",
+      "ttl_hours": 36
     }
   ]
 }
