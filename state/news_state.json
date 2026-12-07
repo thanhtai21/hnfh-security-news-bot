@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-07T19:06:02.941235+07:00",
+  "last_run": "2026-12-07T21:06:03.898393+07:00",
   "daily_posts": {
     "2026-11-08": 1,
     "2026-11-09": 2,
@@ -2070,55 +2070,6 @@
     }
   ],
   "ai_rejected": [
-    {
-      "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-      "fingerprint": "3c0ff5a6bfdeb636",
-      "rejected_at": "2026-12-06T07:06:52.664087+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbjZNa21Fcl8yLVBLdW5iTTV3dG82RGFheUc5LW8xbDRiNGhUWXc1NUR3c0U3LVplQkRIR3hzUE0xOEFlOTNXeG5BdENfSHB5cWFmeVpMSENpX19LN1gtaG9iLXBUa2YtRmxmWEVnQUxKOFQycVZhZkx6RXRRa3Q2Rk9HT1RKNjNIc2FjY29vckJWenpOaG1SWm13UWxVSGdLT0haaXpIb1IzNnNqcTBuRmFHRGxZeTZ2SXo4SGVB0gHDAUFVX3lxTE9rd0M3VFRMWXVEUEhDWlE5SFo1cm5NbVZmV0wyOTZMVjItRlFZR2RWSDF2elliNTVnaDFObWxlMTZDNUVJNC1HN1NmQ2hOcVlnZ2Z6MWtZZDNsT1BtV2J2M1VCbkM4Vkx5MWFlb2dsZW8yWkc1N3JEZXd5Z3o3cnBKN0R4SkY2V0FDUmRzXzJsczdKSlh5YllsMlFqRm84eEZDUGQxTUJxT3UzamJCeFdBY0tqLUI2WFFoV0o1bmhMTm5Zdw?oc=5",
-      "fingerprint": "444801ee1d62810f",
-      "rejected_at": "2026-12-06T07:06:52.664158+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxU3p6Tmw4bkRxX3FTY0I0VzN3RjRVelJtXy1RMFppTVFIaWpzUUJuOTZ4M3BQeVlBRVc2OEtWY19KWndoVFI5Z29iV2l3SkJNZmRNRG5pV2tPTzhIRzk2dnZhUG40RGQ5LWwteWNVaFN6QTQ?oc=5",
-      "fingerprint": "32d8e3d886610455",
-      "rejected_at": "2026-12-06T07:06:52.664209+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbTBfSXR4dXFUWTlaTGV6LVQ2eHlCLUR0T3VhbzVpZk1fdU96TUY1OUZaS2phVW54czBTSms4akROS0REWXpHUGxIOE1VcUxTOXljVHZ5TnBCZ2hLTlNrcW9JaERTZ1VFYXItcE5NcnlpM2hDYXYtcEhOYkpkNklTVVZMRlFxUjFfZ2FFTU52bW53UGJEeDFoVFE0dXQyWUFYR0FrQ2NWdC1sVmE0WWJQOGFqSldjVDY5R0NEZNIBwgFBVV95cUxNaklHbTNzR0hBcmJmZGxyX3dlOEZtcDNEZnlLVEl2ZjdsazI4Wk8waVk5NzNrcmx1eG0tUFVSanpHY1JQY3JsWkhDWlNDTWc1SWxNdFpncDBFRXhhTUZ5LTk5QnVLVlNzTzZKRk1QYUtpTHRyRTF6TW1mdHhRWExrWk43MGJud0ZhTXphM3FxZktlVlVTSl9BV3dYdUplZDRleVZyMDBWVnNvTUlqa2VocW9JeXhpeVBrSVctVWl3WHVqdw?oc=5",
-      "fingerprint": "b51adbe71b7364ad",
-      "rejected_at": "2026-12-06T07:06:52.664257+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd1MydHdKN2dOb05peW5yVW9IS012VkpySUtGd3M5VzN1V2J4YkFxQ3oydU5vUG5OblJkR3JYTENZUDdDWW1QLVNGbVNNZ0dNTVp5QnRNaC1yMmtfQ0tEUVh1R2NMLXl1N2VFaHozYVFaVUpyMEltX3BvaUtLbVNyS0ZENHBZcjZYOUk1UzhpX05ocW9XRUs3bU45TzR1elFm0gGmAUFVX3lxTE5YTk9zemhYdTRvVVFVcUxtazBYbFNOejZ3Ul9OMS1zRzJQSldieWp6TU56RHhrTEJyVEliQzJGQXNsYklyVXZYWVF0V1hzQW0xRFhGclZoaHpGdERFVXRMbkhudUVaSEtPbEpuNGQ0NkNxSy1SRk8wY2RiYzJBZkpLOUxLbDZrNlVwV3NmcVFQRWJJWXJYbFgwbVBTd0VGQ0U0ZUdYVnc?oc=5",
-      "fingerprint": "932b3f5474106340",
-      "rejected_at": "2026-12-06T07:06:52.664305+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbGRHNHpkSUNLZDRpUTVETm1mTEgybGpsTThNQURZS0VDMXg0emRkUkJZczB1ek9WZmhpNk5aaWhmUVUtTGZTX3FZMUlKckdjVnZBQ2lUeDFKQzY2S0tPZFBDWTFnUm9PRE56Y0JTc004bmVrc1FlSHh3ZVpQTjFZcDZwNEdraU5LeUE?oc=5",
-      "fingerprint": "dc763b7c516b158a",
-      "rejected_at": "2026-12-06T07:06:52.664351+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-      "fingerprint": "496868cc4670ea44",
-      "rejected_at": "2026-12-06T07:06:52.664401+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
     {
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOS2FxelRFMVBWb2JNYmdHMlhrcUVJNTh2c3h3Z0V4d1J6SHFHWUx1aVlCcU1DNFlqV0YwMnlYQmo3bU9vZlRUX0p3bU12dlZpWVk4SVUyVTQwQmw0Tm9GMVlTQkNHTEpVUnMzdEEwODlFdlItdnd0TC1yZng4T3M5TnpCSkhOMlJzcHdiUGZndmRzV1I2UTRpazNRR09zVm44SUg2NXhyMWhldnV2UTQwNlpuTEZ4MnlYZGx3MmJRV0VScENjMzFRSEFublFrN3dTRUpFaUVYVm01bHNBazJtUUpDOA?oc=5",
       "fingerprint": "b3f94fb02cf5f125",
