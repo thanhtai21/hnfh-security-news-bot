@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-08T13:06:49.060661+07:00",
+  "last_run": "2026-12-08T15:06:56.973610+07:00",
   "daily_posts": {
     "2026-11-09": 2,
     "2026-11-10": 3,
@@ -31,7 +31,7 @@
     "2026-12-05": 2,
     "2026-12-06": 2,
     "2026-12-07": 2,
-    "2026-12-08": 1
+    "2026-12-08": 2
   },
   "daily_hot_posts": {
     "2026-11-01": 1,
@@ -2096,6 +2096,19 @@
         "nestl",
         "quartz"
       ]
+    },
+    {
+      "title": "Hệ thống thanh toán nước ngoài của Bộ Ngoại giao Mỹ bị tấn công mạng",
+      "link": "https://baoangiang.com.vn/he-thong-thanh-toan-nuoc-ngoai-cua-bo-ngoai-giao-my-bi-tan-cong-mang-a504389.html",
+      "source": "GNews VN Tan cong mang",
+      "score": 58,
+      "fingerprint": "f38c6400395be4a5",
+      "day": "2026-12-08",
+      "posted_at": "2026-12-08T15:06:56.973081+07:00",
+      "kind": "normal",
+      "keys": [
+        "giang"
+      ]
     }
   ],
   "ai_rejected": [
@@ -2390,6 +2403,48 @@
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcXhqNzlfMEhoZlY5RnpybGdUYk1iUG0ySnJaeERGZEFTLXdoLXBXQUxJTE1CaW9RZVlaNENDeGNzZU4zZTFCQThvemh3SDVnUk9fS2xQQm1NQTRacS1VZE9SaVBnSUVwcWF6X0pQQ2NCVVJuVWljX25iMGVXNy1LNmJ6eGx4SVZDUDNtRFo5MGRBcndQd2NmNzExWnZFQU1hQnpWTkhOYVcxVWM0Y1HSAbMBQVVfeXFMTXdBb3c5UE1kcG5UeGpZRzFFeV9kNjUxMHJwMFAwcEhYREZLd1ZWOFRweFMzZ2ExZTVGOTZfeWpiNDRoaUJCRVh5bWFWQWlGOGt2SHFJZmVYZDE2ZkFGY25LMlZQOG1saWtEUGVnU1FLMkZLM3VNWUxReE05b2tXbDJlVURGWHo2RUE5TFdJWldvMG96VXNsZXVtZFdWc2x2dWMzZDAyOEpCRmU2RmJBTUNrekU?oc=5",
       "fingerprint": "9d4d73b54e9b23e3",
       "rejected_at": "2026-12-08T13:06:49.060590+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUkhaX0UzU3hZUngxazdyVHROS2tPSHY4UHB5UUtjUnNsdldsXzFHVVpGT2xJVHJ3d25mOEtzbjRWRXdmMm5OcjE5WlpQM1pTeFFZd3N3UjMtNDNQam90dE93TjFOd1YyVXlfZXpSLS1HMVRUUGZITzJnODZ5S09MQUlCaw?oc=5",
+      "fingerprint": "7afe750c2ab2860f",
+      "rejected_at": "2026-12-08T15:06:56.973261+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSjIyLXdGUjczeVF2UWFOeG52QWFSWjF2ZkY1R2JEaWxHQXlBdnR4THVMUWtnMVpTM2FoWjBLNW9XV2ZDanRwWVJJZ3pBTUlZQ3dWWENSQVFYR3drVkY0S1NUaTVvZ0lNWENOWGRody1VSjQzQktJd3RYUmhqNktCMXZNLXFZNFE3bzhILWJTWXVuWmtoT19xM2FXYw?oc=5",
+      "fingerprint": "338b19ab6370a6cf",
+      "rejected_at": "2026-12-08T15:06:56.973331+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://thanhnien.vn/galaxy-s27-ultra-co-the-nang-cap-do-sang-man-hinh-185261208122646832.htm",
+      "fingerprint": "83efd8a7f35675bb",
+      "rejected_at": "2026-12-08T15:06:56.973379+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1PLWFaY0tDaVBBNjdsRkF5TWxYRy1KclB6TXpMUklheklfVkloY21JaXNGVHJyMkZWaVZwczk4aEItZVd4dFE?oc=5",
+      "fingerprint": "6868967df5efb54f",
+      "rejected_at": "2026-12-08T15:06:56.973424+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPR1BRWm05YV9qX2dSc25sVHdjTVVjQXdQd0dxZHZGbkRUNmw4M1ZIdHQyV3M5RWEwSGFXRWpEZTFudWRmUmtlZDcwQVNuMHRxdEprTVVLMzAzNDBGdWkzYTQ1dWxaMF9ZZDlhaVoyU2hCelp6YmZHd0hFb2F1RV9lRm40MHp3MUVYNU1QSjNqZkllTWRFNUhSVDQ0N3hIVjFnYVVha0ZydzFCN0pSSTBfUkRtWXFPeVJHeWc?oc=5",
+      "fingerprint": "54360fbdcf3a9ce1",
+      "rejected_at": "2026-12-08T15:06:56.973468+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVWJSNTl4dWcyTTY1eDRsa1RkX056ZllfeDczQkNhN2hvYTI5QjNEWXJrRFFjcVNQWDFHYXZhaVVQbWFTVVBMT1BTSnNzN2R0OFcxLW1VdlBIbDAwNUlxcWtaYjd2aWJPakY5Tk9mVVRweFlVNWFoQTF4NjZiTy1tX0JZenpOUFFWQ0J4aWNLQzBJNDlaM1JmXzZUYXoxeFVneEYyYQ?oc=5",
+      "fingerprint": "c3ba087d76fd95b0",
+      "rejected_at": "2026-12-08T15:06:56.973530+07:00",
       "scope": "all",
       "ttl_hours": 36
     }
