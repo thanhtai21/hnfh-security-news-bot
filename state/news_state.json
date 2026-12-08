@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-08T15:06:56.973610+07:00",
+  "last_run": "2026-12-08T21:06:14.478783+07:00",
   "daily_posts": {
     "2026-11-09": 2,
     "2026-11-10": 3,
@@ -2112,76 +2112,6 @@
     }
   ],
   "ai_rejected": [
-    {
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92U3dFQVMyc2w2YktQaFZtVWtNa2EtQ21oTkthbmRtRWpGR3NRdlB5WDNyWG9rSUIyd1ZnNUh1ejBGMlNNNG02c0ZucXJ6dGlIT1BWelpjTUNURjE0am96WkVKWFFUNkk?oc=5",
-      "fingerprint": "473b1f741273d81d",
-      "rejected_at": "2026-12-07T07:06:53.500892+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-      "fingerprint": "5a713200df9b7927",
-      "rejected_at": "2026-12-07T07:06:53.500962+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYnJIS3BscDZtMHVPcEJjZnhEMkg3ZUZEb3RYeDNHbjhqdmVxbzJmdE51OHZuSTQ0dW5GREtSbE9lRlVQbDQwUFZkX3pSblZrN005dUl5LUJOS0thbHVFWTFycVBvSEZzRzlOTVRVWmRmcFNHZEIxb3BNVzVYYkVrOXJnWWxMMFBOR19KVWFIVXZmaUpwVV9Z?oc=5",
-      "fingerprint": "487933daf25d80e7",
-      "rejected_at": "2026-12-07T07:06:53.501012+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-      "fingerprint": "32b463f1e7ebf51c",
-      "rejected_at": "2026-12-07T07:06:53.501076+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNmd6eHVkdi1aSC1OdVJVVnVuMGNMbjZVYmgxNXhORUNkckpGbHBTdzF1QTloUlJIRWNKd0ZxR3lGd3lvOWVNZHVrOWx2VlI1cGVMTkg3Zy1fUWpBd0E2Wko1RThLTDJHdlVmdGFvRVI2dG52dm43b1Y1OHJFSEoyS095d2gzTnljdW8yMlZqNmYwZmxIQXZOY1R3S0p2Z3NXeENaaEtQRQ?oc=5",
-      "fingerprint": "bc689540a9c8080c",
-      "rejected_at": "2026-12-07T07:06:53.501123+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTTVPc1JMQlBsbW9qdFBmbkloTjFWVWNCVGp2VHlQUmhMeDU4cTBqS2dvZkplVlhIbnJ6blZBdzJjRlh3TGR1ekl6MUNidnV3YzA5bXdpd3dGTWNZa2p5VG1vR1Y2eXlCUHJJbmFVb2l0bkRCLWpZQ1VCcjQxOWdtQXU3WnQ4RE5qV3dCQ0V6aWx2MlFMU1VuaVlIbk1WMEI2Nk1zN3VTSUdVS01hQ0dka09WcXd4VkpZc0N3cE5HMnl2TkR6U0ktekdHTktKQXVlRVFfMm1iQXV4LTlxa3NOd2szeTlrUGEtVHc?oc=5",
-      "fingerprint": "4c8ec5eee8525b5a",
-      "rejected_at": "2026-12-07T07:06:53.501168+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1zTjNzLUtyU2ZlT252VjhYYkFKMnE2dkNqTUtCcDZJR0t1OUpuMEM1SE1xWjV3YlFVMXpyZHBQS0ROblV2TVR5UTctNkpfTkl0d2xDbUY2VFFCbDdibEQ0SjVTZVh4YkhSLXNjVWpCLXVrN3gtd1J1VlhvRUxqUdIBfkFVX3lxTE1zTjNzLUtyU2ZlT252VjhYYkFKMnE2dkNqTUtCcDZJR0t1OUpuMEM1SE1xWjV3YlFVMXpyZHBQS0ROblV2TVR5UTctNkpfTkl0d2xDbUY2VFFCbDdibEQ0SjVTZVh4YkhSLXNjVWpCLXVrN3gtd1J1VlhvRUxqUQ?oc=5",
-      "fingerprint": "1ef506c2e1aa19ff",
-      "rejected_at": "2026-12-07T07:06:53.501215+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVDZrcVVqdHEyU284Z2Z6WHl0VDlwMnE2MzhIM3psOFBaRDBrOG1YWGtOakY1TFBZYUVsaGtudmVNMF92MFJObnlVQjBxN1VWanJzZklJSmVJeU5RM1N0bTB0eW9vckU3VUd2MTZkQXBIZ29EZmwxNlhhX0pCTmp0ZXFpTWd6UQ?oc=5",
-      "fingerprint": "ef730193f378f0a6",
-      "rejected_at": "2026-12-07T07:06:53.501260+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaVlFWmVQS21jOVNiajBkTDF3ZWs1NjRBNXE3V0V4ZzNlQVZ1VlpjRi1SQzJEMy0xazU3Z09FODJUNWdDSU5wbkR6THVXMi04ZGJOWUFVd1pTMWN6VlVUZTdrT21rUEhVRl9ITG1zazBiU0ZpeEtRaEg4WTlPRlpaU0xCUmJYN1k50gGOAUFVX3lxTE42c3d1U3pvQXhqU2hmQUxnU2VPV0VoQWxqclBDb0dSU1ZEX0tRVWk5ZGxIbkY1U1lTeVBmLVFNRFBTWmFCSVdtLU9PdllkT2FNV3ZPVVQxRm1vTnZMSUxxN3g5aTFHdlgxRjFDYlJXRHJLZVhPQ0MyX0YxWEdSOGlxQW04ZVJ5UFp6QTBxS0E?oc=5",
-      "fingerprint": "c1cb1d11778a25aa",
-      "rejected_at": "2026-12-07T07:06:53.501303+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "fingerprint": "e897a03ea0fe1fb8",
-      "rejected_at": "2026-12-07T07:06:53.501348+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
     {
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTC15ajJ6MzVVTkRSUTdxMXFHbE51czY0UkpLOExEQ0dVSFBPY2Z6VGRyUVRKbzJReTA5YkJBYm1TUUdDeU01SmRfbWQ1ZkpmX2hMNXJYVEpENUNUT2JTaTEzYTEwcndDQi1KS2hqdDhRSS1kSzVwdjBQNXNraS1fU0lZSjQ1b3lGa2x1Njg3N2pJX0kxSEdueDloUHZDRGVoRFA2dEJSeHkzOFhtRGptaGRR0gGyAUFVX3lxTE5MLXlqMnozNVVORFJRN3ExcUdsTnVzNjRSSks4TERDR1VIUE9jZnpUZHJRVEpvMlF5MDliQkFibVNRR0N5TTVKZF9tZDVmSmZfaEw1clhUSkQ1Q1RPYlNpMTNhMTByd0NCLUpLaGp0OFFJLWRLNXB2MFA1c2tpLV9TSVlKNDVveUZrbHU2ODc3aklfSTFIR254OWhQdkNEZWhEUDZ0QlJ4eTM4WG1Eam1oZFE?oc=5",
       "fingerprint": "2b0062814a1537d4",
