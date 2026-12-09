@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-09T19:06:27.200526+07:00",
+  "last_run": "2026-12-09T21:05:23.993706+07:00",
   "daily_posts": {
     "2026-11-10": 3,
     "2026-11-11": 3,
@@ -2180,69 +2180,6 @@
     }
   ],
   "ai_rejected": [
-    {
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ19SVHFTdXZUZ2FMMm0weUlDY09jbTZYX3IySEZSVmNscURPQzN1UXg0cWlmUURUWTlpM3pWMUxwdkstZ0p1RUwxZkNMU2NmWng5M0FaUTFJMDRkRGNtTldsR3pNQVNwM0lUOU13bm5GeTNJbFNyNGJCY0hSQTJjYVBUY2hVc2VzZWVyRzB2NEFOZkdZOE9fTHQwdDRHTjBjQ2Z3?oc=5",
-      "fingerprint": "b81fcbf7618b54f7",
-      "rejected_at": "2026-12-08T07:06:58.777855+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ2RfOVNNWDFNc3N1U0JnMmZsd0VGOEd1eXp5MUdnYkRJVWwyNVh3Mk5iSEo0cUN1QzJXaktFZmllcUlwS2dhdEtlcnNaM0Q4QWk2cWx4ZEhBX0VFVjFOVnhkblpranlfbjdybnRYUm1NQlRoSWFGYTBTV3JfU05qSHpTLW9KajJVUDU0dFU4YUJYRkRfN0ZqR2dWQnhBOWE0SS1XMWdTeTF1TDNyQWZDOA?oc=5",
-      "fingerprint": "5af1a7840226a640",
-      "rejected_at": "2026-12-08T07:06:58.777958+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYmctUUVjbkZ3LVZpeFZXR2VDcjdtcHVVQ3haak44NTl2QTh5T0tBdnd2TlJzYWtaYUtKVVNVVF9pcHIzNkY3NWl1N3Z3SHB4cGxzNXdfOXJ2cUx4RC1CZW9YVWJNZWFlb0RaQzNjRzNCYzJFSEoxLTVJeHdGQTB5VmUtRm5jNkFJQWduRngxcVZ2aUo1U0hoZENhaDZkRmNHSVFCWGZaU0hsTGlXeHduV01yUQ?oc=5",
-      "fingerprint": "6827bcec40e0da59",
-      "rejected_at": "2026-12-08T07:06:58.778067+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://cyberscoop.com/fbi-silent-push-operation-blackout-scam-centers-bangkok/",
-      "fingerprint": "095073d5d3e859da",
-      "rejected_at": "2026-12-08T07:06:58.778153+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-      "fingerprint": "f1dc22dcb5600ba1",
-      "rejected_at": "2026-12-08T07:06:58.778237+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZTV5RzNHNjJmODhKNGdnQXNBcWsxTlJRMGdmaXNscWRrb1ZlR2pMMUtFZ1Z2TlBrYnFMSXhHc1VEYUxrUGFjeG9pNUNDZ2k4RWZlVXdLZUhkbll0TldVM0puemVCWUJyaVJLd2FFdWExb0k5NHZGeEp1anJ0djRMa1ZySGxxS0FBbmc?oc=5",
-      "fingerprint": "a4ca28b69f3d90f3",
-      "rejected_at": "2026-12-08T07:06:58.778320+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
-      "fingerprint": "15067e84f1884aed",
-      "rejected_at": "2026-12-08T07:06:58.778404+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNX3hsQmZDWmU2aHpIdGU2M09WVjV5N1pXMFp3YTZZOXNXNG5wZ2pIMjc2VFZwOFF1eTJRdXZrQWJ6WElKSzNrVUl6T3lMRXNGR09pU1Z5OVJjcE83bXVPTFl6UVpQV3h0enRadjAyNjhiSHdWU0F5czFJdjhRQnIwTThiTkhrRDIzeVg4Qjd3dXc1QTFYN1RSVXhHUGg2SW5FT0pzSUItaW5XQUNMR3kyMGhDLU5IVWdfNG81NnhCMmdhcWIzajJNbmpaUG94R3ZTMGdXSDY0Wm5OTU1QZXJyc2FCZkVWTU8zVzJFbGQ5RFVuOVpDQ1lF?oc=5",
-      "fingerprint": "cc4b3bc1cd27ed4d",
-      "rejected_at": "2026-12-08T07:06:58.778484+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
-      "fingerprint": "d69f17472bd83759",
-      "rejected_at": "2026-12-08T07:06:58.778565+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
     {
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOHYxcXNldkwtS1pVNUVoSWN2RFU3ekM0X3VnMHNoXzlxeGVMV3FMbmt0N0xrUTY4YzAzdTAyNUFuLWtGbGpWNkZ5ZFo0WDRvY2J1ZDNvVnRkRlczM3NmcUM4ajFoVURLakd4MUUyR0tKVFBkZFdzenNDaGRqSExLMXB4STBIcnZPSWRrTm9zN1NSZGpxNG5JS2hCME1ZNEFOY3NSTVdhek5IVHFlTmxaNUt6V0E4QVItdkVxRw?oc=5",
       "fingerprint": "13fb58c1fccfddb9",
