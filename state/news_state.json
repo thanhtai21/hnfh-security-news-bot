@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-09T10:48:34.066290+07:00",
+  "last_run": "2026-12-09T15:07:44.429834+07:00",
   "daily_posts": {
     "2026-11-10": 3,
     "2026-11-11": 3,
@@ -31,7 +31,7 @@
     "2026-12-06": 2,
     "2026-12-07": 2,
     "2026-12-08": 2,
-    "2026-12-09": 1
+    "2026-12-09": 2
   },
   "daily_hot_posts": {
     "2026-11-01": 1,
@@ -2140,6 +2140,30 @@
         "solana",
         "#300"
       ]
+    },
+    {
+      "title": "Australia Post Hacked: Staff Salaries, Birth Dates and Customer Addresses Exposed",
+      "link": "https://thecyberexpress.com/australia-post-data-breach-exposes-customer/",
+      "source": "The Cyber Express",
+      "score": 59,
+      "fingerprint": "0fe36bcdbb3ef5cd",
+      "day": "2026-12-09",
+      "posted_at": "2026-12-09T15:07:44.428838+07:00",
+      "kind": "normal",
+      "keys": [
+        "addresses",
+        "affected",
+        "along",
+        "australia",
+        "birth",
+        "customer",
+        "dates",
+        "december",
+        "exposed",
+        "friday",
+        "salaries",
+        "staff"
+      ]
     }
   ],
   "ai_rejected": [
@@ -2298,13 +2322,6 @@
       "ttl_hours": 36
     },
     {
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUkhaX0UzU3hZUngxazdyVHROS2tPSHY4UHB5UUtjUnNsdldsXzFHVVpGT2xJVHJ3d25mOEtzbjRWRXdmMm5OcjE5WlpQM1pTeFFZd3N3UjMtNDNQam90dE93TjFOd1YyVXlfZXpSLS1HMVRUUGZITzJnODZ5S09MQUlCaw?oc=5",
-      "fingerprint": "7afe750c2ab2860f",
-      "rejected_at": "2026-12-09T07:07:24.744988+07:00",
-      "scope": "all",
-      "ttl_hours": 6
-    },
-    {
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1dEFmX0lsVGlzZHN3ckVZdi1xREhqc2tIOGxueDRSWmZYbUJibUtuaEZ1MmxzWFNFM0k3R1l0OENNSXhodU5ydWtRNjJTWEM0aDBENGNDaENabXlyZExRX1Y2RTVnNlhZVkVOMg?oc=5",
       "fingerprint": "cbd77e8f5271c37b",
       "rejected_at": "2026-12-09T07:07:24.745060+07:00",
@@ -2413,6 +2430,55 @@
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOajNfZVE0M2ZzRlFoenJnVDZKTFdJVmZhTk1EY2tBMDBfRXVOMWJzdGtkZHc5VVJKSF9YSW5fUGNwcHBHTHFpT2tmNGpjSXYtQllSbndYOXFCWWxkSG5sNXFkYlFFVjlEYTJCMEVySXdUMjhTNXBBQVFRTW9oZFlGUGpvczVlSS1CdUpNXzByeG9qR3IzSWt1Y2UtWDl3V2hqcWd0ZEVYYWxsZFZ6cWtsQXd5RkJONnpUNVItd3o3UQ?oc=5",
       "fingerprint": "7553061a146402a8",
       "rejected_at": "2026-12-09T10:48:34.066157+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTVlSOEdrNF9jTk8wQ0RleHU4RVRFVzB0LVBjbWtKb3FrSG95VVMtMWk4b01yMWJKRWJ2cjRjNUlxaE50N2p4RkRHVmxjN0ZlcU9iTmNUaDdwR3l5VFpFUzFFN3o2ejFiYkFXRlhqdXRqdXEwSkN2YlMtTVJBTGtQOTVwOWI0X0FoLUZ2U1YwdDRyeWliNE5TLXVJTUtSamsxOU5FNXBDRnBGS09GX3cxbFlrQjg4MUNVUVE?oc=5",
+      "fingerprint": "77120785a6e3cb23",
+      "rejected_at": "2026-12-09T15:07:44.429217+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://www.helpnetsecurity.com/2026/12/09/europol-cargo-fraud-lookalike-domains/",
+      "fingerprint": "2ff1152a680fd270",
+      "rejected_at": "2026-12-09T15:07:44.429322+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOak8tYjUzU0tDaTZtZjlyQXRtMldxeW5IOGRaQ3lXNW82LU1wRXFIRGNHSzhFWEx6cjVEUkdIamFHRE1kck5takRiem1Fb0NSYnVXLUU0ZzA0cjh1YVlacUpXWkRVV2xnZUNzWEVjZ2ZrSTlid3YxcWVsaFNCTGVyaVJpX3Roc2R3UFl6N01LNGd3U1J5dUgteFdkcHVBY1UwWTVOd0RNNkxIbEE?oc=5",
+      "fingerprint": "ffb27609760ef96a",
+      "rejected_at": "2026-12-09T15:07:44.429402+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ2xUYUI0ckJ5bW5rVVBYYlJSaXFiTlgyNzROZWFpZ0pYcDR4ZkNoeEloblB6MXVKZGR5c0FYN3pUNVZGS0xIZWR4X2FBY3diRVNYT2JNMEJ3VTRlREVNb2VGbkxOUWkyOWFkS3FTcDlKT2lmTkczc1ppR3hYb1Zhck1n?oc=5",
+      "fingerprint": "ba788fa758bab9a3",
+      "rejected_at": "2026-12-09T15:07:44.429483+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ1I4S0hBWDEwUmdzelhLZC0teF84VDdmTmN4ZWo0ZHIyUDhfZFlsenFHZDdvR21uaWhNODNpTzEzdnRjM21WalV6VmYyYVBNdEg2RVB3anBqNm1Lb1dUcWJ3RWVmcndqU1JmVUZYOG9DbFNreFhSRTJqUVdwclRYOG83Rm9QSzY0SW1zUmREelBsR0I1d1VDSWVVRXZ3UFllempF?oc=5",
+      "fingerprint": "ac5f973dadf3e825",
+      "rejected_at": "2026-12-09T15:07:44.429557+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb1g4THpTQm1wY09udkVvUmYyZGhMTnczYUxnTURrNWJVYXNlWlFTMzZZOF9acC1ocGdEejBuZWVvWWFZc2s1Y3lHVnBWZkp2Z3ZOVm9IRjFvOGFZejhqbmY5UUNMcDRzeUNGRWJYdktQSGZYYjZ5UVdvR3g0NkU3ZDloOHNwcUczLTRVTGRhTHJqQkpCM2V2VUx4dm5zbHV0cEZhTmVtYUJzT2p4dGJ3?oc=5",
+      "fingerprint": "143baf085b715f39",
+      "rejected_at": "2026-12-09T15:07:44.429637+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBVUVpmdnBlbDFha3hkaUo5Ty0zNjBNVlFNRHRZNFUtWGpJcVRGaGZULXFPQnkzRU9GRFFhVEs1aXZ1TmVXVG4xSjE5eHhIdU1xeVZJR2FRejY?oc=5",
+      "fingerprint": "5569a2809dba79d7",
+      "rejected_at": "2026-12-09T15:07:44.429711+07:00",
       "scope": "all",
       "ttl_hours": 36
     }
