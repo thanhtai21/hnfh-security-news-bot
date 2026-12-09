@@ -1,8 +1,7 @@
 {
   "version": 1,
-  "last_run": "2026-12-09T09:05:22.161940+07:00",
+  "last_run": "2026-12-09T10:48:34.066290+07:00",
   "daily_posts": {
-    "2026-11-09": 2,
     "2026-11-10": 3,
     "2026-11-11": 3,
     "2026-11-12": 3,
@@ -31,7 +30,8 @@
     "2026-12-05": 2,
     "2026-12-06": 2,
     "2026-12-07": 2,
-    "2026-12-08": 2
+    "2026-12-08": 2,
+    "2026-12-09": 1
   },
   "daily_hot_posts": {
     "2026-11-01": 1,
@@ -2123,6 +2123,23 @@
       "keys": [
         "cafef"
       ]
+    },
+    {
+      "title": "Megaport confirms 5 Latitude.sh servers compromised amid reports of crypto thefts",
+      "link": "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "score": 87,
+      "fingerprint": "4d3738ebffe90744",
+      "day": "2026-12-09",
+      "posted_at": "2026-12-09T10:48:34.065305+07:00",
+      "kind": "normal",
+      "keys": [
+        "latitude",
+        "megaport",
+        "november",
+        "solana",
+        "#300"
+      ]
     }
   ],
   "ai_rejected": [
@@ -2281,13 +2298,6 @@
       "ttl_hours": 36
     },
     {
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZzNxMWJyaTlDajFlMlBKc3p0aTB4R3JZUmVnclRHbzNqY0E2U2hseGtUb09rVG56NXY1SDRLb1dya0VDZ0ZJSFVFRldpcEFzazZzQzVSSEVZRVBhc2lUVjRseTltYkxIN1YxdFlJV1lLYVhKTGZwYVpMOGNWTGlHU0dpQ0UwLW5hX3pSaFFZMG03a25Xa3l2eVNtenBLZ2lqXzhPWXZR?oc=5",
-      "fingerprint": "81fb538b36e724e7",
-      "rejected_at": "2026-12-09T03:06:29.553768+07:00",
-      "scope": "hot_only",
-      "ttl_hours": 6
-    },
-    {
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUkhaX0UzU3hZUngxazdyVHROS2tPSHY4UHB5UUtjUnNsdldsXzFHVVpGT2xJVHJ3d25mOEtzbjRWRXdmMm5OcjE5WlpQM1pTeFFZd3N3UjMtNDNQam90dE93TjFOd1YyVXlfZXpSLS1HMVRUUGZITzJnODZ5S09MQUlCaw?oc=5",
       "fingerprint": "7afe750c2ab2860f",
       "rejected_at": "2026-12-09T07:07:24.744988+07:00",
@@ -2347,6 +2357,62 @@
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObXBaMUZqUjRHSkx6NlRieExpTzItcWJiWHo2Q1hocEZIRTcwbm1XeFFjb0hJUVZHOTA3V1libkRuNGFQSzdrSmdTU25VWHlBNGVGY2N5SDA0RVQxMWhfREJDRE5qVldNUk9aTmQ5U3ZPNmg4RzdiLUVRSmRURDJER0RmNTJtOFNuTkE3M0tqOVBMZmtQaVJnbTJ6amFDOGQxOXRaQzlrc3U5bnJaY24tR3ZtV2Y?oc=5",
       "fingerprint": "98814e9ddb2ccd67",
       "rejected_at": "2026-12-09T07:07:24.745394+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVXRuZlhTenViM3A2Z1JmMjVkMWhfaVhVU1hobTNxUVpuUEtDTDVOVlNSVm5Vekt4V2JmaW1vRjJCMFN0NkFqaEJWbzFBS1lmaFhyVG16QUpDdDJVR3N6YVhUTndhNWRGWkJ4d2ZwNlZPSnB1VUk0SENUV04yY1RPU1Rwa3Z0TTRLaGZ5VWkxTHN1UUxGZ2hTWkVqRWJpTGtWUXRiNEJ2bm5Ud3J2V3ZodXZDUk5kUHpQd3p2dlRZeVdNMUctVHlHT0duUWM?oc=5",
+      "fingerprint": "c13a923b80743e64",
+      "rejected_at": "2026-12-09T10:48:34.065579+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUU9qY2FqV3JJNFo2M3ZWTExPZEU3dDRzZzl0MEZVME1Ndzk5YTVid25nOTNZZUI0dEdvTGJHQm54elBqS3hPV0c4eU9fa3hXZ3BXMmdFQWtDMkQ5ZEJSVzdoWl94TFlRX0Z6Zi1zVFdsLWxwZkJsa1RrNnJMb1lPSGZ4RU5pVFhwYVk2Q0lXUll4TlZUZWR0XzFiQUY5bTkweGc?oc=5",
+      "fingerprint": "8f0ea6ebf10fe7fb",
+      "rejected_at": "2026-12-09T10:48:34.065689+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByX2lnbGliZGltZ1V0dldTWV9pMWR1TzFqVmFabFI3V0lPOEotWWd0bGIxbHlmeS1GRGdEOVYtU1ZreVBTYUdWOTJQS01odEUwQ2ZTNGRBOEZPRnJGczl3aVhUOU5WanZTNnlfM1MzWExoYzZwc0FHNHlBRzNuQQ?oc=5",
+      "fingerprint": "7beb3d34cf85888e",
+      "rejected_at": "2026-12-09T10:48:34.065769+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQlBBaC0xVDVYZE9iSE5Tc0xIMjJFbHJiM0hpaUVCOUtjRmp4QWtTR2N0NUFoM3YzWG8tSTlsMDRVY0xVa3hwMkdzQnJsbENiVFJnVmhWZWhDV29CUmJLSmdSRGJXa1JfWldJZFptcVNpekZSSmROMjVidXM0ZTVISy1hODB4RkxDR3o1X1NRTUhiYzV0cFHSAZYBQVVfeXFMTkJQQWgtMVQ1WGRPYkhOU3NMSDIyRWxyYjNIaWlFQjlLY0ZqeEFrU0djdDVBaDN2M1hvLUk5bDA0VWNMVWt4cDJHc0JybGxDYlRSZ1ZoVmVoQ1dvQlJiS0pnUkRiV2tSX1pXSWRabXFTaXpGUkpkTjI1YnVzNGU1SEstYTgweEZMQ0d6NV9TUU1IYmM1dHBR?oc=5",
+      "fingerprint": "b2f2d28505343731",
+      "rejected_at": "2026-12-09T10:48:34.065846+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeHFvZ3RNQUdTLUdwaEh4d2NpX0s2b3l1YUtLc3ZXMFM0cnlReklqbmg3dGNpRnF1SGcxcW9ZekZZb2dZVUxGbTV2R1hhcjdqdUNhRzJjcWVSdUFHVkFtTUxBOFdTLTlFYlpRck1hU2cxVzQyV1R1RFIxRDZLNTRmSTdHSXBQOXBCT19tRGpnZVFfSnFWZllBdWhpRXJkQzMwRHhaMDZjTkJHNktvQnRGaA?oc=5",
+      "fingerprint": "4c75a8f30829b1d9",
+      "rejected_at": "2026-12-09T10:48:34.065927+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYkVLWjU5WkRhMUFiWFFpYnNMSVVFM0FSVFJOa2NrYWh3bWQwZWhaQkNIbzcwcWpFX1ZlMGpSQkI0cFNROGYyTjVJZXpxaDE4ajJ4WkN3R0NUUW9ZRnhpdjZpYW90bk1QQkU4NkhyWi16U3RMWVQwemJaNjhWQzFUaTNYUE1La1l1bTQxZER3RDZhVW9yT3c?oc=5",
+      "fingerprint": "ed83cc6916bc451f",
+      "rejected_at": "2026-12-09T10:48:34.066005+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcUFWelJyQU1OU0U2QnRZN0VrLW9sdllfaloyaUMwZjdack1Zbm0wYXpsb1Q4QjFMRXNNTkx3WFZpa3lhMVRkdzBjcUZzZXBJZ3NhelpGN1RWMnZoQ0VjaVEyeEsyMFNQZ3lJai10ekx6eDFiTFBQRGZIZklXN3pjdHdua0VxVldPR3hqaGVB?oc=5",
+      "fingerprint": "3075ff00a84871ef",
+      "rejected_at": "2026-12-09T10:48:34.066083+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOajNfZVE0M2ZzRlFoenJnVDZKTFdJVmZhTk1EY2tBMDBfRXVOMWJzdGtkZHc5VVJKSF9YSW5fUGNwcHBHTHFpT2tmNGpjSXYtQllSbndYOXFCWWxkSG5sNXFkYlFFVjlEYTJCMEVySXdUMjhTNXBBQVFRTW9oZFlGUGpvczVlSS1CdUpNXzByeG9qR3IzSWt1Y2UtWDl3V2hqcWd0ZEVYYWxsZFZ6cWtsQXd5RkJONnpUNVItd3o3UQ?oc=5",
+      "fingerprint": "7553061a146402a8",
+      "rejected_at": "2026-12-09T10:48:34.066157+07:00",
       "scope": "all",
       "ttl_hours": 36
     }
