@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-10T21:06:00.460450+07:00",
+  "last_run": "2026-12-10T23:06:09.470329+07:00",
   "daily_posts": {
     "2026-11-11": 3,
     "2026-11-12": 3,
@@ -2235,55 +2235,6 @@
     }
   ],
   "ai_rejected": [
-    {
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUU9qY2FqV3JJNFo2M3ZWTExPZEU3dDRzZzl0MEZVME1Ndzk5YTVid25nOTNZZUI0dEdvTGJHQm54elBqS3hPV0c4eU9fa3hXZ3BXMmdFQWtDMkQ5ZEJSVzdoWl94TFlRX0Z6Zi1zVFdsLWxwZkJsa1RrNnJMb1lPSGZ4RU5pVFhwYVk2Q0lXUll4TlZUZWR0XzFiQUY5bTkweGc?oc=5",
-      "fingerprint": "8f0ea6ebf10fe7fb",
-      "rejected_at": "2026-12-09T10:48:34.065689+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByX2lnbGliZGltZ1V0dldTWV9pMWR1TzFqVmFabFI3V0lPOEotWWd0bGIxbHlmeS1GRGdEOVYtU1ZreVBTYUdWOTJQS01odEUwQ2ZTNGRBOEZPRnJGczl3aVhUOU5WanZTNnlfM1MzWExoYzZwc0FHNHlBRzNuQQ?oc=5",
-      "fingerprint": "7beb3d34cf85888e",
-      "rejected_at": "2026-12-09T10:48:34.065769+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQlBBaC0xVDVYZE9iSE5Tc0xIMjJFbHJiM0hpaUVCOUtjRmp4QWtTR2N0NUFoM3YzWG8tSTlsMDRVY0xVa3hwMkdzQnJsbENiVFJnVmhWZWhDV29CUmJLSmdSRGJXa1JfWldJZFptcVNpekZSSmROMjVidXM0ZTVISy1hODB4RkxDR3o1X1NRTUhiYzV0cFHSAZYBQVVfeXFMTkJQQWgtMVQ1WGRPYkhOU3NMSDIyRWxyYjNIaWlFQjlLY0ZqeEFrU0djdDVBaDN2M1hvLUk5bDA0VWNMVWt4cDJHc0JybGxDYlRSZ1ZoVmVoQ1dvQlJiS0pnUkRiV2tSX1pXSWRabXFTaXpGUkpkTjI1YnVzNGU1SEstYTgweEZMQ0d6NV9TUU1IYmM1dHBR?oc=5",
-      "fingerprint": "b2f2d28505343731",
-      "rejected_at": "2026-12-09T10:48:34.065846+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeHFvZ3RNQUdTLUdwaEh4d2NpX0s2b3l1YUtLc3ZXMFM0cnlReklqbmg3dGNpRnF1SGcxcW9ZekZZb2dZVUxGbTV2R1hhcjdqdUNhRzJjcWVSdUFHVkFtTUxBOFdTLTlFYlpRck1hU2cxVzQyV1R1RFIxRDZLNTRmSTdHSXBQOXBCT19tRGpnZVFfSnFWZllBdWhpRXJkQzMwRHhaMDZjTkJHNktvQnRGaA?oc=5",
-      "fingerprint": "4c75a8f30829b1d9",
-      "rejected_at": "2026-12-09T10:48:34.065927+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYkVLWjU5WkRhMUFiWFFpYnNMSVVFM0FSVFJOa2NrYWh3bWQwZWhaQkNIbzcwcWpFX1ZlMGpSQkI0cFNROGYyTjVJZXpxaDE4ajJ4WkN3R0NUUW9ZRnhpdjZpYW90bk1QQkU4NkhyWi16U3RMWVQwemJaNjhWQzFUaTNYUE1La1l1bTQxZER3RDZhVW9yT3c?oc=5",
-      "fingerprint": "ed83cc6916bc451f",
-      "rejected_at": "2026-12-09T10:48:34.066005+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcUFWelJyQU1OU0U2QnRZN0VrLW9sdllfaloyaUMwZjdack1Zbm0wYXpsb1Q4QjFMRXNNTkx3WFZpa3lhMVRkdzBjcUZzZXBJZ3NhelpGN1RWMnZoQ0VjaVEyeEsyMFNQZ3lJai10ekx6eDFiTFBQRGZIZklXN3pjdHdua0VxVldPR3hqaGVB?oc=5",
-      "fingerprint": "3075ff00a84871ef",
-      "rejected_at": "2026-12-09T10:48:34.066083+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOajNfZVE0M2ZzRlFoenJnVDZKTFdJVmZhTk1EY2tBMDBfRXVOMWJzdGtkZHc5VVJKSF9YSW5fUGNwcHBHTHFpT2tmNGpjSXYtQllSbndYOXFCWWxkSG5sNXFkYlFFVjlEYTJCMEVySXdUMjhTNXBBQVFRTW9oZFlGUGpvczVlSS1CdUpNXzByeG9qR3IzSWt1Y2UtWDl3V2hqcWd0ZEVYYWxsZFZ6cWtsQXd5RkJONnpUNVItd3o3UQ?oc=5",
-      "fingerprint": "7553061a146402a8",
-      "rejected_at": "2026-12-09T10:48:34.066157+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
     {
       "link": "https://www.helpnetsecurity.com/2026/12/09/europol-cargo-fraud-lookalike-domains/",
       "fingerprint": "2ff1152a680fd270",
