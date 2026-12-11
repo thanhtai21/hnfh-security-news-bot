@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-12T03:05:39.321661+07:00",
+  "last_run": "2026-12-12T05:06:17.312196+07:00",
   "daily_posts": {
     "2026-11-12": 3,
     "2026-11-13": 3,
@@ -63,7 +63,7 @@
     "2026-12-09": 2,
     "2026-12-10": 1,
     "2026-12-11": 2,
-    "2026-12-12": 1
+    "2026-12-12": 2
   },
   "posts": [
     {
@@ -2298,6 +2298,30 @@
       "kind": "hot",
       "keys": [
         "lotte"
+      ]
+    },
+    {
+      "title": "The Cyber Express Weekly Cyber Roundup: LG Energy Solution Cyberattack, WHI Pulls Tokyo IPO, and More",
+      "link": "https://thecyberexpress.com/tce-weekly-roundup-lg-energy-solution-whi-ipo/",
+      "source": "The Cyber Express",
+      "score": 76,
+      "fingerprint": "75dbfa9e0979b172",
+      "day": "2026-12-12",
+      "posted_at": "2026-12-12T05:06:17.311935+07:00",
+      "kind": "hot",
+      "keys": [
+        "australia",
+        "energy",
+        "express",
+        "holdings",
+        "information",
+        "japan",
+        "manual",
+        "pulls",
+        "roundup",
+        "solution",
+        "south",
+        "tokyo"
       ]
     }
   ],
