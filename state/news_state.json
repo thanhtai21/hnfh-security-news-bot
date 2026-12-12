@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-12T15:06:59.006885+07:00",
+  "last_run": "2026-12-12T16:31:10.728595+07:00",
   "daily_posts": {
     "2026-11-13": 3,
     "2026-11-14": 3,
@@ -2544,6 +2544,48 @@
       "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
       "fingerprint": "23b81b89eee2f9bd",
       "rejected_at": "2026-12-12T15:06:59.006812+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYV80UFVQUldRNDl5b3BOUE5Gd1I5aUpPbW9hOS1SallDUHBFUW45MDJZTlBLYWRQR0ZNYndLWHktNUZNUFJ5RTM1ZW41SFA0UjBVVjllRDdpblZ1MWZJVzhJUFlnaWJlM0FHUXcybEk3VDNXelBTeEFCLXR6S05RQi13bU45UDNxc1p1ZmdkcHozdzBEMG9ySjRHMURSc3ZQcUQ1MXpPNGZ5cHQzWVRYOEYyZVY?oc=5",
+      "fingerprint": "3e37204888fab55f",
+      "rejected_at": "2026-12-12T16:31:10.728306+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://thanhnien.vn/he-lo-nhung-nang-cap-dang-chu-y-ve-samsung-galaxy-z-fold9-185261212112139203.htm",
+      "fingerprint": "09a9152824d6b1d5",
+      "rejected_at": "2026-12-12T16:31:10.728397+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMUd4YVUwazFxc3FfLTFlVTlZS1N6Njh6QVVtS1pYYV9pZENOQUM0ZDQwTlJRek1BWWJCR3p3Y2UycmR0SFV3M2Q4TzZLSThRUkhVdTRxT1lsV3V1M1IwUkJ2N2NqaVhhMGNfcTlIcTdBMnFGZmw2aHc0ZWNjTnM2dUV4Q0p1c2c2V3JWdUpNTWJnSXpZeHdZdUtaLWNoLWpDU3E0Rkt6ckwxdlg0OHFzNmFlZ0dESDJVU3c?oc=5",
+      "fingerprint": "1841afd470d3e431",
+      "rejected_at": "2026-12-12T16:31:10.728434+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc1J3bWtqNDJ4TlRLVXQ2RHVuSWtzSFpmb2E3SWVhU2k1ZkV6N3RnZGstYjVvcS05cFV6b1BCLWxnM3l1Q1hXTlVJQVp1U01ETlZaWDZaRnlhQmZMaUpFTzBLaldGSDdLUU50d283Ujlvd3pQNVpBUy15ckc1MDJLTThJQ0dLanBPVGdZSVhvZFlFMDZiYkVfUm9feEFvZjdzdm5QdmJB?oc=5",
+      "fingerprint": "7123dbb892b8d887",
+      "rejected_at": "2026-12-12T16:31:10.728488+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSzBEOUdtZExScENfWGtUaktZTWt0WUxtbGtXMHVTWlFZcW1pb2w2QnpLWHpsR1c3YXpqME1SS0JVYV9WRFlaU2pNbnlwSjNEQmRGQ1h1ajFKVlNXQkc1REI4TDZiQzc0cS01TEd5RGpDalQ4N1RHbmRlQXJmQjQ2bWdLcVpfTXNqQ2xDdXAzNUh4YS1YcWVNTkpubGlDTGlzNmUtQkNSQnVpLWs0Qm5R?oc=5",
+      "fingerprint": "3ffd2558071c9e2d",
+      "rejected_at": "2026-12-12T16:31:10.728520+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95bktnMXhsSGMxYl9FRzlJamgzY1RmamQ4T1ZFdlRJVzNTMW1HWG1pYjlGRXNWWmxqNjZrcEhGTVRBaE5TYzEwZVEwbnJZb2wwZi1aX1VabWtlT0MwUjV0OWlyVUFBZUNGSXNhWVlJODQzSXlmY0V1V3QtMFBUX3c?oc=5",
+      "fingerprint": "80f228199b4b9d6e",
+      "rejected_at": "2026-12-12T16:31:10.728549+07:00",
       "scope": "all",
       "ttl_hours": 36
     }
