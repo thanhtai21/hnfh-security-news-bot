@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-12T09:07:34.288016+07:00",
+  "last_run": "2026-12-12T13:06:53.699001+07:00",
   "daily_posts": {
     "2026-11-13": 3,
     "2026-11-14": 3,
@@ -2460,6 +2460,41 @@
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUEhPaUZkb3V1TUFaeVFTYmt1Rm5GX2VzSlpxVXlPcXJnMXVBRUJMMUJWTGlQZGZnT3F4LU9zNDhHMjhsX0FxdjM5THhsNDkxc0VlWGpHZk5PVHFCMGV4R0phRUFiSlo1NFZyVzhKcTkzS1RzeWZrUVpPRm9yZXMwdTFlR1poRWdESkpaRnhBVUdTdmpuSTQwSEZ1SmhBc1pTaGdTdzhnZw?oc=5",
       "fingerprint": "97edc5e036b1d867",
       "rejected_at": "2026-12-12T09:07:34.287899+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQY0lXdFlTc05aSTcyY2FtMWJzYnhNd1FiUXc4Qmx0UmJoekN3Sjh2SDZKbEpKU0Uza3UzOXFXMWptYTloTktLZHk0NnNIYTN2cnlGUFBmbVFRalZOSlFVNTNjLWlqWmptUFNBbkVkWHFzWUp5czlBOFBqckdkLU5NWHVqUEtWbzdwUnRPSTRiWHJ6RVJRQnNqZTlKeVlfV0lCSFFxVEo0bWxhNmRReFRjcVZEZ3RrUVYwM0ZiWlRsdFo1aXd1ZzBJYmhIUzYwUE8zNURnS0xQVXBaOXkySGVQakJXR2M5czZiZjg2RnZR?oc=5",
+      "fingerprint": "4422aa10c2537760",
+      "rejected_at": "2026-12-12T13:06:53.698641+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU3dmQUFZemVEZGNZcGQzakxiNW5iMGczRlBxOGVHdUk4RGpZNVhBM2JuLUZaOUYyTWRFTjI5MHlfN0hHTnZxRXJ5Wk56Z0V2cG1KZEdBcWhPOU5qOVhXN05yc2F1UHp1cGlGanZmUFFuNmhSU1RURVZqQTZDdDRTS3NyeDJtTXRRYW1yTkMxVmdLME9RWGVrSV9JYnLSAbABQVVfeXFMUGhadzcyMHd1SmVCYW1oYU8zVThFOFlCWWlyUmJjSjREQi1ieEZzYXNTbkR4SHhVRUxLcUM0VGk3VVBrRTJOLTU4WnJVeGIwbGxWdU1HNlVWYkx3RE9WaVJKSnBpRUJIX0RwU2MtUFpIV3ZQeVR0WWYwUG02TTZEZm1oZ3BWMWh2d3V6c1VVdEx2V0w1RzBLM2lzOWhhc1VKNF9mZ0VFbTBMdUwtWHduRGY?oc=5",
+      "fingerprint": "f69f27051c9afe72",
+      "rejected_at": "2026-12-12T13:06:53.698757+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+      "fingerprint": "79aca226493699f0",
+      "rejected_at": "2026-12-12T13:06:53.698809+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYkYxWjhWcnZPYTh3SzFDQUlhejlzU2FMT0k4UmdJVENma0JNdVBfVWZiWUlTNUdaY1RPU2JLVGpJQjVSX3JpLWZmUTlqOXhzanBmOVU2eWpKbHNtZk5CMUFHMEY2dXhFbkhkODdZZHBxNXo4ZlRyLUdMbFRnWGFTWVRFN0wtcWtSZDRJRUc4WjZKR3EyLVlEMk52V3bSAaIBQVVfeXFMTnlTU0VIUnFLZlFHel9OYTdhRlJFNlNPR1c4anZ6d1pxb3dLZHA2cENMbTd4V1RpODkxUHNkVERkRzE3bmxWYlhHTzd1bUVHZGxoc0xhbjJmY0oyUVRLSk1ERjFKOTYxWHZHWW9ZOEpnQmpSQzRGQUZia1QwQWtkXzY2V1FwMGNaenlQR3FMX0FXQ2p4dW1MNmlzUGctQ2xQMGdn?oc=5",
+      "fingerprint": "e4aee786739c8767",
+      "rejected_at": "2026-12-12T13:06:53.698862+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT2xUTkp6SUdOeGc0TjZrU0ZUX2pwQ1Nwd0lUOHR2M015WThmd1JITi15T0tvSEU5c0M3c2dOLUZSb3BZY0h4bmdiekVVRGZlMlpDTGF3Wm9sdmhiMDNIYmhUdlRXeFJOVDBnU2RCUmpoUWhNSWJyMFBCRmVET1AxSU43a3V1OE1yTlBabHdkaXVVa19kRnk2M2U2SXRMV2M1WUE4NXhLZmh4b2tERjliVUZwejlnTDA?oc=5",
+      "fingerprint": "d8b26293181b3639",
+      "rejected_at": "2026-12-12T13:06:53.698907+07:00",
       "scope": "all",
       "ttl_hours": 36
     }
