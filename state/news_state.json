@@ -1,8 +1,7 @@
 {
   "version": 1,
-  "last_run": "2026-12-12T05:06:17.312196+07:00",
+  "last_run": "2026-12-12T09:07:34.288016+07:00",
   "daily_posts": {
-    "2026-11-12": 3,
     "2026-11-13": 3,
     "2026-11-14": 3,
     "2026-11-15": 3,
@@ -31,7 +30,8 @@
     "2026-12-08": 2,
     "2026-12-09": 2,
     "2026-12-10": 2,
-    "2026-12-11": 2
+    "2026-12-11": 2,
+    "2026-12-12": 1
   },
   "daily_hot_posts": {
     "2026-11-03": 3,
@@ -2323,6 +2323,17 @@
         "south",
         "tokyo"
       ]
+    },
+    {
+      "title": "Chính phủ Anh điều tra vụ rò rỉ dữ liệu hộ chiếu hàng loạt chính khách và người nổi tiếng",
+      "link": "https://www.sggp.org.vn/chinh-phu-anh-dieu-tra-vu-ro-ri-du-lieu-ho-chieu-hang-loat-chinh-khach-va-nguoi-noi-tieng-post886391.html",
+      "source": "GNews VN Ro ri du lieu",
+      "score": 83,
+      "fingerprint": "ab289066ae8023e0",
+      "day": "2026-12-12",
+      "posted_at": "2026-12-12T09:07:34.287307+07:00",
+      "kind": "normal",
+      "keys": []
     }
   ],
   "ai_rejected": [
@@ -2425,11 +2436,32 @@
       "ttl_hours": 36
     },
     {
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeC1sYi1YNllUa1lySnl0OXZoNlVWTlJEOVlqM2pmbVBsU1NtUElHZUFuUEk3UHFjMHB6ZTFfTk5TVGs5WG1IMGk5SHBrUHdsakZSRW5JSWpBWEJTR2RTTUU0OUpnTVhydWQ5dmthTGdKMHpuaFc0TUNOQU5ya0Q4VVVSalNpNjFIYnI3c2NxejN3bzJSek56MHo5dXdIUFVrbEhuTUFlb0p2SjdsZDd1TmZlTjhkYmFXYVJCVmNPRdIBxAFBVV95cUxNNlR0M0hkYk1HS1VfdVVmMmcyb204TWg4a0g1bVlRdVdzWkhxNW0wdktYdm53UFZaMVNnTzExNnctWVRnS0piN1BXWEFyNHB4ODNtTmV6a1RjLWF1cnJOY2M1ajU0YVpxRWlaa3ZYYUdQQjBZVGlrNGlVMW5RVkVjeG1nM1FJbUY5RldrNGc2dDVPT1dXakNWYTlSQXdYeDBVbGhtU0RDd0s5VVJsZlp0RG9YSmJvZ3dLWnp6eFR5UEp5SC16?oc=5",
-      "fingerprint": "7b0931c6e182071b",
-      "rejected_at": "2026-12-12T01:06:47.458410+07:00",
-      "scope": "hot_only",
-      "ttl_hours": 6
+      "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+      "fingerprint": "ed0599787c60ad3c",
+      "rejected_at": "2026-12-12T09:07:34.287609+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNMG1ySzRFVWFfWGVzcWNfYXNMOVJFRE9wUF93cm8tdmxhQ1o3eVlfQ3d5X0dvZVd0NkxjZXk3YXIwLWczeWpVUzhQSTNuSFpIZDI2UkwySWdjLTBfX3Nsc1Y2c1NVQkhZRzJuYVE1ZVA2bVVjQm5OR0xiS2dHa0hCbGJZdkM4SnNjRTZ2VjF6SEZOXzBySTFnQ3p4RE1vZEtpYlI5ZjR2anpIT29GTzlINzlMMndDNUR1WG93bUVXVE1MaDJfNDNZRHUyN0lpRDVlS0xDZXRRcmNEcUpYR1hkN25JYi1JdmNnMGplV0hXU0tLTzlmZVBodnBrWVpiNXB6TXVfUg?oc=5",
+      "fingerprint": "3e5a5412cd042111",
+      "rejected_at": "2026-12-12T09:07:34.287711+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR1c2d1B2MDVDd2JhTnBZNnFUUUIzTnh4c0h6aEsxSzNJc3dEbUlCRlA4T1piODJ0VURlTDdYMjBKbjZFd2NYODZ2N0FURFhiMDVOZ3ZhcUNycXhuUkxIRndkZnFfWjFBSWZjWkgyczNVdTJoZV8xLXZNTTV4MktIdkcwZFp0RW5meTY5c1J5MWdwYjdpYnhuZjUwa0xzTkVoeG9WbUZzSy1CWTBibnlkUXRnSFY?oc=5",
+      "fingerprint": "adf77a0048f38bc5",
+      "rejected_at": "2026-12-12T09:07:34.287791+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUEhPaUZkb3V1TUFaeVFTYmt1Rm5GX2VzSlpxVXlPcXJnMXVBRUJMMUJWTGlQZGZnT3F4LU9zNDhHMjhsX0FxdjM5THhsNDkxc0VlWGpHZk5PVHFCMGV4R0phRUFiSlo1NFZyVzhKcTkzS1RzeWZrUVpPRm9yZXMwdTFlR1poRWdESkpaRnhBVUdTdmpuSTQwSEZ1SmhBc1pTaGdTdzhnZw?oc=5",
+      "fingerprint": "97edc5e036b1d867",
+      "rejected_at": "2026-12-12T09:07:34.287899+07:00",
+      "scope": "all",
+      "ttl_hours": 36
     }
   ]
 }
