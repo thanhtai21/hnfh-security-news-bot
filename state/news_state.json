@@ -1,8 +1,7 @@
 {
   "version": 1,
-  "last_run": "2026-12-13T07:06:21.250902+07:00",
+  "last_run": "2026-12-13T09:01:05.729905+07:00",
   "daily_posts": {
-    "2026-11-13": 3,
     "2026-11-14": 3,
     "2026-11-15": 3,
     "2026-11-16": 3,
@@ -31,7 +30,8 @@
     "2026-12-09": 2,
     "2026-12-10": 2,
     "2026-12-11": 2,
-    "2026-12-12": 2
+    "2026-12-12": 2,
+    "2026-12-13": 1
   },
   "daily_hot_posts": {
     "2026-11-03": 3,
@@ -2347,6 +2347,22 @@
       "keys": [
         "maryland"
       ]
+    },
+    {
+      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+      "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+      "source": "BleepingComputer",
+      "score": 56,
+      "fingerprint": "6557dd6942db1efb",
+      "day": "2026-12-13",
+      "posted_at": "2026-12-13T09:01:05.728867+07:00",
+      "kind": "normal",
+      "keys": [
+        "apexx",
+        "irish",
+        "ryanair",
+        "#500"
+      ]
     }
   ],
   "ai_rejected": [
@@ -2519,13 +2535,6 @@
       "ttl_hours": 36
     },
     {
-      "link": "https://dantri.com.vn/cong-nghe/cong-nghe-an-ninh-mang-make-in-vietnam-cua-viettel-tai-trien-lam-quoc-phong-20261212201447565.htm",
-      "fingerprint": "740319c750c0e2bc",
-      "rejected_at": "2026-12-13T01:06:29.621599+07:00",
-      "scope": "all",
-      "ttl_hours": 6
-    },
-    {
       "link": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
       "fingerprint": "0baddb92a778dd01",
       "rejected_at": "2026-12-13T07:06:21.250480+07:00",
@@ -2578,6 +2587,69 @@
       "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
       "fingerprint": "9ec4485bf8dd9037",
       "rejected_at": "2026-12-13T07:06:21.250839+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://dantri.com.vn/cong-nghe/cong-nghe-an-ninh-mang-make-in-vietnam-cua-viettel-tai-trien-lam-quoc-phong-20261212201447565.htm",
+      "fingerprint": "740319c750c0e2bc",
+      "rejected_at": "2026-12-13T09:01:05.729115+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRG1rbnUyZHdzNy1nY2NnMkVYOUF4N0pDb2hQbmU2UGJHSmdGVWFYUk9vNTFnWDlaNjYycXB5eTBlcUNuTVIxdHFLZmg2MTlranJ5NEhfVU5aRDdMN1VFNEE2cHh2Tm9BOXA4NHhJcmEzUnNnMHhLRVJpd05MbjNKdTF3aEhEakdpWGdnbFoxZXNtcjlKandSZEFWcTdrNWgzbmZzcE1CbnZoVXlLWlBSejl3TWNpUGc?oc=5",
+      "fingerprint": "245c6f616e4170da",
+      "rejected_at": "2026-12-13T09:01:05.729211+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVlVBTmZLTl85WjdGRUdPRGZGNzNyY25yMVNBeTdtZEQzTFRWMGtEWTB0M3BZMmFXdmN1RzdzZzdIZ00xVjZqcE5DVzFkZ0Y3bTlqUlI3aDdlejVYUlgyU1NVaFNqRkYyZEw5WkxQQXFZUkhxOVd6bGpFUWFuVklWNUxrVEFkWXE5SE1weVlVNldBUHI1V29heg?oc=5",
+      "fingerprint": "0ee95003411d67c3",
+      "rejected_at": "2026-12-13T09:01:05.729300+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+      "fingerprint": "cb9b1009de33f250",
+      "rejected_at": "2026-12-13T09:01:05.729375+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "fingerprint": "a74bca9f5bce18ba",
+      "rejected_at": "2026-12-13T09:01:05.729470+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRTJ3SFV4b0pTOXUycFlMeDVZOElSU3VteDVjVkE1Vmh1dV9VT25zS1JDaFpUbWtDV0paeGo4emptdkhVYndaLUdWYkc5UkxQLXJDQm1vZ3RBTEkxVVFaWWd6UklTbWJLcjN5bVRhS3ZPZmpuaU41NUhKcWVybVQ0TWZUaUJzNjloUkhUZnhSOGU?oc=5",
+      "fingerprint": "5c8a4e2fd073f88e",
+      "rejected_at": "2026-12-13T09:01:05.729553+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeGhTM3ZVZl9tTlI5T3E4QlBTVGNnOUV1bTduVTlERnFTTFJhOTdCOG1fYmNpcG1tWFNzWlIzaWp2OWdOQ2FiSXB0UlB1eDRVdngySjNXLXdvUE9ncXFXcUptVi12Vl9jY0tMYTZUVnhoSXpVUFpYNS05UC1BdW5zdFJwbEVLajZJY29DeDJuWnBZTG9iS3FIUTh5NFppcGJDOHoxOEV5OUFfR3Bvdnl0ajdSRmMzcmc?oc=5",
+      "fingerprint": "30d5d835da7f278f",
+      "rejected_at": "2026-12-13T09:01:05.729633+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83N2M3OG1tQ2VTdy1YM0dsRndWT3RBaE9DVjV3OHJTdFZ0VEF0c2s2RUJTeVFpX3NzcjBNUmFWTi1wSE9VUTFFbHR6cmQ0b3FINkZpZUxaajBuWk9SUEFWSzl2dWlnTXd2Y2tfenNR?oc=5",
+      "fingerprint": "69ce0ed2bb7c1a30",
+      "rejected_at": "2026-12-13T09:01:05.729706+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSi11aUlYa0ZDdHI1eDhlRm9LSDBTN3l4UUhUWlphaTJmLURIbDMxTGxOWnlqYVBOX1BwOGlBU01uaGdaQm5GVTgzWTFVWW9pX2ZmSmdjNUFJcnBCemlrblBEOGIwTXhWWDYxWTNIZy0weTZFVDhMRW9icDlyYnc5c0VIc2FvdElpYnZDSE1hSUhvNUhxS2N0OXRBbFY1ZzdoVEctcFNESDZzSVYwbWgyNWdwOGtRTXl1ZVVQcWpFT0dvZ2QzeVhvN3NMR1hzSEVaaFBTR0RhUQ?oc=5",
+      "fingerprint": "806a9a11bc0ecbda",
+      "rejected_at": "2026-12-13T09:01:05.729781+07:00",
       "scope": "all",
       "ttl_hours": 36
     }
