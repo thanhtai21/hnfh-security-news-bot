@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-13T13:06:56.051332+07:00",
+  "last_run": "2026-12-13T15:05:23.843703+07:00",
   "daily_posts": {
     "2026-11-14": 3,
     "2026-11-15": 3,
@@ -2600,13 +2600,6 @@
       "rejected_at": "2026-12-13T07:06:21.250839+07:00",
       "scope": "all",
       "ttl_hours": 36
-    },
-    {
-      "link": "https://dantri.com.vn/cong-nghe/cong-nghe-an-ninh-mang-make-in-vietnam-cua-viettel-tai-trien-lam-quoc-phong-20261212201447565.htm",
-      "fingerprint": "740319c750c0e2bc",
-      "rejected_at": "2026-12-13T09:01:05.729115+07:00",
-      "scope": "all",
-      "ttl_hours": 6
     },
     {
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRG1rbnUyZHdzNy1nY2NnMkVYOUF4N0pDb2hQbmU2UGJHSmdGVWFYUk9vNTFnWDlaNjYycXB5eTBlcUNuTVIxdHFLZmg2MTlranJ5NEhfVU5aRDdMN1VFNEE2cHh2Tm9BOXA4NHhJcmEzUnNnMHhLRVJpd05MbjNKdTF3aEhEakdpWGdnbFoxZXNtcjlKandSZEFWcTdrNWgzbmZzcE1CbnZoVXlLWlBSejl3TWNpUGc?oc=5",
