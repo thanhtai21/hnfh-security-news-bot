@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-13T17:07:16.348684+07:00",
+  "last_run": "2026-12-13T22:57:08.659229+07:00",
   "daily_posts": {
     "2026-11-14": 3,
     "2026-11-15": 3,
@@ -2377,34 +2377,6 @@
     }
   ],
   "ai_rejected": [
-    {
-      "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-      "fingerprint": "ed0599787c60ad3c",
-      "rejected_at": "2026-12-12T09:07:34.287609+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNMG1ySzRFVWFfWGVzcWNfYXNMOVJFRE9wUF93cm8tdmxhQ1o3eVlfQ3d5X0dvZVd0NkxjZXk3YXIwLWczeWpVUzhQSTNuSFpIZDI2UkwySWdjLTBfX3Nsc1Y2c1NVQkhZRzJuYVE1ZVA2bVVjQm5OR0xiS2dHa0hCbGJZdkM4SnNjRTZ2VjF6SEZOXzBySTFnQ3p4RE1vZEtpYlI5ZjR2anpIT29GTzlINzlMMndDNUR1WG93bUVXVE1MaDJfNDNZRHUyN0lpRDVlS0xDZXRRcmNEcUpYR1hkN25JYi1JdmNnMGplV0hXU0tLTzlmZVBodnBrWVpiNXB6TXVfUg?oc=5",
-      "fingerprint": "3e5a5412cd042111",
-      "rejected_at": "2026-12-12T09:07:34.287711+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR1c2d1B2MDVDd2JhTnBZNnFUUUIzTnh4c0h6aEsxSzNJc3dEbUlCRlA4T1piODJ0VURlTDdYMjBKbjZFd2NYODZ2N0FURFhiMDVOZ3ZhcUNycXhuUkxIRndkZnFfWjFBSWZjWkgyczNVdTJoZV8xLXZNTTV4MktIdkcwZFp0RW5meTY5c1J5MWdwYjdpYnhuZjUwa0xzTkVoeG9WbUZzSy1CWTBibnlkUXRnSFY?oc=5",
-      "fingerprint": "adf77a0048f38bc5",
-      "rejected_at": "2026-12-12T09:07:34.287791+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUEhPaUZkb3V1TUFaeVFTYmt1Rm5GX2VzSlpxVXlPcXJnMXVBRUJMMUJWTGlQZGZnT3F4LU9zNDhHMjhsX0FxdjM5THhsNDkxc0VlWGpHZk5PVHFCMGV4R0phRUFiSlo1NFZyVzhKcTkzS1RzeWZrUVpPRm9yZXMwdTFlR1poRWdESkpaRnhBVUdTdmpuSTQwSEZ1SmhBc1pTaGdTdzhnZw?oc=5",
-      "fingerprint": "97edc5e036b1d867",
-      "rejected_at": "2026-12-12T09:07:34.287899+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
     {
       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQY0lXdFlTc05aSTcyY2FtMWJzYnhNd1FiUXc4Qmx0UmJoekN3Sjh2SDZKbEpKU0Uza3UzOXFXMWptYTloTktLZHk0NnNIYTN2cnlGUFBmbVFRalZOSlFVNTNjLWlqWmptUFNBbkVkWHFzWUp5czlBOFBqckdkLU5NWHVqUEtWbzdwUnRPSTRiWHJ6RVJRQnNqZTlKeVlfV0lCSFFxVEo0bWxhNmRReFRjcVZEZ3RrUVYwM0ZiWlRsdFo1aXd1ZzBJYmhIUzYwUE8zNURnS0xQVXBaOXkySGVQakJXR2M5czZiZjg2RnZR?oc=5",
       "fingerprint": "4422aa10c2537760",
