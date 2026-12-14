@@ -1,8 +1,7 @@
 {
   "version": 1,
-  "last_run": "2026-12-14T05:06:04.048861+07:00",
+  "last_run": "2026-12-14T07:07:00.874467+07:00",
   "daily_posts": {
-    "2026-11-14": 3,
     "2026-11-15": 3,
     "2026-11-16": 3,
     "2026-11-17": 3,
@@ -31,7 +30,8 @@
     "2026-12-10": 2,
     "2026-12-11": 2,
     "2026-12-12": 2,
-    "2026-12-13": 2
+    "2026-12-13": 2,
+    "2026-12-14": 1
   },
   "daily_hot_posts": {
     "2026-11-03": 3,
@@ -2374,37 +2374,22 @@
       "posted_at": "2026-12-13T13:06:56.050748+07:00",
       "kind": "normal",
       "keys": []
+    },
+    {
+      "title": "Hậu quả từ lỗ hổng bảo mật của Ledger ngày càng trầm trọng khi các vụ trộm Bitcoin gia tăng và 37 triệu USD trong KAS được chuyển đi",
+      "link": "https://news.bitcoin.com/vi/security/hau-qua-tu-lo-hong-bao-mat-cua-ledger-ngay-cang-tram-trong-khi-cac-vu-trom-bitcoin-gia-tang-va-37-trieu-usd-trong-kas-duoc-chuyen-di/",
+      "source": "GNews VN Ma doc Lua dao",
+      "score": 58,
+      "fingerprint": "501938a35ffe8fdd",
+      "day": "2026-12-14",
+      "posted_at": "2026-12-14T07:07:00.873714+07:00",
+      "kind": "normal",
+      "keys": [
+        "ledger"
+      ]
     }
   ],
   "ai_rejected": [
-    {
-      "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-      "fingerprint": "0d505bb2f0f1ce62",
-      "rejected_at": "2026-12-12T17:06:52.925020+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVTRNOEhDdDJ0Unl4MEwwYXFTNzU1WHRIYnZGeS0xOEk1YlctaDRxckVXd2dweUZmaG5oMDN1VEtBYnplT1NjTFRrNmRQampfZXdxVUpXQUF5ZnBrb0ZKS2pvVm5XRElWekdVNUZKc3hMM1VydXRvYVJsNk04cGRRQTRLWkY0M1p1elE?oc=5",
-      "fingerprint": "586eecb47f9bdb4e",
-      "rejected_at": "2026-12-12T17:06:52.925151+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV09pVW5EeW5IRmFVUE85T1IxMmFfbnB2S05SRDY2WGtIY0N2aTRHa3dSeUpUSEgyOXktNV9xenU4eE9jRnFMQmVKLUZNaW4zUUlMTGFrYUczMVlNaUx2eHRORUVvenJwN0ZKMno3YmZmTTU2YVE0UFNUb3dxMHRjZkt3emFKXzVzWTVLTXltTTg4Q3F6ME9HVmx3RkpxSUxob0FiU2Iwa1M4ano5MFlmb1N1dEh0NWpkOVE?oc=5",
-      "fingerprint": "eb05230e9dbbf488",
-      "rejected_at": "2026-12-12T17:06:52.925241+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYllfX2xqNmtWUGpkQjdJc2dkcGUxX0xMLUJnRmpkNk13YXdaNER3MWdhRVhQSFhLdmN0aGNaSnlQLVlDQk1BUE1FSVZPLWFRdFZqQWZyM0p5TkctQjRlTFdmeGIxWTNFOGtDbmJOb1JKOWJTSVNPV2N4NlplOTBMUFAzUzZGNGpPYmkxZGUxT29UTl9vTFFSUi1XWVJLdTBIUVNkVGpNR3NtVzktdmp6Ync5UVg4ckJwTXFnQUR6azRpbE1Ldm83c2tWcVY0Rl9RM01v?oc=5",
-      "fingerprint": "0e5b88bfe05fd8da",
-      "rejected_at": "2026-12-12T17:06:52.925326+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
     {
       "link": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
       "fingerprint": "0baddb92a778dd01",
@@ -2567,13 +2552,6 @@
       "ttl_hours": 36
     },
     {
-      "link": "https://dantri.com.vn/cong-nghe/cong-nghe-an-ninh-mang-make-in-vietnam-cua-viettel-tai-trien-lam-quoc-phong-20261212201447565.htm",
-      "fingerprint": "740319c750c0e2bc",
-      "rejected_at": "2026-12-14T01:06:04.662818+07:00",
-      "scope": "all",
-      "ttl_hours": 6
-    },
-    {
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUjUxMl9nQ3pIa0dJLW5uaGd0NnJmWVF5eGVWMlo3dGJRRE84eGl4NEVnSnUzYUhxcEVmQ0pMU2V6ZkVhcEk0UEtjWHRldmJ4TXZjQjVPLWFOdnFJc0hWZUtGNlRIVllHNy1GX1pfVk1GSWxncFNqeVkzdHdaaUxGZmhIUU1xX2h6RmdRREpQbVI?oc=5",
       "fingerprint": "87e6fe8c502d33ca",
       "rejected_at": "2026-12-14T03:06:00.998745+07:00",
@@ -2586,6 +2564,76 @@
       "rejected_at": "2026-12-14T05:06:04.048672+07:00",
       "scope": "all",
       "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOanJhSVJLWHc3VlBJZEx5Z2MtUnZxY2FHQU9JZHhodkliNmtSNUNvSUVkOWx6Q21LU2dYTmdRNDgtTWQ2cWw0VndTSlJFMzV3X3hrTktNMjRvWHVwblJiN3hpWE5tTVQyRW9QMEpEcEwyQ1pYQVQta2h4VVlMNzlZeUkyM0VYdlN4Tjhj?oc=5",
+      "fingerprint": "f5d96a97c6fc6f05",
+      "rejected_at": "2026-12-14T07:07:00.873927+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "fingerprint": "fe2081d1fa973f4f",
+      "rejected_at": "2026-12-14T07:07:00.874022+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQR0tIV1pGVXpta2doRl9KbnhSZ1V4RXloWkZCQmN3RXYzT0tzMzVPU3E4NUtXbmJ6WXhzRDFMd29rckVnSjczaS1yQXFFa0VkVGNfTnh4YkQyR25ubWZ1S3ZtSW5lVndYLW9MaUZCOENqM3B6ZUQ1bkNjQmhtUENBYmRjZG9od3NMbFBydi04dTZ3TVhucExWQ0FNbVJvNlpyTUdJb0h1UFJGSFBMSDVmOEhNam5oc1ZrOXZNM3VyM0NCeUl5aWwtNk8tZlNJVU1DbEVBUG9LWQ?oc=5",
+      "fingerprint": "caa6ef2447ae1557",
+      "rejected_at": "2026-12-14T07:07:00.874074+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOamtrLVd3LTc5SHZQV3hPVEZEVnVkQXpCNTJqQ1J6V3otT3NaMEFSRXJvYWpyQU5IUzF5eVZWWjgxUGhQUEhtRnhJUFVoeDFQbFAxaVNZRlk0bmdOQ1prN1h2WjNXV2RNcF8xaVRXOUlLRVVmUnFPUm1kNXZEOTFRXzBzTnNDeXlKcWJURg?oc=5",
+      "fingerprint": "f0e92a8953ef27ca",
+      "rejected_at": "2026-12-14T07:07:00.874123+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcTZ3WmNPaThRTEtBRnFtYVJVOGhxWjRJNG15b2V4X3lxdHV3U2ZySlA0OS0yQTB4bnZUX0RDNm9QWlJkRFZqVjE2QlVmMmpUSUsxSXBwVFpoRHlFZ0VPcllXRlBxQVZaNEE5cXlHQUxNdFc4QmZNUGRrLW1SUUZ1a0NjcGJLZDBwb3NndlJYaE1tQW80TmpxWXo3dHpZbzJqcUwtdHVoOFZDd2Zra2FZbUVlQ09kTDFlLXZlVlByNndXVmZuN0RFRkpWQ28?oc=5",
+      "fingerprint": "69e9d6d8d9ca5024",
+      "rejected_at": "2026-12-14T07:07:00.874169+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSlMyTDF6d1dDRkh2Q1lYdERrbjg4a3FYVkhsY01iMnlkZkQ1eklBM1BlN2xEeFZMZWV6bWZNR3BybkdFN1JxNnF0OUJFTHQ2YUZnOXkzZklPT0pvWmtrUE1WV010OFZuV0kxN2xHRThNN2pjVkR5ZGxBZ25IZWh1bTRVTDZVb19qZW9ITi15NFBCV0s0bTlhYXl5a2V4aDVfU2FWQ1pRZjZ1YkRw0gGyAUFVX3lxTE9lU2FNU1BaSk1tZGhYMFh4NzdqelpyLUJWR29fcU9wWjlyZWZkS1lxTFRxVWJaYkdmbU5Zc0FFUHJzWE1vLXBFNzY0bXM4aE9kZ1hOY2pCOXlrbVdFVVBSYm82WGRUejZlUzJLUHhYU2ZtYWM4ek10Ui03X2l3VzZmanBGSmhwd2hNVHZGNXRPVjQydWVkQklSc1FaQkFCbWt0eTh4dVBYcC1EUkVldWVFRXc?oc=5",
+      "fingerprint": "94015db7d4f5c52a",
+      "rejected_at": "2026-12-14T07:07:00.874214+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFB2MFNTeHdBdW94dWZ1VGg0LVI3TU8yYk5Vc2hObmpDLUc1Wm9JLTFtWGltV2JJc1dMSkUwVk95aXA1Z28tQWZVSHA5XzZocnhGY09FOEw4cDZWM0VIb1RBS2tvQ3NULXZjWmk1WTZRbHBzUDktRHlNTWxuT09QVUlubWtLQXZ3VFNnN3NqZEZXdHgxd215OXc1dm40Xy1hV3c3eldxc0UyNzh4RHpvTUh3?oc=5",
+      "fingerprint": "bfce72bc7aac528c",
+      "rejected_at": "2026-12-14T07:07:00.874261+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VMWpwVzRJSnpLbDNiOWFkZklaNG1hSHBYSGhYbFRiVzlCSktJQXhfSFFqOU5UWU5reWZBdVVfR0RTck5Yc3Z5X3N6UFBxUlBId21jVmhXY2g?oc=5",
+      "fingerprint": "ef8ffb2501093a9d",
+      "rejected_at": "2026-12-14T07:07:00.874306+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQi1UZFM4RkRCUXJGWnJvSFpMOWdxTlFNREprMk5CQ1FtYkNkd2FsQXNycnFnNWdlWWNMcmI5VDdZQm1pVGpsREVWRGlDdzdqeXNKQkRlem5ZbV8xajRhaWx1bEhLOVlLZE9XLXA1UFlqNGhIRWJCTlItSmduQk9lQ0lvQUtuUFFRbEtlQzkyVGVTbHRVLW9XMkc0TTgyLUFPR1Blc0FDTFY3cnAyX1RTQlc5U3BFU0R0UmFHbC1fbzhsOTNPU2xR?oc=5",
+      "fingerprint": "d2be9eb64bc0064a",
+      "rejected_at": "2026-12-14T07:07:00.874351+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc3pVTl9lLXBEZ21DZjVxM3IyYldzdTBIek04RW1PSlJwaVl3U1NleWZsUVZsVmZYVHU1X1JsY3ZtRkNWc0kxR3Vwak5BVVdKTFR3ZG9ET202emZYZFp6aXhOVTFid1NLaHEyUFNXRW1La0pzRk5XVmRHLVRsS2MyX1JSQXdJR3B5REE?oc=5",
+      "fingerprint": "507f00c1a2a832c2",
+      "rejected_at": "2026-12-14T07:07:00.874395+07:00",
+      "scope": "all",
+      "ttl_hours": 36
     }
   ]
 }
