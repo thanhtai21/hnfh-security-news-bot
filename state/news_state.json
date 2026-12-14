@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-15T01:06:27.643859+07:00",
+  "last_run": "2026-12-15T03:05:27.966710+07:00",
   "daily_posts": {
     "2026-11-15": 3,
     "2026-11-16": 3,
@@ -2452,55 +2452,6 @@
     }
   ],
   "ai_rejected": [
-    {
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONDROb0EwVWU1WWRydUZBWldJbV92Yjd5MjdtVXcweHE0VWlRZTBRdTl3ajJmeHpjTDkxTFNDRmtldE1NWklqLTVyZmhyUzIyZjJWTFlUT2tDZDJJR193b2dqNHBBN3Fta2JGc25iYlZhbWFkQjg2ekVYQTE1LVhVTU45ZWlmZjFRbVEzaktIWHBOR2JjS25tVUhfLTkwZ09meTZLb1p0QThkMGdtbDBV?oc=5",
-      "fingerprint": "6b8fd97b7392b4eb",
-      "rejected_at": "2026-12-13T13:06:56.050941+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbW1ja1dkb0Y2RklDWnR4X1I2WUx3ejk3MF9DNjRLUUtCMzA1SFlsS2pwdkVzR1lvTEtkMWZuQlBfX1NRQWEyWXlvV3VYMTRXR3p0X1UwdEpoTTBDSmx0VkhSRC1JM3BqM3FLZkZFTHBjSUhucWRtVmxxcld3X0E5WmlOa05Ha0NaeEhfdFIyWEx2SEpuY01MaHRJLVkzQ1RHYUZEbTJzS201X1U?oc=5",
-      "fingerprint": "12739cb7921164e4",
-      "rejected_at": "2026-12-13T13:06:56.051009+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQTdiVFc1am96TFRGU3NMNGpJWVU0ay1wemRBTkVsZGlKMko1Ri1NcnU1NjJyNWQ3TmtzclNrYUxWa1FDMVBHbnhPWThhY2Rab2J3eXpfdTNrYWFMMUpaMTFtWGpyMVBKUFFQSjlkcENiMFdjMkgwbXVScktTb2txVXJXV25HREpObDI1dlNxMXNMdDZaenZrOWNWSHJVak0?oc=5",
-      "fingerprint": "afbeac0e01bcce50",
-      "rejected_at": "2026-12-13T13:06:56.051056+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRlZvS1ZtNF9yZmMtUXdXbXBVTEptWlVvMldUbk5ONDJRWGM0R2JRZnhyRC1TWG1TZERzcEppc194YTlRSF91V0xhZ3NwZ05BM21Sek50aXNTSk9sZnczeWVZSnpJUTl5QUdUblNWa21TYmtPdVZvaXdnRkc2R3NrdU5lMlNPRV92RDdEeTBsUGF1cDNYMXZERzZuSExIYVk1bU5QSnhvNVcwcUE?oc=5",
-      "fingerprint": "5ae1afc61d3ca29f",
-      "rejected_at": "2026-12-13T13:06:56.051123+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yMWRXT2w4VXc2SDFQZUU1R2JMbzBMcnBIVDZWdFc4ejY5QkJrNXpDTDVVTl8wZlA2VDRlVkJlMGhSYTNfT09MS1dYLVBiaDVTWk1Ibkp5dHlJTlk?oc=5",
-      "fingerprint": "f78b1846ecf84f12",
-      "rejected_at": "2026-12-13T13:06:56.051173+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOGx1RFhGZWFZSnFHM1BZMkdhXzREbndGNm5VZjZuR3Jic2VZbUNQcE9wYkctdDhxTi0xNVp1clFQc0VmQkNPeldCWS1aU2VtajV4QzdkeXcxQzJvbXN0aUExSnNld1RtcGtPc1gyNnJWbnN5OWMzVkVCSEFERjc5b2lDTllLVmtrUS1KS1puN1czZ1BsSzFvRGFqckRLS3dDbnBVeHBYVQ?oc=5",
-      "fingerprint": "80c5cde0304f390d",
-      "rejected_at": "2026-12-13T13:06:56.051216+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HVUI3TjNNOVYwMWxTYkx3Tng5M0pZVVpvY1FMWDU1d05URU5QdGJ0RHlsb3c2b3FobG1yeXRsMk90R1E0Z200MkxlcmV6dkg3dm55T2NqOFEyWEwxX1l2em1ZanJBYUwxMlRFUU1nZw?oc=5",
-      "fingerprint": "9f80969cc80fe314",
-      "rejected_at": "2026-12-13T13:06:56.051259+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
     {
       "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
       "fingerprint": "fe2081d1fa973f4f",
