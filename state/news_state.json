@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-14T13:24:52.088419+07:00",
+  "last_run": "2026-12-14T15:07:17.505434+07:00",
   "daily_posts": {
     "2026-11-15": 3,
     "2026-11-16": 3,
@@ -31,7 +31,7 @@
     "2026-12-11": 2,
     "2026-12-12": 2,
     "2026-12-13": 2,
-    "2026-12-14": 1
+    "2026-12-14": 2
   },
   "daily_hot_posts": {
     "2026-11-04": 3,
@@ -2402,6 +2402,24 @@
         "woolworth",
         "#100"
       ]
+    },
+    {
+      "title": "Cisco Email Security Zero-Day Lets Attackers Gain Root Access Through Malicious Email",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16393",
+      "source": "GNews EN Zero-day",
+      "score": 57,
+      "fingerprint": "d719b42504e4a3d1",
+      "day": "2026-12-14",
+      "posted_at": "2026-12-14T15:07:17.504819+07:00",
+      "kind": "normal",
+      "keys": [
+        "access",
+        "electronics",
+        "email",
+        "industry",
+        "media",
+        "@cisco"
+      ]
     }
   ],
   "ai_rejected": [
@@ -2635,6 +2653,69 @@
       "rejected_at": "2026-12-14T11:06:19.927443+07:00",
       "scope": "all",
       "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPLWRsYTI2RGZqUHVSSUJDb2Nxbno0eVdGQzRzRzJSXzU0S1Q2bWFaUFNzNDZUaldTZVlMZmJ4OVZZUWN3aEZTTTdsQURFQW5yUF9JclM4UnJTT0kyV2xiUk9GWXc3a3dOUmNzeEFvbmcwdWFJVzdHMDBmenJDN24wMkl6ODhHT1VxaDZkR1ZKNGJfeEhVUEZ6bkdrZ2p1SExTa2pUVUhxZld3dUdWdk1WcFdGeWtkUVBISnZxYnpsUHhMMUZ3Z2czOUhCM29KdnNzaFFsajJKMDRSRXZtZ2ZBTVdLXzd5b1ROZGE2bg?oc=5",
+      "fingerprint": "2a4e04c471fd779e",
+      "rejected_at": "2026-12-14T15:07:17.505029+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://www.helpnetsecurity.com/2026/12/14/sophos-healthcare-ransomware-attacks-report/",
+      "fingerprint": "4be4aa870fee5183",
+      "rejected_at": "2026-12-14T15:07:17.505102+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc3BkSy0zcnpfS2lwTUplQi0xbzFOdnR5aFd5ZjBRZTdEMEE3VVFYZzV3bEl2TVoweWhqbWZqMFRQM3BhZDhUUzNhcUQ0UEVyMFh6SWREQmR3S2syQ1RuU0hBNjhhVzg0cDdjTGhfVjhwN05INF9KNm1QMHR1cFBtWTdUa2piV1lweWVic05VVWJ3WU1XNURpUV9maGoySjJRRU1WVkM1SzBRbXRVcmc0YzJrVU5vRGVMbDgzMFVMQkZkZ0Ezb2ZiRkF3?oc=5",
+      "fingerprint": "cb6323e6e554cff5",
+      "rejected_at": "2026-12-14T15:07:17.505145+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ0lQclVqbm1tZkJZY29mLW5pMW9CbzdlWmlKaENTbWprUHFPdDliNzVjbEIxRXpDSzZfZDl4N2RaY01ESFlXeFFzQzFoRHdNYkZ2QmZsUnFEVVFYWWdjNk0wRXJTWGpxYmx4YWM3anVqM3FJT0lOZUZaRGVybGJnVGhha1cxUDhoUzVMbEIxSHpVMmgyOWhHR082Y0hqSXJHb3VDUFFKYmF1dnA4?oc=5",
+      "fingerprint": "5076d043a2d2d7ac",
+      "rejected_at": "2026-12-14T15:07:17.505184+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tYTgwbFZqQkt2Q3dqUmpGWDQ1amozWU1SUno2M2tIdC00QkFrUlVHM1NwYnU3TnhnVmswSWloSUZOX3NTR2RlWXBBcnU1ZmtNNXNfZm9uMnpVYW9lTjM4d1cyLWZhQ1JSNXpVZS0xYk9XSkNpbHc?oc=5",
+      "fingerprint": "287ea7b32d9da64b",
+      "rejected_at": "2026-12-14T15:07:17.505223+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQVhFTUxjM1V0R2pBNGFITm1FRFd1ZUY4RGx4WGVFOWhnQnplVWhteUIyWGFHQ1pTM191ZWx3WDJudzBabjF5dl9nNlBxYndZZUJpRGVxc2xNOTdOcTdTdlZoenJka0NncFk0LXNkbzZRTzBpdnhLdWZ0XzhOMTFRT1hpeUZJdWpra0piOFdaRVROWENRM2g2dklrUQ?oc=5",
+      "fingerprint": "df6b9f3aa1e178f9",
+      "rejected_at": "2026-12-14T15:07:17.505257+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR0ptSXNMNU9EZEEzakk0TVhhd1Y0U3FaQ1o0WU8yS1NXcTNYTDNTNzRFWWJ4YzlvY3doYkxfWFhYeVNhOXAyMTZXYnp2WGN4aVRud09yVXNvQWI0VGdfa2dRQnZMS1dleWxFMUZOaWRqQmZGbVIxNURoeDZFdDIwNzFpN1h1M3ZTTjBDbzVxT0VXaUJ1OXpZ?oc=5",
+      "fingerprint": "238d8fe57238bbc9",
+      "rejected_at": "2026-12-14T15:07:17.505295+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BR05VbHUxWVRSWXduVTBGME9tMTRlZE90X216WEFsZDNhN3l6V0VDdlJsYk5IMmdqMzJZbGViYndheDZ3LWoxdUVuLV90N3pPSWVv?oc=5",
+      "fingerprint": "1435fcdd756cd627",
+      "rejected_at": "2026-12-14T15:07:17.505333+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxON2JIanpyNzhxeUlOa2otTFh4cEVaVms3a3Z2WTRNU1lMWE1qRkdvaklkaTItal9CN25fZkQ1SExoSEJhWWtBOUhOU25TNmktWjE1THAzeXRUdUNhREE1Rnp4Wk1BQ3ltaG15cnJsQ2E5eTBVLUF0NjRTRmQ4ZmlGckN5OEhUbXVKMWdFenZYcktDUE1xU0IyajRzaHdiT1ZnZnk1ZW9raEF1dGRCb3ZFUTdHTzZMampDUmMzME52WnpmUkY0aGJuTHVPVF9LTURFS1ZV?oc=5",
+      "fingerprint": "55fa0052a4e7ad76",
+      "rejected_at": "2026-12-14T15:07:17.505370+07:00",
+      "scope": "all",
+      "ttl_hours": 36
     }
   ]
 }
