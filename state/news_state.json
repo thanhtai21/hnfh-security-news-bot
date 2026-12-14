@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-14T23:05:29.598580+07:00",
+  "last_run": "2026-12-15T01:06:27.643859+07:00",
   "daily_posts": {
     "2026-11-15": 3,
     "2026-11-16": 3,
@@ -34,7 +34,6 @@
     "2026-12-14": 2
   },
   "daily_hot_posts": {
-    "2026-11-04": 3,
     "2026-11-05": 1,
     "2026-11-06": 1,
     "2026-11-10": 1,
@@ -63,7 +62,8 @@
     "2026-12-10": 1,
     "2026-12-11": 2,
     "2026-12-12": 2,
-    "2026-12-14": 2
+    "2026-12-14": 2,
+    "2026-12-15": 1
   },
   "posts": [
     {
@@ -2435,6 +2435,20 @@
         "codex",
         "gemini"
       ]
+    },
+    {
+      "title": "Tấn công mạng khiến Woolworths thất thu 180 triệu đô la Úc chỉ trong 6 ngày",
+      "link": "https://trithucvn2.net/the-gioi/tan-cong-mang-khien-woolworths-that-thu-180-trieu-do-la-uc-chi-trong-6-ngay.html",
+      "source": "GNews VN Tan cong mang",
+      "score": 83,
+      "fingerprint": "a7b87432814c5ad7",
+      "day": "2026-12-15",
+      "posted_at": "2026-12-15T01:06:27.643432+07:00",
+      "kind": "hot",
+      "keys": [
+        "woolworths",
+        "#180"
+      ]
     }
   ],
   "ai_rejected": [
@@ -2607,11 +2621,39 @@
       "ttl_hours": 36
     },
     {
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSVRBWGpwMlNoV3I3cVg3bHB0NlJpcEVFMlNkSkNFRWZuMGhCc19acWhQeXowaldxSk9CNTJJRTVhR2hDVFRMLVBVZFlxWlpZNzNDaXhVOTJJWDVFaTRLRnlONmdZVFVla0JOQW5Jd25sZE9wVWFMdEF1Rmd3Mk9Ya1dhY3FFQks2QkRnT0FQMEFmSEw1WnFyN29QZVpNUFdqTnQwejhZS3Z5MjZjWHVxVWZCMFI5RjkxS0xj0gHAAUFVX3lxTE5vT2RKdVJERWpiVlk4ZnNNdlp1UGZGOWlobl9CdFczMk4waTFncGlYRkJoU1BJd2FlbDRpMmFCSzFTcFlVMnVuWjRRU0NEbURVaDg0MFlKeWgwSzBfalhVTkZVVVE0dTVjRUVNaThfUm9HeGxTNVI1NW9HZkkycDE4ZEF6UU5GRTMyVUhVTHRXVElQQVYyWnpLR3ZhcXFjVUxvTzJMWGpZRkhBSVVfY2M2blFtVFpOY1FFVnVUeUxoag?oc=5",
-      "fingerprint": "d3e02102714975c7",
-      "rejected_at": "2026-12-14T19:06:15.190724+07:00",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0ZWZ0QkFWRVZVM09LS2dneUlFRXFESno1S3hib0E0NGRYcGNGTWdMRnNHekdzOFRkUEdZeUstUmVMZ2s2dVNjSjJlcHZwaEJjNEE0?oc=5",
+      "fingerprint": "34c124fc686dcc1c",
+      "rejected_at": "2026-12-15T01:06:27.643613+07:00",
+      "scope": "hot_only",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://www.theblock.co/news/regulation/2026-12-14-tether-froze-3800-wallets-2026-7-2-billion-usdt-455309",
+      "fingerprint": "32d205d1bc227abd",
+      "rejected_at": "2026-12-15T01:06:27.643680+07:00",
       "scope": "all",
       "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUFNSRnFDYy0zZUs0dHJiamJjYjFjbnp1UUlzUlZQX0tHaHBfT3ZxbzRhZGRZSXhmU3BBRk5ONHJaVlFtWlp2NWRTT0RCSWEtSzNjWC1GVXJORTZTX1V6cFRWX1Y0aWlLd2tCMFE1cFBidGNxVExEdTByUmRwQWxfSkhUSEQ5RGpCRHI4b1Zmc2NRd0xURk55czE0V2xYTl9uVlFnWm1JMWFzY2RRNDJSWWxUTHZURnB3Zm1NZ3RjS1N2WE5xX0VQbDRMU0twMTJF?oc=5",
+      "fingerprint": "9082505603885a54",
+      "rejected_at": "2026-12-15T01:06:27.643723+07:00",
+      "scope": "hot_only",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://thecyberexpress.com/microsoft-azure-outage-indigo-flights/",
+      "fingerprint": "b85a4c93e966e499",
+      "rejected_at": "2026-12-15T01:06:27.643764+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+      "fingerprint": "0883f6afecf1c047",
+      "rejected_at": "2026-12-15T01:06:27.643800+07:00",
+      "scope": "hot_only",
+      "ttl_hours": 36
     }
   ]
 }
