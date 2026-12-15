@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-16T01:06:56.570071+07:00",
+  "last_run": "2026-12-16T05:06:19.084326+07:00",
   "daily_posts": {
     "2026-11-16": 3,
     "2026-11-17": 3,
@@ -63,7 +63,7 @@
     "2026-12-12": 2,
     "2026-12-14": 2,
     "2026-12-15": 2,
-    "2026-12-16": 1
+    "2026-12-16": 2
   },
   "posts": [
     {
@@ -2511,65 +2511,20 @@
         "giang",
         "video"
       ]
+    },
+    {
+      "title": "NASA cùng hàng loạt cơ quan chính phủ Mỹ bị tin tặc tấn công bằng AI",
+      "link": "https://tapchianninhmang.vn/nasa-cung-hang-loat-co-quan-chinh-phu-my-bi-tin-tac-tan-cong-bang-ai",
+      "source": "GNews VN Tan cong mang",
+      "score": 80,
+      "fingerprint": "0105d7cba7a023c8",
+      "day": "2026-12-16",
+      "posted_at": "2026-12-16T05:06:19.083928+07:00",
+      "kind": "hot",
+      "keys": []
     }
   ],
   "ai_rejected": [
-    {
-      "link": "https://www.helpnetsecurity.com/2026/12/14/sophos-healthcare-ransomware-attacks-report/",
-      "fingerprint": "4be4aa870fee5183",
-      "rejected_at": "2026-12-14T15:07:17.505102+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc3BkSy0zcnpfS2lwTUplQi0xbzFOdnR5aFd5ZjBRZTdEMEE3VVFYZzV3bEl2TVoweWhqbWZqMFRQM3BhZDhUUzNhcUQ0UEVyMFh6SWREQmR3S2syQ1RuU0hBNjhhVzg0cDdjTGhfVjhwN05INF9KNm1QMHR1cFBtWTdUa2piV1lweWVic05VVWJ3WU1XNURpUV9maGoySjJRRU1WVkM1SzBRbXRVcmc0YzJrVU5vRGVMbDgzMFVMQkZkZ0Ezb2ZiRkF3?oc=5",
-      "fingerprint": "cb6323e6e554cff5",
-      "rejected_at": "2026-12-14T15:07:17.505145+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ0lQclVqbm1tZkJZY29mLW5pMW9CbzdlWmlKaENTbWprUHFPdDliNzVjbEIxRXpDSzZfZDl4N2RaY01ESFlXeFFzQzFoRHdNYkZ2QmZsUnFEVVFYWWdjNk0wRXJTWGpxYmx4YWM3anVqM3FJT0lOZUZaRGVybGJnVGhha1cxUDhoUzVMbEIxSHpVMmgyOWhHR082Y0hqSXJHb3VDUFFKYmF1dnA4?oc=5",
-      "fingerprint": "5076d043a2d2d7ac",
-      "rejected_at": "2026-12-14T15:07:17.505184+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tYTgwbFZqQkt2Q3dqUmpGWDQ1amozWU1SUno2M2tIdC00QkFrUlVHM1NwYnU3TnhnVmswSWloSUZOX3NTR2RlWXBBcnU1ZmtNNXNfZm9uMnpVYW9lTjM4d1cyLWZhQ1JSNXpVZS0xYk9XSkNpbHc?oc=5",
-      "fingerprint": "287ea7b32d9da64b",
-      "rejected_at": "2026-12-14T15:07:17.505223+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQVhFTUxjM1V0R2pBNGFITm1FRFd1ZUY4RGx4WGVFOWhnQnplVWhteUIyWGFHQ1pTM191ZWx3WDJudzBabjF5dl9nNlBxYndZZUJpRGVxc2xNOTdOcTdTdlZoenJka0NncFk0LXNkbzZRTzBpdnhLdWZ0XzhOMTFRT1hpeUZJdWpra0piOFdaRVROWENRM2g2dklrUQ?oc=5",
-      "fingerprint": "df6b9f3aa1e178f9",
-      "rejected_at": "2026-12-14T15:07:17.505257+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR0ptSXNMNU9EZEEzakk0TVhhd1Y0U3FaQ1o0WU8yS1NXcTNYTDNTNzRFWWJ4YzlvY3doYkxfWFhYeVNhOXAyMTZXYnp2WGN4aVRud09yVXNvQWI0VGdfa2dRQnZMS1dleWxFMUZOaWRqQmZGbVIxNURoeDZFdDIwNzFpN1h1M3ZTTjBDbzVxT0VXaUJ1OXpZ?oc=5",
-      "fingerprint": "238d8fe57238bbc9",
-      "rejected_at": "2026-12-14T15:07:17.505295+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BR05VbHUxWVRSWXduVTBGME9tMTRlZE90X216WEFsZDNhN3l6V0VDdlJsYk5IMmdqMzJZbGViYndheDZ3LWoxdUVuLV90N3pPSWVv?oc=5",
-      "fingerprint": "1435fcdd756cd627",
-      "rejected_at": "2026-12-14T15:07:17.505333+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxON2JIanpyNzhxeUlOa2otTFh4cEVaVms3a3Z2WTRNU1lMWE1qRkdvaklkaTItal9CN25fZkQ1SExoSEJhWWtBOUhOU25TNmktWjE1THAzeXRUdUNhREE1Rnp4Wk1BQ3ltaG15cnJsQ2E5eTBVLUF0NjRTRmQ4ZmlGckN5OEhUbXVKMWdFenZYcktDUE1xU0IyajRzaHdiT1ZnZnk1ZW9raEF1dGRCb3ZFUTdHTzZMampDUmMzME52WnpmUkY0aGJuTHVPVF9LTURFS1ZV?oc=5",
-      "fingerprint": "55fa0052a4e7ad76",
-      "rejected_at": "2026-12-14T15:07:17.505370+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
     {
       "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
       "fingerprint": "0883f6afecf1c047",
@@ -2707,6 +2662,27 @@
       "link": "https://thecyberexpress.com/microsoft-azure-outage-indigo-flights/",
       "fingerprint": "b85a4c93e966e499",
       "rejected_at": "2026-12-16T01:06:56.570001+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "fingerprint": "c6387fa04a1d35ca",
+      "rejected_at": "2026-12-16T05:06:19.084136+07:00",
+      "scope": "hot_only",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYUtULVNwRUNOajdTT0ktZzRxQ2ZSTlg2d3hFRzlXQWZIYkszcWY0QU02UnBzdF9UU3hGeGNkWFdyeHRhY19ISG1SY2xXRlhWeFpIbXZ5VzRRRFVaVmVrWVk1QzBsdW96cTYxbEZfa3R4cnJ2MmU1OGFlUDdqOERCRjJ2TFpkNDZWMFZYajc1QXFtZDZhRzlwUVFlRQ?oc=5",
+      "fingerprint": "276934fa276d195e",
+      "rejected_at": "2026-12-16T05:06:19.084203+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZldrT0ZuMDM0T25YODhJVnFoNUFFNmo1SmNFajFKc0otN3FzZTBQM1FYdDV1UUsxVUg2R0s3M3dBcWFRNnNzTVl4YTRKZHlud3E3WXJGLXJUdmtFNUZOMU5mM1FVOXdTRHFjMUNGNkp2aWJleE5Kc3k1blotVVNSSEVpWVlKQnJHQ1F6eUF3SVJUWF9UdkIzM1RRRnBHR2c0NHJ2Qg?oc=5",
+      "fingerprint": "90d56a33ba80c37a",
+      "rejected_at": "2026-12-16T05:06:19.084252+07:00",
       "scope": "all",
       "ttl_hours": 6
     }
