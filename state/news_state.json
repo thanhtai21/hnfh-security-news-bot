@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-17T11:06:19.031963+07:00",
+  "last_run": "2026-12-17T15:07:18.257228+07:00",
   "daily_posts": {
     "2026-11-18": 3,
     "2026-11-19": 3,
@@ -31,7 +31,7 @@
     "2026-12-14": 2,
     "2026-12-15": 2,
     "2026-12-16": 2,
-    "2026-12-17": 1
+    "2026-12-17": 2
   },
   "daily_hot_posts": {
     "2026-11-10": 1,
@@ -2587,6 +2587,22 @@
       "posted_at": "2026-12-17T11:06:19.031629+07:00",
       "kind": "hot",
       "keys": []
+    },
+    {
+      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+      "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+      "source": "The Hacker News",
+      "score": 76,
+      "fingerprint": "caddfee339f40d7a",
+      "day": "2026-12-17",
+      "posted_at": "2026-12-17T15:07:18.256255+07:00",
+      "kind": "normal",
+      "keys": [
+        "drupal",
+        "expose",
+        "fixed",
+        "restricted"
+      ]
     }
   ],
   "ai_rejected": [
@@ -2717,13 +2733,6 @@
       "ttl_hours": 36
     },
     {
-      "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-      "fingerprint": "917556c56eed905a",
-      "rejected_at": "2026-12-17T07:07:17.412512+07:00",
-      "scope": "all",
-      "ttl_hours": 6
-    },
-    {
       "link": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "fingerprint": "e7fd6b996b23261d",
       "rejected_at": "2026-12-17T07:07:17.412560+07:00",
@@ -2792,6 +2801,62 @@
       "rejected_at": "2026-12-17T11:06:19.031886+07:00",
       "scope": "all",
       "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM1JWZEJGZTg0NUxqRWNYelVvUEdlZkZaTmJpcnROSlpuelhCLVNuajNvSUlLQ1NRdWZQbWswMHpLRXZhTUpQckpEX2JVSnFoVkExUnljQ3ExRnpyWXNGZVZjYURfSDM2ZVZUdDJHWUpBSFBVemdEQ0d3NVRSdDltMUVBcVNWenczT0dCZHZ1X3ZHclB1Y0JvTWRrN0d2OG9pdnRWbEVDcE5nOU93TEJwNg?oc=5",
+      "fingerprint": "4a03d49e185e71bf",
+      "rejected_at": "2026-12-17T15:07:18.256543+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+      "fingerprint": "917556c56eed905a",
+      "rejected_at": "2026-12-17T15:07:18.256646+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTFozTmZkTWNTek9KdGFDZG1mOFdQTjA0dWhyUHhzV2JYdjMwSmNxTXFrMGRzc1UycVNhMGNxMEtXRjFBdmp3RXM5cHhlQUNSWllKUEloRGF5T2daSW0wVlNSX2hFUVhTanR5TGNWVEFpV2k1cGxsSmk5Rk9PWWphaHVnTUhIZTJkczRhQmo0bmRPYW40TUFLVnpZSmJSdkt4QnJuZm1kd0pja2R3czc0M1F4Z0o?oc=5",
+      "fingerprint": "fd930ebdea4e51a3",
+      "rejected_at": "2026-12-17T15:07:18.256726+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR3luTnlBOVd4ZDJSZUl0NXRCN0VEaENtbXpTQlpCR3JXWmlpNVNzMnVCclBCRkZaSnFmQXptNl9aSkNMVkhyRVFxLVppWnFPQkxHOVJfalV4R1FON0Y1WHpaWjFYVy13Sm9VSVJlNU5vUEw0VjZvcGRyYjFBS0hUdGxSVEZIVXkzdlRHZENZRdIBlAFBVV95cUxNalFoRWZzeEd1VVFMcEdidVZIRzdncGdONlZUdS1pRjVMVkRleDRYdUFjbG5aYTUtblNJZHNHOUpURy1PTWhicUx3WjY5c0JsWFlPYjVTSVdia19UdDBvS1podDF1OEZpbVM3ZHF3RUtRYUVqbElUZ2ZSelFoVEQxNUI3YjFKV1V4RlI3b1Q5MEhVbzZ3?oc=5",
+      "fingerprint": "8526df10da6f15ea",
+      "rejected_at": "2026-12-17T15:07:18.256803+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSklBQ0lQTUlIYW9WOVNJYUxBcWQwdFFNbG1uQmR2TGh3QjkwcjFaZWFBSENVNmpzblU0YjBIU2hZWGR4dkdZMTlGLXVLZHJWZWpSTGg4bjREY29qdlR2Q3E4U2ZyOXUzV3ozU1lfUDhoY0RWdkR4SDFKUV9hRzdMSlBmM21GT2IwWWhFcUprVzZMRG1qbHNMeERYRldxdU1rNlZZYjd1UVNxM3NSS3BoUEtNZGZuNnVoNXNoXzVXUdIBxAFBVV95cUxQczJoQ3RMZmNIY3Vabmc3NmdJbWFNWGttMWNxRWVadUFBTGJGSEc4UFh0T1ZITG5LU1BucURlbldPTVhva0lWTmN1MVFvNVR0VllUc3paVDFzTGlpdExQdGZIeHdidVBNcVBZcjlnc1pXa0xVN0tiWHRCVHM1SVk4amU3V0h5U1RDbHJTMzRrTXBpdXNJNUlTWFhXOWZUYmpKelU4MUxodDFCMkRVU1c5ZGVYQXNtMVl3NVg0R0p0QndmRVEy?oc=5",
+      "fingerprint": "09b7d58f91dfe4b6",
+      "rejected_at": "2026-12-17T15:07:18.256877+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdXp3SVJ5WlN0Q20ybzRnNXdlWDNaTUp5U0EtZzNrZUR6Y3NwZWNUc0RnQWM1VU5ybjNBUXFueDZydUJWOHRMWlNBMkJIdzhPM25XZndoUU5XdTZoV3VtTnkybndqdUFLdzRsWE1YejN0OF9DODhIRFZNcFNZN3pvZUZ6UUZlb3ZVZDNN?oc=5",
+      "fingerprint": "5b834813c7c45cb4",
+      "rejected_at": "2026-12-17T15:07:18.256952+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTVWNuaXJOb1hHeEV1eUpJMFBNdHR3RXMyTFVwalBNYjFoTy1KZEdEZVpMaDdoNERrWUFwOG1YLUd1Rk1LZGtmMzV0TU1FS2J3V1dv?oc=5",
+      "fingerprint": "4ad8174c4065c695",
+      "rejected_at": "2026-12-17T15:07:18.257030+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYTc0aUN4OVZwQ0k5U1ZBSmEyeUlLVHhzRGR3MnhYa1hvT2hqYV9pZGNnREZ3d3YyVmZKNlV1VmpDV2NzVjRrM1RyaXpsSmZ1OS1lQ3otVks1VTI1dnFkUjdHZ0QzdDlKZ0ZfZW9fYXhIajNlX2s0WXdrSlFqXy1aQzltR0oxQWdNemxQbFZQalhxWkpqc25mNFdESjdIenJXY0RPRF9oeUxzVDR1WXp0YWtpZUQ2VGUtNFgyRGJPckpjUFQ4Z1dXMV9pbEFGVzVfamc?oc=5",
+      "fingerprint": "2a0e5a9d623563e8",
+      "rejected_at": "2026-12-17T15:07:18.257103+07:00",
+      "scope": "all",
+      "ttl_hours": 36
     }
   ]
 }
