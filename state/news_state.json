@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-18T03:06:23.193259+07:00",
+  "last_run": "2026-12-18T05:01:07.840067+07:00",
   "daily_posts": {
     "2026-11-18": 3,
     "2026-11-19": 3,
@@ -2626,62 +2626,6 @@
   ],
   "ai_rejected": [
     {
-      "link": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
-      "fingerprint": "93d68acfb41a4f59",
-      "rejected_at": "2026-12-16T15:07:03.344719+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
-      "fingerprint": "d812bd5e7b11cb1b",
-      "rejected_at": "2026-12-16T15:07:03.344782+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
-      "fingerprint": "b4f88f13fd7bd707",
-      "rejected_at": "2026-12-16T15:07:03.344834+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://thecyberexpress.com/trezor-data-breach-widens/",
-      "fingerprint": "4bf14a8c983966a0",
-      "rejected_at": "2026-12-16T15:07:03.344892+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://thanhnien.vn/iphone-20-pro-sap-bo-hoan-toan-sim-vat-ly-185261216105927649.htm",
-      "fingerprint": "505cd89a5f687f38",
-      "rejected_at": "2026-12-16T15:07:03.344944+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQWIxNnBPT0d1S3dYbDVWTjBnaHh3NmRtQ3RSQVpNUV9jaWh0OWhGS0ZTWUxLeElReURIUEdOak9xeldaSXItNDJEZDJkcnBRd2lDUWQzQ25xbE1Ja3BkRXdmLTJVbndKb1N2X3hlSkplMF9sOW5rdDh6ajNZWkY1bHVjaWFySXdxcElFQ2MzRnFBWmd1cF9jUFVEZU9xTklHM3piSGdTTmpxNmpxZFBSaTVKZG9saVJ2RWFfSkZRZlpxUXM?oc=5",
-      "fingerprint": "7ea40ee3e956f959",
-      "rejected_at": "2026-12-16T15:07:03.344996+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVC0zbXlqcmlUOWY4V3NhZjRBUlNKOXZubThPNFBCWnEzUWZxRXFTS21PVlVvN1FUbk9CY0lrNGlRTGxmS3A5dDVtalVZTzl4OVdfWDVfdjhwZUFFS19mMEtPTERiNThQbWZNTk9IbXEyaDZyNGhsbzdhQk9VYkkwSVlhajA2YWpSQjk4anN5bDRKMWNBMjR3eTNQSTRrd0nSAaQBQVVfeXFMT2kxdG9TSEN2VjV2dU1DejN2VXZNalltTVczWkJjWTRuZV8yXzlEWUpXLUFkMGY0SVlQb2pGZ0pFMndWRjdIdGg3YnhRQmlTeUJMUWFwbWdJNVY1UHZoS3VaQ0gtbkFZTk00T3UtMHhIWWRZZDlPWFBtbG1Tcng1cDRSbldweTZiaEdrSWR4dExIdlZjcTM2TEFtaG0xa01TRWg4dXc?oc=5",
-      "fingerprint": "3063a351aaa2d55f",
-      "rejected_at": "2026-12-16T15:07:03.345047+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUkNXZXZESnN4eUdzRVVZVk1BU2ZjVE5lZE1DRmZfdDlZSkVQVXpzSWhUVm1hdHE2Ty15Tkl1RWI2M3Vya1Z5OVhEYU1iYnVTWm1TZ1VQT2dzczQ3b3d3ZmpLcFZ1T2JocE9GTUVtbG5ZSWg2ZmthNERtWHFvcUF0OGFFSHc?oc=5",
-      "fingerprint": "50c200c91208d255",
-      "rejected_at": "2026-12-16T15:07:03.345095+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
       "link": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "fingerprint": "e7fd6b996b23261d",
       "rejected_at": "2026-12-17T07:07:17.412560+07:00",
@@ -2839,6 +2783,13 @@
       "link": "https://tuoitre.vn/canh-sat-california-thu-hoi-lo-chip-nvidia-hon-200-trieu-usd-bi-danh-cap-100261217081504316.htm",
       "fingerprint": "a30ec2c51fd19731",
       "rejected_at": "2026-12-18T03:06:23.193187+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5hQ3BpQUdjWkhNRWZuWFdPQWhHRVRkRnNjMU5LRmstZ245Z3Vub0ZvcEp4Um9fNVd5S2xWVHdublVvZ2xfbG1lZzNjcndFdjRIOW9aQmVEQUFQVVRlVzI0dzVmeThGNkpzT2xGTkxRdE1OcUU?oc=5",
+      "fingerprint": "11c5520378ef75b4",
+      "rejected_at": "2026-12-18T05:01:07.839881+07:00",
       "scope": "all",
       "ttl_hours": 6
     }
