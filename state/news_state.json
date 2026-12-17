@@ -1,8 +1,7 @@
 {
   "version": 1,
-  "last_run": "2026-12-17T05:06:47.438570+07:00",
+  "last_run": "2026-12-17T07:07:17.413260+07:00",
   "daily_posts": {
-    "2026-11-17": 3,
     "2026-11-18": 3,
     "2026-11-19": 3,
     "2026-11-20": 2,
@@ -31,7 +30,8 @@
     "2026-12-13": 2,
     "2026-12-14": 2,
     "2026-12-15": 2,
-    "2026-12-16": 2
+    "2026-12-16": 2,
+    "2026-12-17": 1
   },
   "daily_hot_posts": {
     "2026-11-06": 1,
@@ -2559,6 +2559,23 @@
         "#142748",
         "@microsoft"
       ]
+    },
+    {
+      "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+      "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
+      "source": "SecurityWeek",
+      "score": 75,
+      "fingerprint": "26c8d713180b7235",
+      "day": "2026-12-17",
+      "posted_at": "2026-12-17T07:07:17.412228+07:00",
+      "kind": "normal",
+      "keys": [
+        "immediate",
+        "onlyoffice",
+        "patching",
+        "securityweek",
+        "urges"
+      ]
     }
   ],
   "ai_rejected": [
@@ -2691,23 +2708,65 @@
     {
       "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
       "fingerprint": "917556c56eed905a",
-      "rejected_at": "2026-12-17T01:06:09.004911+07:00",
-      "scope": "hot_only",
-      "ttl_hours": 6
-    },
-    {
-      "link": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
-      "fingerprint": "f89b3554196530f0",
-      "rejected_at": "2026-12-17T01:06:09.005031+07:00",
+      "rejected_at": "2026-12-17T07:07:17.412512+07:00",
       "scope": "all",
       "ttl_hours": 6
     },
     {
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5jTjRVNVRwaHB1VGxkYzFWSVdBdjNLZTktTVN5akcwcXU5S2xna2lMdWZfMzVZOGozckxXbjdTbE4yNFZvOTJDWmpXU0ZhcFNXM2FUTFVaX2JZMkt2d0VpTjJmWjdaUl9fbXAxTTE2cURYWUp0WFhoN3lVQy0?oc=5",
-      "fingerprint": "0290566192461cfa",
-      "rejected_at": "2026-12-17T01:06:09.005133+07:00",
+      "link": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "fingerprint": "e7fd6b996b23261d",
+      "rejected_at": "2026-12-17T07:07:17.412560+07:00",
       "scope": "all",
-      "ttl_hours": 6
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbTF0TE5DLXpEcjBsV21HdUJIVHNZbEdtNnA1cTdLM1JUQmxsZk5LTUJsWEc1elhhSUg1NFc2cjNxV0xfQ0ROV3dZSWNOTzNORmNYY2pjUXFiRDgzdEhJbVZ2MVZ1YUZQRC0yZzBpZlVGamlrNGJXUWdlTXRTTnRCanVnVkFhOEdxZjRaVUh4Q3pXNXM0RjhvTUI3RWNIRmM?oc=5",
+      "fingerprint": "e769797bfa38e6c1",
+      "rejected_at": "2026-12-17T07:07:17.412638+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+      "fingerprint": "795c4dd1fbcf377d",
+      "rejected_at": "2026-12-17T07:07:17.412733+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+      "fingerprint": "69fa735b32b336a8",
+      "rejected_at": "2026-12-17T07:07:17.412819+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
+      "fingerprint": "869c882e18b24483",
+      "rejected_at": "2026-12-17T07:07:17.412899+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNME5sLWhFRkh4YVVDVm13SDJDb3FLQklWUTF3dTFMR3NnOFZ1VldCNm41cXh1YmtwbUowM25ZNHk0NWk0MmNQeDhvR2NjNVVEc3lJa194MlAta2FvRW5GQUQzSGFlWG4zUS1SMDJOV3BaY19hR0dyX3ZtSlUyMlJfVnpEcHY4Qkp6Um12XzIyNEotVVU?oc=5",
+      "fingerprint": "21c6ef763cbc92bf",
+      "rejected_at": "2026-12-17T07:07:17.412981+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQT1NQbi1CTDRoWERzbVhJUlB6Y2lhaEhBVkRzeml1RXpwTzRJTTdhZjJWekV3dDNjbjdiaFBwTlhpTkJBX2dUdzVmRU5LbVZCZEpjeS1QMmdjdmFMSjc2NDNiMDhNbXB5OHFuVElMeTUxT2J2ZWl5bjlDTEJyYXZNNTBXVC1mdw?oc=5",
+      "fingerprint": "9fbc212be9c23fc8",
+      "rejected_at": "2026-12-17T07:07:17.413059+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeG9tT3c4OUNJQzRDcGZHNnVsaklMOUd5MWV2bVNvUGVUMmZLU2pCZzBzSmxoOTdHWmpEMnU2QnVteFJDanNSbmRfUzBaQlZEb0NtNmU1eHp5bnpsZy16QzJOakxNamtIS3A3WjlMSEJZX25mcVVIWHFBcjh1U1RlUm00MzQtdmdyeWw5MThvVVBHMElaY0RvUmlRSjVGVVRYdGNEOHVNajhoNGNUOWp5Ynp1U3JWZ1JGNVE?oc=5",
+      "fingerprint": "8ed96916a6ef05e0",
+      "rejected_at": "2026-12-17T07:07:17.413140+07:00",
+      "scope": "all",
+      "ttl_hours": 36
     }
   ]
 }
