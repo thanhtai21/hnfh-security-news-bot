@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-18T05:01:07.840067+07:00",
+  "last_run": "2026-12-18T07:08:16.365677+07:00",
   "daily_posts": {
     "2026-11-18": 3,
     "2026-11-19": 3,
@@ -34,7 +34,6 @@
     "2026-12-17": 2
   },
   "daily_hot_posts": {
-    "2026-11-10": 1,
     "2026-11-11": 1,
     "2026-11-13": 2,
     "2026-11-14": 1,
@@ -63,7 +62,8 @@
     "2026-12-14": 2,
     "2026-12-15": 2,
     "2026-12-16": 2,
-    "2026-12-17": 2
+    "2026-12-17": 2,
+    "2026-12-18": 1
   },
   "posts": [
     {
@@ -2622,6 +2622,19 @@
         "wechat",
         "zero-click"
       ]
+    },
+    {
+      "title": "US State Department takes systems offline after security incident",
+      "link": "https://gulfnews.com/world/americas/us-state-department-takes-systems-offline-after-security-incident-1.500787931",
+      "source": "GNews EN Microsoft",
+      "score": 68,
+      "fingerprint": "58f0fad1e2c8c753",
+      "day": "2026-12-18",
+      "posted_at": "2026-12-18T07:08:16.365147+07:00",
+      "kind": "hot",
+      "keys": [
+        "department"
+      ]
     }
   ],
   "ai_rejected": [
@@ -2724,55 +2737,6 @@
       "ttl_hours": 36
     },
     {
-      "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "fingerprint": "1d32993577680465",
-      "rejected_at": "2026-12-18T00:55:25.073178+07:00",
-      "scope": "hot_only",
-      "ttl_hours": 6
-    },
-    {
-      "link": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "fingerprint": "e9bd8cf4e627cfad",
-      "rejected_at": "2026-12-18T00:55:25.073301+07:00",
-      "scope": "all",
-      "ttl_hours": 6
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM1JWZEJGZTg0NUxqRWNYelVvUEdlZkZaTmJpcnROSlpuelhCLVNuajNvSUlLQ1NRdWZQbWswMHpLRXZhTUpQckpEX2JVSnFoVkExUnljQ3ExRnpyWXNGZVZjYURfSDM2ZVZUdDJHWUpBSFBVemdEQ0d3NVRSdDltMUVBcVNWenczT0dCZHZ1X3ZHclB1Y0JvTWRrN0d2OG9pdnRWbEVDcE5nOU93TEJwNg?oc=5",
-      "fingerprint": "4a03d49e185e71bf",
-      "rejected_at": "2026-12-18T00:55:25.073403+07:00",
-      "scope": "all",
-      "ttl_hours": 6
-    },
-    {
-      "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-      "fingerprint": "917556c56eed905a",
-      "rejected_at": "2026-12-18T00:55:25.073487+07:00",
-      "scope": "hot_only",
-      "ttl_hours": 6
-    },
-    {
-      "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-      "fingerprint": "c038f63e913d36f3",
-      "rejected_at": "2026-12-18T00:55:25.073569+07:00",
-      "scope": "all",
-      "ttl_hours": 6
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMGEzM196bDNqZDdyLWR0RElnVnpIeUlJRnVJWjZsZWJCNVV2em5WSDRLM1ZCM3lqY1dyOWgtXzlNZlZ4VnRLMTluYkNCckpzUnB0Q0hxb3pWRFJGM2p3Vk15bEItT0phcTNOaWtjN3B4eGFvRElIemZ2UHdjalVrdXRjXzlpalZOMXU5WmhqaWxKQ3k0eHBuZG5vbGlqZlU2Q2R6cA?oc=5",
-      "fingerprint": "da7c01306ea2e7a0",
-      "rejected_at": "2026-12-18T00:55:25.073652+07:00",
-      "scope": "all",
-      "ttl_hours": 6
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSTVQZWNPeExrVDZ0N0x6bVhoT21xVmtGNEtUdzVqckFCM0c3aXpCaDZSZDFBYlliZjRlR0htYjlBZHJqdE0wZ3JVRmhhc3dkX1ZhNkN5V09CVjI1N0lhSjczYUtVUlVnMFFDYS0zcUt4d1kzMUFheHlyd2ZZRVI0NTQ3OVQyeHZKbDFkT2VRVEhQZkdubGNtaUpR?oc=5",
-      "fingerprint": "95439a346c3c2887",
-      "rejected_at": "2026-12-18T00:55:25.073733+07:00",
-      "scope": "all",
-      "ttl_hours": 6
-    },
-    {
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMXhOTWN6X1lFd0pTRHIwYVQzbTdLR3pQWDcxXzN1ekdnZmNndXdWZ1E2aXhfbmtacFcxNW1hcl95R0hhazRxcl95V3dRX3BYX2JxaVBIT1hOSGZVRlVsbkRRMlV1QkpRbjJkZE5DOXBCZnNWUFFVRDg4UHYyOXpDZlAwWGoyRUlZUDRLVDR0VDNaYnZlQ3o2cFFtLVQ5NW5WNHZpbzBnS0c5STlleHhUMDliUdIBxgFBVV95cUxNTFMwZFRpaklobkNkU0djYjFnOHZvekpmUjRmMXVoTzJsYXl6eG4zWWE4NzQ2STNBcGdqS2ppSWxXZlVOREpfYzZWZ19jNFQ4RjB5dFI0ZjhkVU85Vl9wU2tuVUxVN2plUlZZSFNlbEkzLWoxeHJhcWRZT2hsRF83ZUxJSUV0Q05qYW00X2t0NW5CaDFMcHBkakpkbUtMcFdEZVhsU0oxQWk4UUY2b2tlcEFUOEo5SjM5bHhyMGZWX2FRVEdPWkE?oc=5",
       "fingerprint": "58f0fad1e2c8c753",
       "rejected_at": "2026-12-18T03:06:23.193058+07:00",
@@ -2792,6 +2756,83 @@
       "rejected_at": "2026-12-18T05:01:07.839881+07:00",
       "scope": "all",
       "ttl_hours": 6
+    },
+    {
+      "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+      "fingerprint": "917556c56eed905a",
+      "rejected_at": "2026-12-18T07:08:16.365302+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+      "fingerprint": "c038f63e913d36f3",
+      "rejected_at": "2026-12-18T07:08:16.365354+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMGEzM196bDNqZDdyLWR0RElnVnpIeUlJRnVJWjZsZWJCNVV2em5WSDRLM1ZCM3lqY1dyOWgtXzlNZlZ4VnRLMTluYkNCckpzUnB0Q0hxb3pWRFJGM2p3Vk15bEItT0phcTNOaWtjN3B4eGFvRElIemZ2UHdjalVrdXRjXzlpalZOMXU5WmhqaWxKQ3k0eHBuZG5vbGlqZlU2Q2R6cA?oc=5",
+      "fingerprint": "da7c01306ea2e7a0",
+      "rejected_at": "2026-12-18T07:08:16.365385+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november/",
+      "fingerprint": "7d6e274c0e50af12",
+      "rejected_at": "2026-12-18T07:08:16.365416+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VVW9JUlZSYU81MjBvQkkwRk1YZjZOdjNuMWZTbVhjcElOTHNLYjA4bi13eWRrR2gtazVKRzd4U1BsYUZNcUdSLXdld3dwRlpQQWN6eEo4NDFwTkJnNExwdXF6cWFRREMtUm9NaVg0OTZ4eFhPeXc?oc=5",
+      "fingerprint": "28ec0c377029cf20",
+      "rejected_at": "2026-12-18T07:08:16.365446+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xdC1qZ2NVMnpGb2JGOFowNUQxaWNpcFZOM0Nab2FTeGFTWm13aEZJMWxrTlJ3UVhTQUpYQXB2S0xYbEd3Tl9VSDF5aWExZTIyQm42Um1HcTkycDllNERqYmVIR1NteGJPWjN6N09R?oc=5",
+      "fingerprint": "6fd95114c526465c",
+      "rejected_at": "2026-12-18T07:08:16.365474+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+      "fingerprint": "fa3e59ed19c8a694",
+      "rejected_at": "2026-12-18T07:08:16.365520+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNENEbFRYdzBNd29BQkpEUVZwSG4xT0E2ZEdfMTBuOG1PZWhsUWZhLVhzWVhUNEh4T2Q2X2xVWnFHd0pGekhCUFUyaWh2UDBva01VRTZJekhXcDdiUEpnaGdyS19lRDdtSDhFWnBDaUpfV3JiaU5XbG1rcEFscDZvcUdWQnRXRk10eEN1Yzl6MTByZEl3NWxUc29GMjBZZmJybDhZdFdURQ?oc=5",
+      "fingerprint": "e25bf10da55e7963",
+      "rejected_at": "2026-12-18T07:08:16.365548+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+      "fingerprint": "36b73a65ba5ef8c5",
+      "rejected_at": "2026-12-18T07:08:16.365576+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "fingerprint": "02e54af6740d771b",
+      "rejected_at": "2026-12-18T07:08:16.365603+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "fingerprint": "743ba2e86bec4be1",
+      "rejected_at": "2026-12-18T07:08:16.365630+07:00",
+      "scope": "all",
+      "ttl_hours": 36
     }
   ]
 }
