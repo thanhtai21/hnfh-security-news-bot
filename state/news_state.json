@@ -1,8 +1,7 @@
 {
   "version": 1,
-  "last_run": "2026-12-18T11:08:32.894024+07:00",
+  "last_run": "2026-12-18T15:07:43.153308+07:00",
   "daily_posts": {
-    "2026-11-18": 3,
     "2026-11-19": 3,
     "2026-11-20": 2,
     "2026-11-21": 2,
@@ -31,7 +30,8 @@
     "2026-12-14": 2,
     "2026-12-15": 2,
     "2026-12-16": 2,
-    "2026-12-17": 2
+    "2026-12-17": 2,
+    "2026-12-18": 1
   },
   "daily_hot_posts": {
     "2026-11-11": 1,
@@ -2648,6 +2648,19 @@
       "keys": [
         "cafef"
       ]
+    },
+    {
+      "title": "Tiền mã hóa bị đánh cắp năm 2026 lên tới 10 tỷ USD, gấp đôi năm trước",
+      "link": "https://www.vietnam.vn/tien-ma-hoa-bi-danh-cap-nam-2026-len-toi-10-ty-usd-gap-doi-nam-truoc",
+      "source": "GNews VN Tan cong mang",
+      "score": 75,
+      "fingerprint": "21a76113bc6124c7",
+      "day": "2026-12-18",
+      "posted_at": "2026-12-18T15:07:43.152775+07:00",
+      "kind": "normal",
+      "keys": [
+        "vietnam"
+      ]
     }
   ],
   "ai_rejected": [
@@ -2748,27 +2761,6 @@
       "rejected_at": "2026-12-17T15:07:18.257103+07:00",
       "scope": "all",
       "ttl_hours": 36
-    },
-    {
-      "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-      "fingerprint": "917556c56eed905a",
-      "rejected_at": "2026-12-18T07:08:16.365302+07:00",
-      "scope": "all",
-      "ttl_hours": 6
-    },
-    {
-      "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-      "fingerprint": "c038f63e913d36f3",
-      "rejected_at": "2026-12-18T07:08:16.365354+07:00",
-      "scope": "all",
-      "ttl_hours": 6
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMGEzM196bDNqZDdyLWR0RElnVnpIeUlJRnVJWjZsZWJCNVV2em5WSDRLM1ZCM3lqY1dyOWgtXzlNZlZ4VnRLMTluYkNCckpzUnB0Q0hxb3pWRFJGM2p3Vk15bEItT0phcTNOaWtjN3B4eGFvRElIemZ2UHdjalVrdXRjXzlpalZOMXU5WmhqaWxKQ3k0eHBuZG5vbGlqZlU2Q2R6cA?oc=5",
-      "fingerprint": "da7c01306ea2e7a0",
-      "rejected_at": "2026-12-18T07:08:16.365385+07:00",
-      "scope": "all",
-      "ttl_hours": 6
     },
     {
       "link": "https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november/",
@@ -2879,6 +2871,62 @@
       "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
       "fingerprint": "2637e49c7347f3e2",
       "rejected_at": "2026-12-18T11:08:32.893967+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbTBkLWwyb0o5Z3BmcUVXZ3RfM1NmTDRtLTVyMFhxYS00cXMtYnF3VTI4cm5RMjlHc0g2YTdNdTVoVHd3LVRnMUdRMEdvOTlncmc4emYtYXIxUHpvRGkzWENrY1pMcnZBWWZIZjBjaGdyUF9YdW5OZFFlMlU0SHJ6aUVmYTcyYXZiU1pJ?oc=5",
+      "fingerprint": "469f1a1728107fd5",
+      "rejected_at": "2026-12-18T15:07:43.152993+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOd3drT2lVYnZ5SERpc016WHh2MnN2WlozODFWSDVyY3p1RG9jQ0E4ZGtNdlpLXzFaMENWN1NqRVpPMkc0dWpodV9WcWFuQWpQeDRPLTEzNjBDR2ZZMjRiQnZUVUV6T2NReDByQ0x3cmxHMGpkM2FDekk3Nk1vNFd5WDhVZW0xakFRZkRxWTVQR2Q3S2lx?oc=5",
+      "fingerprint": "234cce0f1f0c7ed9",
+      "rejected_at": "2026-12-18T15:07:43.153076+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUE82NFV4VmNKbzc0UGtBbVlhYjI1VW9aVzZlTlFRVFplcHZwS2tUWTNBUDJ3OVp2NFY1Z0ctQlNfZk1VOEZobXgtYjFFamktTDVsbUZWd3hic1NDbnFGRVZ1OFJ0Yk1nVDFYM3JkV0hMLURFak9DbFlvWkZETF9pN09jSHRYWjBlM2czX2RLVnR0UGFFM1JiUkE4cEVLQ1pNZUVMLU9jWmpFWjhQd1VNUDhFUmp3X2VIRkNZUmN1V2ZJLWhuUW1fd3FLeGtyU0hQc3pRbEpIVVJ5em5USUNyeHNNV21CcXVSbDY1bWxzMm81MTl0RGhz?oc=5",
+      "fingerprint": "1f46908d082411e8",
+      "rejected_at": "2026-12-18T15:07:43.153116+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPS1RLNUVSSF9XMEJFd2FtTVdBbDFvbDZzMDVIWmxzVm0tTG9nZFJUaUp6aUlwdXUxWUl4VWRoYmR0TGVHSDlNQVMxaVhUeGtObTBGMmZGQkdmSEx1N0w5aTZ5UTg3UXhMRHQ4ckNhTDdMb19TMVNPMlU5c0p0UENXcG13T3NSRlRPRWR3Ukhvd1hQNm9wQTdoY29GbTVpVTNEcm1pTw?oc=5",
+      "fingerprint": "cc9bced973a58c39",
+      "rejected_at": "2026-12-18T15:07:43.153149+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVDhoa0VBSFJSMjRDaWl6RTdKN2FKeG80b2tQdEZ1ZDhaLUhIeEwzYU4zcDhHNjh5TEM2YWtPVk1CNnlxaWM4VUJWOHhXdl9TNE56dlZKYlBMSXBYOEdLcUU0X0RSMmk3WHh6TUdXbTZuVzZ3NG9sRXRyN0FoN1pqNHdrT3MxREF1V1k0Z2ppR05EQS1UaTlISmhld3jSAaIBQVVfeXFMUExJMXNCR2cyY3NGWmRfbXp5ODdLNDBhOUxjNFFPSVlOVGpDYVEyaGN4VlctY0tZSVVaWUhwQjA4UUtVeVJpQXZEckdtTU9tLUN4WkZGNkk4ejlLR01WcUFRWjhLYmlLUktvY1pDQTYtSDNXMjNWbXhkZGZtWmFRYThqa3VmNkg5NmtvXzF5S2Z3NHNyVGlYcnI2QlBLaVdQel9R?oc=5",
+      "fingerprint": "48b884281924e41d",
+      "rejected_at": "2026-12-18T15:07:43.153179+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORWpIT2kyUHJST3M5VXowOWNQS2Y4S2cta3dkQnBGN1EwT2JVQzRpQUprNnJ6WXpyY0lXcUpMSWd2VjVXNW8xNGQtdUZGM3cxMzM1QkxObU56aWt2TG5MMVNPT1ZoX19HbVhGWl96anR5N0FZc0VCRUVqSWxWTURJdzlQZ01GOGsyXzF3WGhCaE4xZ3ZldTBya2xyNk1EVW9RQXZXenFCWW9PN0Jx?oc=5",
+      "fingerprint": "d2bc445de9b2a9aa",
+      "rejected_at": "2026-12-18T15:07:43.153205+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTFZ6YWRjbkNzSk9jdFZjZlBhS1gtSWNFY3NaQzJjVmduZ29pUGlTbmducDZOZDhKNzM4OGFkcXgzeDU2UmxTcGxDSmMxR0x0alhfY3d2NzV5S243N0cybjBWOWNHQ2xlT3h1ZlFNUm91eUd6Z0NqSEN5UTJIVFB3cw?oc=5",
+      "fingerprint": "d00d80bb430531a0",
+      "rejected_at": "2026-12-18T15:07:43.153234+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRTF5UW9hZnZiUmxZOEZVTXZsLXdvcENhc3E3M3pRbDVUamJnOFdBclVSaGlqRXI1SkEzeTF2eElpdjIwY2V1M0JydVhpdUJRWlNUdjlNU3NIQ3ZmdlNjdDNGbmdIbzk3eEo3dXY1T19ldTcySC04ZTB6UlhpYnU4aFh3WHNEVWtoSVZzTlIya1FEWTFjZzVCcTNlTmxoUm0wazZPV0tfaFBBVWQxNzNxbUNlcnRWLUZIc2RSVDQ3UW5jUVlyYWczMl9nMk5EMVFrcUE?oc=5",
+      "fingerprint": "c0b648af2ea0c471",
+      "rejected_at": "2026-12-18T15:07:43.153261+07:00",
       "scope": "all",
       "ttl_hours": 36
     }
