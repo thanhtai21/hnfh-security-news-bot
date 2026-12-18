@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-19T03:30:00.933435+07:00",
+  "last_run": "2026-12-19T05:06:29.328488+07:00",
   "daily_posts": {
     "2026-11-19": 3,
     "2026-11-20": 2,
@@ -63,7 +63,7 @@
     "2026-12-16": 2,
     "2026-12-17": 2,
     "2026-12-18": 2,
-    "2026-12-19": 1
+    "2026-12-19": 2
   },
   "posts": [
     {
@@ -2674,6 +2674,27 @@
       "keys": [
         "tradertraitor"
       ]
+    },
+    {
+      "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+      "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "source": "The Record",
+      "score": 71,
+      "fingerprint": "da21eb651c24cf3c",
+      "day": "2026-12-19",
+      "posted_at": "2026-12-19T05:06:29.327844+07:00",
+      "kind": "hot",
+      "keys": [
+        "britain",
+        "british",
+        "commission",
+        "cve-2017-10271",
+        "friday",
+        "information",
+        "weblogic",
+        "#10271",
+        "@oracle"
+      ]
     }
   ],
   "ai_rejected": [
@@ -2871,6 +2892,48 @@
       "fingerprint": "4fdd5b3462352db0",
       "rejected_at": "2026-12-19T01:06:56.731076+07:00",
       "scope": "hot_only",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+      "fingerprint": "b419874f0527e1bb",
+      "rejected_at": "2026-12-19T05:06:29.328097+07:00",
+      "scope": "hot_only",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+      "fingerprint": "1ed0df877e11392d",
+      "rejected_at": "2026-12-19T05:06:29.328175+07:00",
+      "scope": "hot_only",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+      "fingerprint": "16c250aa0c24bbd7",
+      "rejected_at": "2026-12-19T05:06:29.328229+07:00",
+      "scope": "hot_only",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdC1Hc1ItbnpiaU1leS1Lb3NSemVfN0ROWFBaQURNNS1jM3VtdW44d1lsOW5ta25DY2M2OEViVFRCZ00tbDczWnE0MkNoNEk4cFRtU2VJcFRGcmE5S0dSVEc2WWVKVnB1eTVkdXgwYU9ra0k1VUdnYjdpLTNMZmc1ejJaTWwzV0sybzZUNmNfX1NMYVdwWFhvOEF5WkpXWW1sZ2pMSVMxQlRYODVOWWlOYW1iajF0dw?oc=5",
+      "fingerprint": "cf59a446bac1164d",
+      "rejected_at": "2026-12-19T05:06:29.328301+07:00",
+      "scope": "hot_only",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "fingerprint": "7c21faf762cbd1de",
+      "rejected_at": "2026-12-19T05:06:29.328352+07:00",
+      "scope": "hot_only",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "fingerprint": "828a4cb1096b4174",
+      "rejected_at": "2026-12-19T05:06:29.328403+07:00",
+      "scope": "all",
       "ttl_hours": 6
     }
   ]
