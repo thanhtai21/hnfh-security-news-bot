@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-18T21:05:33.179360+07:00",
+  "last_run": "2026-12-19T01:06:56.731205+07:00",
   "daily_posts": {
     "2026-11-19": 3,
     "2026-11-20": 2,
@@ -34,7 +34,6 @@
     "2026-12-18": 1
   },
   "daily_hot_posts": {
-    "2026-11-11": 1,
     "2026-11-13": 2,
     "2026-11-14": 1,
     "2026-11-17": 2,
@@ -63,7 +62,8 @@
     "2026-12-15": 2,
     "2026-12-16": 2,
     "2026-12-17": 2,
-    "2026-12-18": 2
+    "2026-12-18": 2,
+    "2026-12-19": 1
   },
   "posts": [
     {
@@ -2661,6 +2661,19 @@
       "keys": [
         "vietnam"
       ]
+    },
+    {
+      "title": "FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion",
+      "link": "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080",
+      "source": "The Block",
+      "score": 100,
+      "fingerprint": "2bae2ce12e98b637",
+      "day": "2026-12-19",
+      "posted_at": "2026-12-19T01:06:56.730413+07:00",
+      "kind": "hot",
+      "keys": [
+        "tradertraitor"
+      ]
     }
   ],
   "ai_rejected": [
@@ -2866,6 +2879,41 @@
       "rejected_at": "2026-12-18T15:07:43.153261+07:00",
       "scope": "all",
       "ttl_hours": 36
+    },
+    {
+      "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "fingerprint": "1d32993577680465",
+      "rejected_at": "2026-12-19T01:06:56.730681+07:00",
+      "scope": "hot_only",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "fingerprint": "e9bd8cf4e627cfad",
+      "rejected_at": "2026-12-19T01:06:56.730790+07:00",
+      "scope": "hot_only",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+      "fingerprint": "977ef0e593067a8c",
+      "rejected_at": "2026-12-19T01:06:56.730905+07:00",
+      "scope": "hot_only",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaWhVZ1lBUFI4UmxYMTctalJXR2c4U2lkSXBzdDc4SUhqbmZSWTJkZ1NaQjVydGFORURIUl9SaUJIeWU1UE5tMHpVRi05eEhSRkpHZWM1NHZKbWpWdlJkVmkwb202R09KYVVNd0ZTTzFXZFQ2aHh6a0o2b1E0MUJJWVR3ZXFXQ1EtVmtkT3RR?oc=5",
+      "fingerprint": "34c124fc686dcc1c",
+      "rejected_at": "2026-12-19T01:06:56.730994+07:00",
+      "scope": "hot_only",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNckx1dEJKMWxvajZQaGZ2OWlBb0dOaDZ6Rm5RbzZTQkhDMGhlYXppb1puLWdhQ3ZNZXpWTVhja0h6X09tM0R5VmpKdFgyOWVZc3F1RTYzakdmekFXZzRYTHg1TFliZUFoZmtMQ0NVWFR6S0hmWUdOb2lRdWktRDFUMFEtMW1Cdm1udE1tMFYzTFIzUzFsM21HNnJ4WmV1b1pPeXBORkZ5SGNmT0tDYzJkc1hzbkNxc1gzU0dhcEhCc1E?oc=5",
+      "fingerprint": "4fdd5b3462352db0",
+      "rejected_at": "2026-12-19T01:06:56.731076+07:00",
+      "scope": "hot_only",
+      "ttl_hours": 6
     }
   ]
 }
