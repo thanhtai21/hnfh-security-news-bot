@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-20T05:06:04.454143+07:00",
+  "last_run": "2026-12-20T06:00:28.138367+07:00",
   "daily_posts": {
     "2026-11-20": 2,
     "2026-11-21": 2,
@@ -2871,6 +2871,13 @@
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNG45NkVhdUlBamdCLVVHd0NBcVRpaWx5akR3SjFjY2FKbF9kVVA3VjNwczloYXJ3RWp6OUV4bjNFdzdQeXNsUkRFWGVpREhTM0R1UUlkcmRJeVFwY3ZPWGRBY3ZHSWc4cDJ5ZndXeS1nNldBTkZhTHMyMVVtSzY4eFIzbjMyYkhIS2NwS19SQ19sRW1QRzN0NzM1SDRDQ2M?oc=5",
       "fingerprint": "5c2bb5b453864e31",
       "rejected_at": "2026-12-20T05:06:04.454038+07:00",
+      "scope": "hot_only",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+      "fingerprint": "16c250aa0c24bbd7",
+      "rejected_at": "2026-12-20T06:00:28.138239+07:00",
       "scope": "hot_only",
       "ttl_hours": 6
     }
