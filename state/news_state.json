@@ -1,8 +1,7 @@
 {
   "version": 1,
-  "last_run": "2026-12-20T06:00:28.138367+07:00",
+  "last_run": "2026-12-20T07:07:20.429275+07:00",
   "daily_posts": {
-    "2026-11-20": 2,
     "2026-11-21": 2,
     "2026-11-22": 2,
     "2026-11-23": 2,
@@ -31,7 +30,8 @@
     "2026-12-16": 2,
     "2026-12-17": 2,
     "2026-12-18": 1,
-    "2026-12-19": 2
+    "2026-12-19": 2,
+    "2026-12-20": 1
   },
   "daily_hot_posts": {
     "2026-11-14": 1,
@@ -2738,6 +2738,21 @@
         "triggered",
         "@microsoft"
       ]
+    },
+    {
+      "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+      "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+      "source": "Decrypt",
+      "score": 91,
+      "fingerprint": "b419874f0527e1bb",
+      "day": "2026-12-20",
+      "posted_at": "2026-12-20T07:07:20.428264+07:00",
+      "kind": "normal",
+      "keys": [
+        "chainalysis",
+        "thefts",
+        "topped"
+      ]
     }
   ],
   "ai_rejected": [
@@ -2826,41 +2841,6 @@
       "ttl_hours": 36
     },
     {
-      "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
-      "fingerprint": "b419874f0527e1bb",
-      "rejected_at": "2026-12-20T01:06:37.644340+07:00",
-      "scope": "hot_only",
-      "ttl_hours": 6
-    },
-    {
-      "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-      "fingerprint": "fd31d14a4922f84a",
-      "rejected_at": "2026-12-20T01:06:37.644406+07:00",
-      "scope": "hot_only",
-      "ttl_hours": 6
-    },
-    {
-      "link": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
-      "fingerprint": "1ed0df877e11392d",
-      "rejected_at": "2026-12-20T01:06:37.644446+07:00",
-      "scope": "all",
-      "ttl_hours": 6
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV0hHOG16NGNxWkxoN2I4cWVaSk94dUJKLThlbm9SLXJ1ejF3ak95cEYwM0VPZVVqdUtlSF8zTVhfM2JRbC1wdzRDbnRnR1RCTkJKYXhjMjYtN0Z2SE1YcjJvV2NNb1VKYkd4U1hVbWM3QUw5b1hpU3RlNnY5WnJveUtXdWRtUkktanVMZS1nSlZnYkdkZ2xwc19iZDI?oc=5",
-      "fingerprint": "b2641d5defc460ed",
-      "rejected_at": "2026-12-20T01:06:37.644482+07:00",
-      "scope": "hot_only",
-      "ttl_hours": 6
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcncyS212ekFReXQteW1yMVcyX2ZkQ3Nfa1ExODk2R0tQZ0k4Z0dJN1lPbjJ5MzVwWkNHOHJzQllPX2RYZmpOVTI5WURweEdfRWNZRGFkSVJfdWUzYlUwY2tNSm5xeTh2TVljRFNZNkVzTGdKeTA1Wm1icUpFZUxrdUpyMUZvNHJJVG5CS3RaZXMzLWlWbU5fYVR6UQ?oc=5",
-      "fingerprint": "84152e645c0ed01d",
-      "rejected_at": "2026-12-20T01:06:37.644519+07:00",
-      "scope": "hot_only",
-      "ttl_hours": 6
-    },
-    {
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdjNmNWFhZm85RE5reHBLenlZaTFBNzdVUWttWnN4dGRYRDhOWU1Qbk13Y3F3Tk83eEpJeHFHVXI2RFdCU0FxR2VHVENaWmo2NEtaVVBQN2NCSTdZVlVIUzBwM2l0eGpNREtWNDlzYURRMkw4NF8yS2gzaGFscnJBZk1IQXpPelJ6Qld4U3MtNmZKY3Yxek9nRk9nSUJXRkZyTG5v?oc=5",
       "fingerprint": "425a8728d7a0c631",
       "rejected_at": "2026-12-20T05:06:04.453964+07:00",
@@ -2880,6 +2860,62 @@
       "rejected_at": "2026-12-20T06:00:28.138239+07:00",
       "scope": "hot_only",
       "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVDhOOENpZWZBbUJGZ0xIa0gycmdQVVhnaTYzX18zY1dlMmJfTTlZLWZBV1pQN0JJUnRQVFBJVGE5dTJNajgxNG9mb1VNQVdpTHZxcU45WmhXUmo1ZllMVXJ3RjB5Y292VVNxNHllVWhBZXF3bHBIZi1OT0NJczRtRDV0Zmh5ZzdzRW93Yy12VElBTlAwa1VPUkRVRTNtemZhdWpHZ1MxSVhhenp2eVZXX3NZVi1DRGFqclRKYmtvYUJaQ05sLUQ3RA?oc=5",
+      "fingerprint": "0d1ace559d0f3503",
+      "rejected_at": "2026-12-20T07:07:20.428563+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NcWxEVy01OWtJR2I2WUlyOXJQenQ1aENxMTVweWNnd0NCVHV3UkFQTi1RYkx3QlpUaTNibDl5Yk9lZ0NJWDBKMElRLWRHRDhURHB1cWJsYTNkSW1MZGRFaDBaY29xOUY3Tzc0LUpzZnpfSjBPREtoNm1QcVk?oc=5",
+      "fingerprint": "a089a5bf96290d42",
+      "rejected_at": "2026-12-20T07:07:20.428674+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS0tobTRGaEdTVVR6WTJDaTJZb3Frd2xNc2YwSmZid0xSNjQ5b2xyb2o5ejVZS3o3dHhfbmRDczU0Vmk4RUl2bGVBWGJSRTJ0Q3l6b2lwSVdmWm5ZMEkwTUQ2SjdjVDJRWnp2RnVtcF84Ymp3SnEyQ3czTWNwWUp3ZkZOUmZuT0xMclQxOUxVNkhXYWVWT2tyQS1Pa21iSUFUQ3pnaXZNM1Y0aDdVc0NfOTlEVWRHajVrS2x0UUZRWGpValk?oc=5",
+      "fingerprint": "1e3f6d1fe6a3278d",
+      "rejected_at": "2026-12-20T07:07:20.428759+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM0FFUExWZ3o3dWM0ckVINHdQNm15bjkxUmVWeTFjc0w2MG9Qb0JIQWdVY045SUl5bVZWVEg0ZmVEQkhlYTg3Um1KTWduaVpjWnRuX21IU2tGQ2JieFJEaHRnUmNSemJRdzRMRFJsbFAzUnhIejBRVE5DY0dLYXp0SS1tMkNnSzU4ZEVVM1F6N0dBMjM3bkhNTURn?oc=5",
+      "fingerprint": "35689ab4399ff808",
+      "rejected_at": "2026-12-20T07:07:20.428838+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYjZWNUJCcHhrMGYyc19iaXRhc2REV21TTkFnTWdKM2hOcG9vcFlPajI3WUJqc1dwelB1eVc3Q1lqcVlnaTBxWE42eU84LVU0ZXFGUHZuUnpxZUpBYU9SVURZaXJoWXdyZXZvQTV0MkxBN19PYl9NOVZsUjJJaVNudkc0Rk5sVFdfblF5SA?oc=5",
+      "fingerprint": "fb3c2db339c6d866",
+      "rejected_at": "2026-12-20T07:07:20.428916+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "fingerprint": "858f0e40247e22b9",
+      "rejected_at": "2026-12-20T07:07:20.428994+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQlNWa2RiVmNDMmhkSTcwVkNJYWkyREF2VGpEa1VxTWYyNEhUR3ZmRmpVSllvRXZ6dVdYSjlad0VKOFVFcm1FYTVFVWFuS0o0TWlieTVaUzVtZ0RHVVR1bUlpZnJGYVRhS2ZDTUZZZUl2d19aTUNsZTk5TXVBb1ZybHRaMEN6SzExVmdXZl9mM1pBVWtHX0ZZc0R5VkxKRFoyQmtjRWw2RmhOZU5vc253VmlWLVgyMlRaZUd1bFJSaWtZSHRLb0lRQTF1WGRJYjg?oc=5",
+      "fingerprint": "210ea5e209914d05",
+      "rejected_at": "2026-12-20T07:07:20.429074+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "fingerprint": "6e4302d56356d339",
+      "rejected_at": "2026-12-20T07:07:20.429152+07:00",
+      "scope": "all",
+      "ttl_hours": 36
     }
   ]
 }
