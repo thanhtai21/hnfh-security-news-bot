@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-20T19:05:30.908298+07:00",
+  "last_run": "2026-12-20T21:05:28.928566+07:00",
   "daily_posts": {
     "2026-11-21": 2,
     "2026-11-22": 2,
@@ -2785,55 +2785,6 @@
     }
   ],
   "ai_rejected": [
-    {
-      "link": "https://thecyberexpress.com/tce-weekly-roundup/",
-      "fingerprint": "be1d9ecdab64d1b0",
-      "rejected_at": "2026-12-19T08:17:32.478033+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQSmZQNEM1Y0hFaEE3MEYyaVJoMEhBX0Nnb2V0eXlCWE1zajJCbk80VDBkNmpvMGVMWHNENFdEckl0eDhfSzBSeXc3QzhYSm1QSkc3aUFER3ktTkFtdFZlUjRjTF9rRzRNcTJqYXdiRmRDdThIT1hoLXZpWThOeUloVVQ0Z21JMi15WDBRN3V4VVlDWENfbWZRLUVIUTM3eWRZSjJJOGFDbklsSVQzTzlSTy1XaDRkblh2TW9tLUtGZkJEbjFXVE9kcWJtcmtzWFY4cjJUTkpxMFpPVFcxUHJhTkd2ajFac1lLczQxZEx4S3JGaWtYeTJiR0RxTHNVWVJEWjVkdzBjMGIxdHRWTXd3NEZzZV96YUZvWjJtaFktQjc4R3ZmYW1mYks2NWJ5MGxTd0JiaWJnRmtybV9wUUlTOW9tbHJ6bmpSWU5BaGdDN3ZCVDkt?oc=5",
-      "fingerprint": "96079029865d34f0",
-      "rejected_at": "2026-12-19T08:17:32.478109+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTi16VEIxT3hoZTJkLWswVWRwSjBpNXVSMWpNTmZxaGUzUEZuWDhIcWp0RTNPUkw3bFEzb29YWHRZRGhzbEtINEhaakNPRGhWcDhXN0JMU0F3T2ZMTVAzWURjUWljLXNlb0RwWEd2YWdIZGZVckUwSFRkTklOb29FZUxCS2dXdnpiUnpGWlNHVUdXU3dO?oc=5",
-      "fingerprint": "82dfcec41014ead4",
-      "rejected_at": "2026-12-19T08:17:32.478187+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR1BXNGtUQWdLazZSQkNzZmtKV3duMWRfZ3pPR09JZWlsOU5RZU9rQWdaTTFaWnJHWTM4Q0JZZU9xaXdIOFFXdUdvNzBPeTFKeksxWkpYNkoyRFAtVWg1OHNoWmdxY1pMZGJqZktJWmhVQkdmSTZLVEQ0Y0VnWlBOOXpjNTlmQXU0STJ6UGVkeE9ONHJQTk1F?oc=5",
-      "fingerprint": "49e627d77a90b012",
-      "rejected_at": "2026-12-19T08:17:32.478260+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://dantri.com.vn/cong-nghe/microsoft-gap-rut-doi-pho-tin-tac-dung-ai-20261219025208149.htm",
-      "fingerprint": "537d2a9db0b81e33",
-      "rejected_at": "2026-12-19T08:17:32.478346+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTmxybENGOFFKR0k0dVVnYjlTb1JaVjE5enYycndwZ0xSVG1WbmstY1g3cGt3RDRXSFBLa3pmNmxhTXhRVnJFM29LTndjM3hhWDZXNTFTcFFicVhkWFNFUzAzUzNzb3UtbElvRnN1VXhLZmptYmxOdDNpOHNjbGhSSnFKaWtwTTJyWW5Mclo0enB1N0V0elA0ZHhTQ2VFeFNidnVfMHdQZGNUMFZzU3hHNmlvZC1kU0ZfNUE?oc=5",
-      "fingerprint": "82cc99b443b31ccb",
-      "rejected_at": "2026-12-19T08:17:32.478398+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRlJjZ0t3alU5S3hpNXA4akVBZW1NdEtoNzFzOUpTRzBZeU12Uy1wamJIS2RsMV90YnRTTzFyZkFwMFFELXJiY0JrOFpfM0hPMmU0SHc4eXFHYWVRQzN2QXNnN0RDZHlkaE5pVUtaVmRrdTFhZXBRRVNJN2Fnb0tpbFY0bXhKTXYzX2VFUXdVUzF2UEI1TmhPOE8xbEtqcWNheVE?oc=5",
-      "fingerprint": "f26b8663ed2bee0f",
-      "rejected_at": "2026-12-19T08:17:32.478446+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
     {
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOal9wOWpOQkRHeExwTTlSZXgxZkZyb3ZBWDJkblhmRWlVMWFIaGh1WGJhT1ZFTVRHdWNYRnFQU1lBdlZwR1pWU2dNOGxIRWlRbnl1YWVqSGlxOTg3c3I3eERPV2FmOUZpVDdoUEhuY2RlWDRCTWRfZHVnVERXWS1ET3pwMWtUakhYcGNROXBNMDR5WDlxMFNmemFNQi1PVk1FR0JwYUQyVUV2Zw?oc=5",
       "fingerprint": "8e7186a8bcdb350d",
