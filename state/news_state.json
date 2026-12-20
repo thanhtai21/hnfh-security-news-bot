@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-20T07:07:20.429275+07:00",
+  "last_run": "2026-12-20T11:06:10.843080+07:00",
   "daily_posts": {
     "2026-11-21": 2,
     "2026-11-22": 2,
@@ -2841,20 +2841,6 @@
       "ttl_hours": 36
     },
     {
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdjNmNWFhZm85RE5reHBLenlZaTFBNzdVUWttWnN4dGRYRDhOWU1Qbk13Y3F3Tk83eEpJeHFHVXI2RFdCU0FxR2VHVENaWmo2NEtaVVBQN2NCSTdZVlVIUzBwM2l0eGpNREtWNDlzYURRMkw4NF8yS2gzaGFscnJBZk1IQXpPelJ6Qld4U3MtNmZKY3Yxek9nRk9nSUJXRkZyTG5v?oc=5",
-      "fingerprint": "425a8728d7a0c631",
-      "rejected_at": "2026-12-20T05:06:04.453964+07:00",
-      "scope": "hot_only",
-      "ttl_hours": 6
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNG45NkVhdUlBamdCLVVHd0NBcVRpaWx5akR3SjFjY2FKbF9kVVA3VjNwczloYXJ3RWp6OUV4bjNFdzdQeXNsUkRFWGVpREhTM0R1UUlkcmRJeVFwY3ZPWGRBY3ZHSWc4cDJ5ZndXeS1nNldBTkZhTHMyMVVtSzY4eFIzbjMyYkhIS2NwS19SQ19sRW1QRzN0NzM1SDRDQ2M?oc=5",
-      "fingerprint": "5c2bb5b453864e31",
-      "rejected_at": "2026-12-20T05:06:04.454038+07:00",
-      "scope": "hot_only",
-      "ttl_hours": 6
-    },
-    {
       "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
       "fingerprint": "16c250aa0c24bbd7",
       "rejected_at": "2026-12-20T06:00:28.138239+07:00",
@@ -2916,6 +2902,20 @@
       "rejected_at": "2026-12-20T07:07:20.429152+07:00",
       "scope": "all",
       "ttl_hours": 36
+    },
+    {
+      "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "fingerprint": "fd31d14a4922f84a",
+      "rejected_at": "2026-12-20T11:06:10.842820+07:00",
+      "scope": "hot_only",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORWNvcWMwUXoyZzFMd01teUQwaFFBRUJnZmxHTnY0VjVQTG45R3htYzFseGlobEdNN29kWXJsVjgwcDFBVU54TjBHenNxXzFzS3plMkktb19GcmxhSFZqbUFnM0ZGLXR2Mk9VVkl3XzNna2FULVF6MXZ3Y3FjMWdGRzRwRF8wM2NfX1lnTjdNRDVveWxYbnIxMEFEaE95aTF6R2VsejFlSTVMV2hJQWpn?oc=5",
+      "fingerprint": "b2641d5defc460ed",
+      "rejected_at": "2026-12-20T11:06:10.842927+07:00",
+      "scope": "hot_only",
+      "ttl_hours": 6
     }
   ]
 }
