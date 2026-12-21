@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-21T07:07:04.103147+07:00",
+  "last_run": "2026-12-21T13:06:59.009033+07:00",
   "daily_posts": {
     "2026-11-22": 2,
     "2026-11-23": 2,
@@ -31,7 +31,7 @@
     "2026-12-18": 1,
     "2026-12-19": 2,
     "2026-12-20": 2,
-    "2026-12-21": 1
+    "2026-12-21": 2
   },
   "daily_hot_posts": {
     "2026-11-14": 1,
@@ -2805,6 +2805,21 @@
         "video",
         "#138442"
       ]
+    },
+    {
+      "title": "Hyundai Motor Securities bị tấn công mạng, lộ dữ liệu của 19.225 khách hàng",
+      "link": "https://www.digitaltoday.co.kr/vn/view/141992/hyundai-motor-securities-hit-by-hack-personal-data-of-19225-customers-leaked",
+      "source": "GNews VN Tan cong mang",
+      "score": 58,
+      "fingerprint": "a29e2fb74ceb0dcc",
+      "day": "2026-12-21",
+      "posted_at": "2026-12-21T13:06:59.008265+07:00",
+      "kind": "normal",
+      "keys": [
+        "hyundai",
+        "motor",
+        "securities"
+      ]
     }
   ],
   "ai_rejected": [
@@ -3057,6 +3072,69 @@
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKMUZKR05Ia0lyUFRDUUtid2hDYmNjTXNOWVU2TFVRMVczeGZ4SnhmVFRobS1qNHpzeVVyWnlzVkIxa0dUUS1zYndqSkE5TXBXbjNSeERoYzJJZkE4VXlaQWJB?oc=5",
       "fingerprint": "6460d8f074e3c45e",
       "rejected_at": "2026-12-21T07:07:04.102981+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUWY2YkVQdF9DemItZFM3N1BRa1p4VmcxX3podGdnUFgwaEF2SF9tLWVfNHhRblpMVmV1N3huakNsRWtWZUhVUG05RFoyZTJROUY1c3NuZGNFU2ZIWFZQRXRjNDlhbmMwMmYyZHlPQy1udG9COUpHOVBpZGxER05DblM0SzZPSG9QTmxhcUVqRjBPZGhkcURMbkZ5WXhpRzk5dzBfR0tTSFhHektlLUdB?oc=5",
+      "fingerprint": "e0edf15273b4b001",
+      "rejected_at": "2026-12-21T13:06:59.008492+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS2daakpTMnNXekFOeldXandZTmpwN2NsZjVudjh2clNBWlU3cVMxVV9seXVZbjhRLVBvQ1pKaGVwSTJtWnl3Z0JKaUhoRWhENjVlT1B2ZkE0OURMLTNkZXhSdnE1LWZKVFFxSmpIb0xXSmJKNEI4YV9kNW9uMm1ZbjM3V29jZE12VzBnWg?oc=5",
+      "fingerprint": "3f771ae8f16a9d82",
+      "rejected_at": "2026-12-21T13:06:59.008573+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMU54U09WdlVPRHF2RVN3U2RxZW1TQlhweHpUOUhvVUVkVnVXeTFwNXR6Sjk3eFV6LXJfUjNMVDdnRHliQ2pscjB2dFZUM2xRUVlCQ18tUmdmbng3LUNWeUd4ank5Q0ZqVml6LUJHaU5rYUJWWlZiSDZKSjJvNFVTdDcwUUcydVZab0lMb0NNWW50dmpvTjUxUjVVa2lUUFp3dkoyQWh3OA?oc=5",
+      "fingerprint": "73bef0862b39cf24",
+      "rejected_at": "2026-12-21T13:06:59.008621+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVDRseXZ4UU8xX2h2LTFRQS1Va0tOblFHdWVTN0ctVEZ0UFkwRzg4bm1mZnhTZy13Qm13bFdfdmljbGFjZllSc2pWcmRVS3Y3Ti1uM1ZQTWtmNTRRQmc3SzlSTmdXaEluV2xJQXJqbnpnOFQwX2szS3JVMVNNLUVNNnl2OWNjVDhoMGtF?oc=5",
+      "fingerprint": "5f45c42f574dd34d",
+      "rejected_at": "2026-12-21T13:06:59.008671+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc0dRM3dySzN1d2ZvTU85U1cxUVhDa29OLXBJSHpOZFZzdXNiRDUza3F2MXFpVXgxZ0M1bFdOaHZnazdhSUFjYW95TEE1Vy0wdHRuQ1p2TTU3bHBlU014eE94MGN1NXREOG9hRUItRjBuMkRZd1h0X1ZjYjVhNHFqRG54WWdFQWlJSnRhSU9IVGxiOUdjMW9VY3B2alRGZFRNeHNxczFRcGNJdlhkcXFDejZ3WDl6aHVGbmlUaFJqVzI?oc=5",
+      "fingerprint": "5bc5f129a0e6654f",
+      "rejected_at": "2026-12-21T13:06:59.008712+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORzJrcTVWM3M2Zmh3MDFqeEJZNEhwY2tiOWdISnQ3NjFOUk1ER2VrZHpJNjdwTEVlc1FiX0xiUnV5Q0w2MFlCVVp2cTJyeFVLUDZEU0FmSzVXUUdNd085ODh6Q0VFUGs0T3g0dmlqQWdOREhSV1BLWE1EM19MdkpNc0d3S2h6WXJxWlBPVVZWbHhnd2NrUnBLQWVnXzdnUzhKY0VNUVNzQmhIR2otZ2VyTk8yMmxEZjd5ZE9DWm9R?oc=5",
+      "fingerprint": "9f6048039ebfc7f7",
+      "rejected_at": "2026-12-21T13:06:59.008774+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LOXppWlRfdHJNUFIzMkYyd0pidGphUl85c3ppdThjbWVOMGt6T1JkYlNCeGpSSUlMak9maW5iVWpQcnVHWmxZRUhvdU9CbHVTX2xYc3JtT0Z1VmJCQ3c?oc=5",
+      "fingerprint": "3d107e40a2ef3d6a",
+      "rejected_at": "2026-12-21T13:06:59.008821+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU3F5Ykt1dFE5TGNoSHhscV82blJmS0h2eXE0WW1KOGVSbTY5WTgxd056NXBhdzV1aFNub09GQ1FwQnFIVW9SbWZkNXFfNkQzZkJJYUZfZWRRd3d5bWk4Wi10OUd2MEdVYk1SaUVpeURMOXFhS096R0ZUQlZYek8tcDhMX2pGZGxFVGdpTVRtOVVmdHNhQmJZNw?oc=5",
+      "fingerprint": "86cabc0a897607cc",
+      "rejected_at": "2026-12-21T13:06:59.008865+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQWx0eFIxdkxqdWdkZ25ubDBIdUxXQnFKUWpBbE5rbHhJSWFmQVdfcnBIMFE2Zk5NTTlnd01GQ0ZyS2hpR2IxU2NOOThhQ21KTnVzYjUyR2ItaFE1TThpVUs1OTZvbHBTeXd6V1dVS281VHlPanlXaWlpTlBKQVJlTWU3a2hURThHNTR0M1dMZnZfNUktdkxsWDJ2OFlJRlNzLVh6WERKemxlX1RDUXpfZ3hSSDk5ZlZLQVZz?oc=5",
+      "fingerprint": "2ed39ffca1b9f5dc",
+      "rejected_at": "2026-12-21T13:06:59.008955+07:00",
       "scope": "all",
       "ttl_hours": 36
     }
