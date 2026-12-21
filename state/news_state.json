@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-22T02:48:54.227992+07:00",
+  "last_run": "2026-12-22T03:06:36.350276+07:00",
   "daily_posts": {
     "2026-11-22": 2,
     "2026-11-23": 2,
@@ -34,7 +34,6 @@
     "2026-12-21": 2
   },
   "daily_hot_posts": {
-    "2026-11-17": 2,
     "2026-11-18": 3,
     "2026-11-19": 3,
     "2026-11-20": 2,
@@ -63,7 +62,8 @@
     "2026-12-18": 2,
     "2026-12-19": 2,
     "2026-12-20": 2,
-    "2026-12-21": 2
+    "2026-12-21": 2,
+    "2026-12-22": 1
   },
   "posts": [
     {
@@ -2848,6 +2848,21 @@
         "media",
         "tamda"
       ]
+    },
+    {
+      "title": "Coinbase customers’ identity verification data was exposed in a data breach",
+      "link": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+      "source": "GNews EN Breach",
+      "score": 83,
+      "fingerprint": "f69bab43b609a43c",
+      "day": "2026-12-22",
+      "posted_at": "2026-12-22T03:06:36.350043+07:00",
+      "kind": "hot",
+      "keys": [
+        "coinbase",
+        "verge",
+        "@coinbase"
+      ]
     }
   ],
   "ai_rejected": [
@@ -3039,13 +3054,6 @@
       "rejected_at": "2026-12-21T13:06:59.008955+07:00",
       "scope": "all",
       "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRzJaQWMxczhBWlNWSjlsaldsVWY1SlpRbEQ0dG5qOVAyN2hUZWxJa2NWZDJWYXcwT1FDSEZaVGFUUldzWXdhU0QwemZUTlhkTDFRSUdUM2VQWUFrNDNyM1pLcVJLVGtRdGR6ZEp0QXptNDFfM1dXQWhQczhtY3BiZVVvTVY4MS1SS1paNVpHeGhCUHFWdGlVeTJQVHNhOElKRGZuVGhBN2FCR1N6VjhROUNMTVNzY2FwVUlYVmdzTlBzbjV6SEVnYnphU245MWpGY2tVQVpxa3ByOVFx?oc=5",
-      "fingerprint": "c164413df899e698",
-      "rejected_at": "2026-12-21T21:06:16.112362+07:00",
-      "scope": "hot_only",
-      "ttl_hours": 6
     },
     {
       "link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
