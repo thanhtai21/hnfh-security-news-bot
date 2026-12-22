@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-22T17:07:12.541052+07:00",
+  "last_run": "2026-12-22T21:05:33.531372+07:00",
   "daily_posts": {
     "2026-11-23": 2,
     "2026-11-24": 2,
@@ -2916,62 +2916,6 @@
   ],
   "ai_rejected": [
     {
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNd25NZUotUnBNZTB2SVlBbjlCY2NIUi1URzUxZzlzc2MtNDlHemQ3Ti1GVUVDSkZlSG8wNEdxbGVfT080MVFxaFRyOFR6T2llSXBkdlYtUzBPOWJwM0lBTlJMOXpuU1dJN092akpkSHJ5U3ljVHlBSkg3ZmhLSVo0VFlLcHpabFFFYWROVnRyMW9NWS1S?oc=5",
-      "fingerprint": "bd88f9a40ae3d9a4",
-      "rejected_at": "2026-12-21T07:07:04.102377+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WUld5TFhRTXRVSDhyMHhfS3dneXFrWHp4dWNVUk9SMTE5aEU1eHVNWDNIdHFBNUNGN1EtOUM3V0VFVWpYSjRNa2pRUFdYYWRtZEVHYjU2Tjh5RnlwZ1NqZUpuc3lpbFdldlc4Q0VVX20?oc=5",
-      "fingerprint": "01834cc29ef305e1",
-      "rejected_at": "2026-12-21T07:07:04.102458+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSnR6NHJqLXpHVzRseVhEOHBYZ21IaHFJLXZDd1J2cEc5MHFtWDh0SXdfYU84YmM0UFNKOUExRDk4Q1F5SWZaRmZCX1ZKNFZpejFEbXd3bmtVWGNuOUFMU2JGeldRNmgtZDV1M21Yd09aQ0tTWWt2VFo2UlFwLVdWQUkwVmFFdmRXTWhSa3ZHa1p1cVBBVnRRaVloVVl2T2kzTm5NOGRSa2doZmdaek8tMQ?oc=5",
-      "fingerprint": "ac2b203243b013fb",
-      "rejected_at": "2026-12-21T07:07:04.102534+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSkJ4dWZLSHRHRG90MjR2dFNYS1pBNlFuU0VtOWtYY0xmVWhKY3FuRi1DeGlmMEtUb3ZWRWdDMDhGQXotNE11OW9qMU1GRTN6Nm5XdF9pLXVBUV9hZ1lvUWM5ZjNlLTZzcDFzTmliVDlFTW56V0EyaEp3MXk0Zm5rbVdDdEJnVnd1WEhzVDNPSng3WUlnRFNneTVQNWVSWVp3OC0xdmdReXhYNTFLbjhGWkhSTEpNOTE0enpBczVpQnVsd1U?oc=5",
-      "fingerprint": "a69a56791edba9ea",
-      "rejected_at": "2026-12-21T07:07:04.102625+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTlNmMmY2RE4xeGRaRE9GY2E0dW9PdVg2dU9YQnZWYkNSNDdsYUdaamxNMHZYUkVmYjZvVVpQTlZPNUVGYWJqd0VxZU51Nkx6enMzblFlQnV2M21qNENPN1hESjBycTlNZTdLYjJoV1NZRFhCVlpkd2ZuMk4zQVlMNWQ2MENvSFcxVUJGTkpwNkhxdmRpSF8wejFwV2lic2tSSlJxX29RV04wWnZDYmtHc1Jfa2l4U2s?oc=5",
-      "fingerprint": "5075f409e9541e69",
-      "rejected_at": "2026-12-21T07:07:04.102729+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mSV9CV25ZSjBwNTJXdVFpRzNNeHFkcHZDTW9FMElDV3BHdDlXWEpCYWVCODVVNDJENVplSVBDMHhiWTIxODNNUjBNYnFnYmtxME5zUVZjd21QQWt5VHBNV1NiaWpnU0o5MHlBaFhJd1hHNlhSRzdmR1Yxc2hqT1k?oc=5",
-      "fingerprint": "08e355e3ff4280b0",
-      "rejected_at": "2026-12-21T07:07:04.102815+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaU9OMngtU3FzSUl6N3NrUFNmQkpTZXZ2Sy00MDhoWUxjejJPMEhiNmdOV2lZMDdqN2JNTmp5RFdITFlROVJKOEhReXQ0NnRmZ1E0bmRtV0xzSXNiYjhKMmprNFRRTlJvb0s1Q1ZBSFg3ZGpDajJxX2xsR2FnaUg1c2RFX0xweUhobllPeWNjT0lWampXY3RndEtIbGd0dXM?oc=5",
-      "fingerprint": "53889c6594ac0481",
-      "rejected_at": "2026-12-21T07:07:04.102901+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKMUZKR05Ia0lyUFRDUUtid2hDYmNjTXNOWVU2TFVRMVczeGZ4SnhmVFRobS1qNHpzeVVyWnlzVkIxa0dUUS1zYndqSkE5TXBXbjNSeERoYzJJZkE4VXlaQWJB?oc=5",
-      "fingerprint": "6460d8f074e3c45e",
-      "rejected_at": "2026-12-21T07:07:04.102981+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUWY2YkVQdF9DemItZFM3N1BRa1p4VmcxX3podGdnUFgwaEF2SF9tLWVfNHhRblpMVmV1N3huakNsRWtWZUhVUG05RFoyZTJROUY1c3NuZGNFU2ZIWFZQRXRjNDlhbmMwMmYyZHlPQy1udG9COUpHOVBpZGxER05DblM0SzZPSG9QTmxhcUVqRjBPZGhkcURMbkZ5WXhpRzk5dzBfR0tTSFhHektlLUdB?oc=5",
       "fingerprint": "e0edf15273b4b001",
       "rejected_at": "2026-12-21T13:06:59.008492+07:00",
@@ -3068,13 +3012,6 @@
       "rejected_at": "2026-12-22T07:07:09.465524+07:00",
       "scope": "all",
       "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRzJaQWMxczhBWlNWSjlsaldsVWY1SlpRbEQ0dG5qOVAyN2hUZWxJa2NWZDJWYXcwT1FDSEZaVGFUUldzWXdhU0QwemZUTlhkTDFRSUdUM2VQWUFrNDNyM1pLcVJLVGtRdGR6ZEp0QXptNDFfM1dXQWhQczhtY3BiZVVvTVY4MS1SS1paNVpHeGhCUHFWdGlVeTJQVHNhOElKRGZuVGhBN2FCR1N6VjhROUNMTVNzY2FwVUlYVmdzTlBzbjV6SEVnYnphU245MWpGY2tVQVpxa3ByOVFx?oc=5",
-      "fingerprint": "c164413df899e698",
-      "rejected_at": "2026-12-22T13:07:53.659103+07:00",
-      "scope": "all",
-      "ttl_hours": 6
     },
     {
       "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
