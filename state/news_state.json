@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-22T13:07:53.659650+07:00",
+  "last_run": "2026-12-22T17:07:12.541052+07:00",
   "daily_posts": {
     "2026-11-23": 2,
     "2026-11-24": 2,
@@ -31,7 +31,7 @@
     "2026-12-19": 2,
     "2026-12-20": 2,
     "2026-12-21": 2,
-    "2026-12-22": 1
+    "2026-12-22": 2
   },
   "daily_hot_posts": {
     "2026-11-18": 3,
@@ -2897,6 +2897,21 @@
         "economy",
         "nestl"
       ]
+    },
+    {
+      "title": "Konami cảnh báo sự cố rò rỉ dữ liệu có thể ảnh hưởng tới 2,24 triệu khách hàng Konami Style",
+      "link": "https://ceoeconomy.com/vi/article/konami-says-breach-may-have-exposed-data-on-up-to-2-24-million-konami",
+      "source": "GNews VN Ro ri du lieu",
+      "score": 77,
+      "fingerprint": "8de7a195f6bc58ef",
+      "day": "2026-12-22",
+      "posted_at": "2026-12-22T17:07:12.540317+07:00",
+      "kind": "normal",
+      "keys": [
+        "economy",
+        "konami",
+        "style"
+      ]
     }
   ],
   "ai_rejected": [
@@ -3055,24 +3070,10 @@
       "ttl_hours": 36
     },
     {
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNckkzZnotdDhUVlVRX1poaWEzZldDYS04akZEMlFnb3FteUJidF9YZVFNd2xmRGMxODRSQ3NNZlVnenBjVVFTSjlTREEyVjRFZ1kyLWdnNDF5TWtON2J6elRRX1hQRGpJUEZxQzNzT0t3Z0UzRTFyeW80czM3S2toTmtYbXcxbkRYanlzcUZ2RUtoNEdQSnM4c21PZk1NRlRxb1FpMW9ya0MwTk0xRHc4MXRBUVM3MEJGaGMzX3Y1dWZEaGJJNEVpZXljR0Y0bHIwZUlUc1NvYw?oc=5",
-      "fingerprint": "75b630ab9a55a4a1",
-      "rejected_at": "2026-12-22T11:06:13.490666+07:00",
-      "scope": "all",
-      "ttl_hours": 6
-    },
-    {
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRzJaQWMxczhBWlNWSjlsaldsVWY1SlpRbEQ0dG5qOVAyN2hUZWxJa2NWZDJWYXcwT1FDSEZaVGFUUldzWXdhU0QwemZUTlhkTDFRSUdUM2VQWUFrNDNyM1pLcVJLVGtRdGR6ZEp0QXptNDFfM1dXQWhQczhtY3BiZVVvTVY4MS1SS1paNVpHeGhCUHFWdGlVeTJQVHNhOElKRGZuVGhBN2FCR1N6VjhROUNMTVNzY2FwVUlYVmdzTlBzbjV6SEVnYnphU245MWpGY2tVQVpxa3ByOVFx?oc=5",
       "fingerprint": "c164413df899e698",
       "rejected_at": "2026-12-22T13:07:53.659103+07:00",
       "scope": "all",
-      "ttl_hours": 6
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZVJQOTJOay1nS0dSOE1adXNBVThsdGJ2VDh3Q093WjVTQlJBVWR0X1Y3M0d2RnBXVnVXYU9EY3Babm5ZeWU0aFd4TzBsVC10YW1ma0hzeVcwT3JSaFpNbUhlZ3NjaGlLRkxTZVBWdXFpWjRHYjUyOFVrb25UcjlqODN6MmoyNmh4ajFHYkdFdGFoMzdDVXdJcXp5Q0RyZVVncHBj?oc=5",
-      "fingerprint": "83663537087f7aed",
-      "rejected_at": "2026-12-22T11:06:13.490887+07:00",
-      "scope": "hot_only",
       "ttl_hours": 6
     },
     {
@@ -3121,6 +3122,69 @@
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR2xXZThlc2hZVWE2ZE9xZ1RQaU5NYTQ4ZmZWY29ibXhlSlAtWG9hUUhDSm5HcVc0aUx1ZGVabHpDdFFhVjg0LUZfY1hBbWFMOTYtLTNZeEg2V2VHdjFNalVRc3RTNjA0V1hpMndPTlktY3dBbUVnbjhTRHVETHVNR2JUT1VzYzg3QnlJM3NNUGNKOXA0M3Z5UVZjTjRUOGZNLUE?oc=5",
       "fingerprint": "e1e757b1cba573e8",
       "rejected_at": "2026-12-22T13:07:53.659540+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+      "fingerprint": "51741599cd8929a4",
+      "rejected_at": "2026-12-22T17:07:12.540537+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOQ0YwVlVyOEhPT29QM0RrZEFMM3dwS2FUQ3R3eHptSm1oSFVPNm90OXFaLW81dVZBMk5hZzk5bm10a3RHMEdOWV92ZkU2dmtwS0Jjb2tEWThQMURjVS14SFQ0MGdMRlA3MFZTcU1pZkJabzdaRHFsUFMteklVRExESi1Qc2ZNQ1hySzZYRlNxcS00VkE3RTQ1Q0djdlVBeElaSjI1RFBSaWpUYlRXY3BHMXFLbWdqNTA5am15MHR6ZTlPNjdFZnBRN25jN0FCOE5EVng1WlhQci00NWR1dU1SMURUQldDc2lTMnViMWdvUEdfTHNOaE15WnpRTEI?oc=5",
+      "fingerprint": "331bbf6dac66da3d",
+      "rejected_at": "2026-12-22T17:07:12.540614+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaVB4RFhjT2w3cWVkUDdkc2xyMi1Vd2poSlo0V1Yyd3pnUGVNTmJzU1J6aTRLN1pHeWowbUNqY2VJSERnUUVINGwwV2pfdURzc19fNDJDQzJpT01LY0tDaW1Tc0lZMEktaVE1bnJkSzJIcWg5a0ZlQzdXd2E4TkhDbFA1WVR1OVJWQWFHWnRGSVB1M1QzMnRQa2s2RXE5ZndJcGl1WnJ3U2twVm1yZmhpbFBmMA?oc=5",
+      "fingerprint": "34362b71c49edda5",
+      "rejected_at": "2026-12-22T17:07:12.540668+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdTdLTzloV251UXNBel9iZmw2TTFLMzlXT0h0TUk0OW1mcHBteTFoWXExVHJobFBpWjdhZTVuM2hjM2l1NjRneWZFWU8td0JVYW9jdVdIUE9rWXBrRkx3cFVxcnN2Yi01ODJjNTUtLUNCeFNCcDZXUkRTbHpudmZhcGZGQ09qSlFpX0dEai1RWFUwM0VsRER5QzZldFhCVmRuT2IxRG1GN2VBbVRXOFZHTllIYmpvOWM3R2h1RzBuZXhpWl9na0JxbFd5dw?oc=5",
+      "fingerprint": "437ac01c11c76391",
+      "rejected_at": "2026-12-22T17:07:12.540734+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaWw2dzI3Q0dpd0JXdEdRSXBGZUNWYm8wVERyT3NiWXZCdG8xN2xpUU5OUDBkd0NuVUNUSEl2bmpCMEVQR0FnQ0VXQW9HUzRtWlhEanptX01KMkxsM2pEVnNZSS1XN3JzNWlMNjdzcmJYUnROSkJLZG1tdzNTYjlIbU94dm5SSl9SRkkyU21oendiRkdoSWpjN3pNV2k4Tjl1anVPY2l2dk9MS2pfOWc?oc=5",
+      "fingerprint": "79bd1ce5c99f2ac8",
+      "rejected_at": "2026-12-22T17:07:12.540788+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR2N2bndtcGxvczc3LUI5M2xWM0gwek1RS0dNdnhLZDdORXl5QzdYb0lsb2FEdnFwN3JzOWRuZ2tqRGhRNnItODQzSlJ4UkxIbEdleS1TdWQtRXlqa0JfM3FKMEdGVHRZU2tWeXdwRGJXcVh0V1NXbE9pY0VVb2p2U1o2N1hYenpvbkVGT3RRemNqcUxpMmVaNnlHOHdBWEk?oc=5",
+      "fingerprint": "2218264e6ba3bec5",
+      "rejected_at": "2026-12-22T17:07:12.540837+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLS1BM1dvWERZUndwTGd6OUlrYmE4QkZZbGh2MDY1cGx2TDFMOTFmMnpzX0JBRUNscnBoSmxjazBQUGIyZDkxOXJuNmpqei1jbmotTkdEbkJhYkJMQVRiSHN6d1Nhb3pCcW90engtd3FuMndxckhwNHFZUzRnRFlwZDJJeVI4NXlwV2tSQjI5MmlHQjFy?oc=5",
+      "fingerprint": "162d7e7fb400fc5a",
+      "rejected_at": "2026-12-22T17:07:12.540887+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbTVYVjUwcldPWTJmOXBlbGlQV1V3NDR6aWNOekxjUmV6S1E5amRPaHpKbTFCbHlFQTc3eUdVZnBEMy1oUzlmcU5KYnZocXNHNkdiQi1UVVVlakJGUjdFSF9BV2RHdmg5YlFJVEFHdk40ZDZUTm1TUWwyeTFkRVBiWENoNEtHWGdOVko2cVVKeFZnVi1GZnVWc0ZidS1RVWNpYVd5MFdHcTRxZmxBUXhpYWFzM3Nqbld6MjRLTXRXMEd5UW9pS0E?oc=5",
+      "fingerprint": "6782a87efa19e634",
+      "rejected_at": "2026-12-22T17:07:12.540933+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdmk4TWRFVFF6dV9yZDh4YTNkY1hvV2UzTWNZRzRZSnN5V3g3dE9EcjZpWE5NbXJ3T0lLMmxNenJ3cXpFeHVqc2IxTWVGOGRXSXJXYXdkUGVQbkgyc1NZeE5qVThwWk52cEtwVG9aNEFLbk5rQmh4ODNKbTA0VUc2MEZxWDdWZ3BUVkdIMHdVaUVDRC1JS09tVjBFNUNhYjFCWWhv?oc=5",
+      "fingerprint": "7f7c73502f312f82",
+      "rejected_at": "2026-12-22T17:07:12.540979+07:00",
       "scope": "all",
       "ttl_hours": 36
     }
