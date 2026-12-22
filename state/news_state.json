@@ -1,8 +1,7 @@
 {
   "version": 1,
-  "last_run": "2026-12-22T03:06:36.350276+07:00",
+  "last_run": "2026-12-22T07:07:09.465598+07:00",
   "daily_posts": {
-    "2026-11-22": 2,
     "2026-11-23": 2,
     "2026-11-24": 2,
     "2026-11-25": 1,
@@ -31,7 +30,8 @@
     "2026-12-18": 1,
     "2026-12-19": 2,
     "2026-12-20": 2,
-    "2026-12-21": 2
+    "2026-12-21": 2,
+    "2026-12-22": 1
   },
   "daily_hot_posts": {
     "2026-11-18": 3,
@@ -2863,79 +2863,29 @@
         "verge",
         "@coinbase"
       ]
+    },
+    {
+      "title": "FCC Announces Consent Decree with AT&T for Data Breach Violations",
+      "link": "https://www.benton.org/headlines/fcc-announces-consent-decree-att-data-breach-violations",
+      "source": "GNews EN Breach",
+      "score": 80,
+      "fingerprint": "9286b306d48f8957",
+      "day": "2026-12-22",
+      "posted_at": "2026-12-22T07:07:09.465122+07:00",
+      "kind": "normal",
+      "keys": [
+        "announces",
+        "benton",
+        "broadband",
+        "consent",
+        "decree",
+        "institute",
+        "society",
+        "violations"
+      ]
     }
   ],
   "ai_rejected": [
-    {
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdDIzSTZvek1ZbFJBUWwyeUFEV1cxeFIxQ2lBMnN4RVgtWEtWOXNWdnBCY1Bnc29CVWlKLW9lMjdpSE9oOEZlRVNiVXluLWxIR0hZWEF2bnFvQUJnek1BQTJObXBybmg0c25sZGEzY3hzT3lYNFZtSzI3Qi1fcWNKQ01wajl2ZGRCWFhV?oc=5",
-      "fingerprint": "2d4c80ce122d8a3b",
-      "rejected_at": "2026-12-20T17:07:04.535609+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMmlsVnNmdzU2bjZSUndxY0J4WWZxTVlpVzlJckhxS2ItQ25fYW1MZHdmaVlGNXJiaFpZdnZ5QTVBSE94V3Nxd0RoV3ctTzB6V1JIdzY2STRpM1h1S1lQTVQxbmFJdDEtREt3UmpuTEdjSnVZVUNXZkdiMnd4b0RQMFROdGtVMVZxVnpYMWlMNUVoNTQ?oc=5",
-      "fingerprint": "be75a1e418b740d0",
-      "rejected_at": "2026-12-20T17:07:04.535666+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWEFxWklXbTdQY0wwTG9DUW9LakVXc3AtZHIxcmlXYjFIeTBTXzNVaUNmdmtsV2xLN3hBMjhJcjB1d3ByeUpZTEUzS2tWbHNOa29IdFZJVnRBWG1YcGxTWkdPN09kaHIwZTEyRzZEQ2x2YWdRZVZVcmpYUjFpYkpPOHl3dmpCOWlhNnZOenJ4WTVYb3pL?oc=5",
-      "fingerprint": "60c54e329c7ecf6f",
-      "rejected_at": "2026-12-20T17:07:04.535702+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNd21SSDAxMTZleHRBMUM3dV9udjVPNEFLMDU0b3pDbVEyNjh3RmpvWVlUOXFvYjRVaUh6Ri0yVUYtSXZpZ3dkalN2UllXemY1MWVqbHhRQXZ2VWx5UVpLa2VqZERsMHkzblVCWnYtRGJDR1RiZGpqb00yNkktMEtHaDM4N25VUWs2WHZIRzNycFdfaTRm?oc=5",
-      "fingerprint": "4f9f853a45b6bd65",
-      "rejected_at": "2026-12-20T17:07:04.535733+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSl9zV1RWekV1NmowUHlESnlMaEpMWDlMTEd2UVVEa0x5dkc0YUhwV1MwbVhNSWlORDRqOGV3YTRZdjhUZFNiZmdWTmRxN2kyZWhSbXQ2bFNLT29MbU9xcWVINjJlMGVWdVZXMmloZzVmc19rd2hOZnlmamxoQkctbTktZ19NY25rOGU4d3BjNUlqX1dHQWJVUW9MS2RqWVdzVExwVndfaXc1VFp1dUJ5bXF3?oc=5",
-      "fingerprint": "900b4fe1051257f7",
-      "rejected_at": "2026-12-20T17:07:04.535766+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRTVaY1pfLW1RbFAwVUEtT2JMTDRWWXZMTnlLaXRQNVNZNk5tNk1LaU1SOW5pWHdZWUJMd2tiNnYtdEItVnNfNmNEcXVJNjY1WnZPSnNUS05vSGhsYktXeFV5STAwN3VwV3VMVFRwWUI1bGlsR0dmbnRPQXI4YVEzRWQzcTJIRTdtSGtxQXoxd2ZBSHFV?oc=5",
-      "fingerprint": "a0a72be7dc0a9a1d",
-      "rejected_at": "2026-12-20T17:07:04.535801+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUW9qR2ZTeWN1MHk0dFlfbkZPNkRFTlBQeHpPa2hPUnJGSEx2QTBscDNEWW1PYWRDLWhWRFVaZXROZHNSSmRfQWtRX0lmZDFkT3N6QjdhNjJQMy1YQzU3UDFxOHU1MERVeF9HclBlallmOE12TXJ5dFp3dUlwem1qSEVuVU1rSTJFRHJCekhfMW5MNkxOX3M4Z0s4S1RiR2FWODJQOVQyRXNrZXg5MFlIN0pEeGduWHc?oc=5",
-      "fingerprint": "a0cbda4be657b8fe",
-      "rejected_at": "2026-12-20T17:07:04.535833+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeGkzck14SWZSVzJycDZJVG1DV3ZVRDJEeWxYUHUzR01yc0pSblNTRTlKMGJCUE1zLXhLcWNfRi1YSnRNZnljLW5tdC1jc01SWm5LZExTeGp1Q0tNV3p0M1lpZFBIT2xxVlp4ZDFHN2FkV3QzaUx3YzM4MkVTelFod3lGMEtWd0N1ZURnUF9yclV2OVRuVmE0?oc=5",
-      "fingerprint": "8c559efd6d1aa4c8",
-      "rejected_at": "2026-12-20T17:07:04.535862+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYk4wYjNhOHZwTm5yb3B1eXZzeGlsRHBIWkszUlBGTGVZSUR1RG1PR3ZmX3lteWpLdHc2M3BQSUFtTWU2SEpZaWJ4ZFFteE9ERzV6UmtteGJoUWozbllGTmxYZUd5OEFfd1lvbThWOWsyc216akI1dXlCR09RcWo1Q2Jnd3RIOVBHdUpLalg0ejRXVl8xNC05elBlLWpFa29CNVlnOHZHV21mSWM?oc=5",
-      "fingerprint": "f15b9917548d3951",
-      "rejected_at": "2026-12-20T17:07:04.535890+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORzQxQ2M3cTF0ZmVKR2NRMEV4MWZwVHNwczZ0ajVpYXhSN01xTXB0VjJZOE8tY3VRbmktVlRpdUhvVWJDakozU1YzNkJYLUpUZlNvNGY4TDc1VnNONGE5U0cwdzh4T0FQM0x2WUN5bTM4UTRGOWZjUnFaZU9zeHFMNTN2eXNia0t1d01IX3pvbnlqSUIzZkZLX2FZNEpKUUZsbl9LM3Noem1sQkxIQTQ5d2xyOE1GUExoLVhKeNIBwgFBVV95cUxOSzhXSUZWQlBGQWR2SUNPYXYyd1RjYlRzcml1MUVEamJNb1Z4dFR4SmpTYmJBdUNRNHFCVVZWdHpKTkhra0VDQUw5ay1DQ1dyVmZkRks2cGhOUkZHSk9OTTVRSFdxZTNMTFhyYlBsSG5FUFVzZDRXaEt1Q2pka2EzOW1nSWV3bkR5TjliQ2lwNng2RW5RMVJnV21HZ3hHdEFkQmRjR2RxeHBGOTNIZDlUUFp5UlhQZWUzcTFZNVBlMW1HQQ?oc=5",
-      "fingerprint": "9deca2f7e91f6035",
-      "rejected_at": "2026-12-20T17:07:04.535920+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
     {
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNd25NZUotUnBNZTB2SVlBbjlCY2NIUi1URzUxZzlzc2MtNDlHemQ3Ti1GVUVDSkZlSG8wNEdxbGVfT080MVFxaFRyOFR6T2llSXBkdlYtUzBPOWJwM0lBTlJMOXpuU1dJN092akpkSHJ5U3ljVHlBSkg3ZmhLSVo0VFlLcHpabFFFYWROVnRyMW9NWS1S?oc=5",
       "fingerprint": "bd88f9a40ae3d9a4",
@@ -3056,13 +3006,6 @@
       "ttl_hours": 36
     },
     {
-      "link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-      "fingerprint": "51741599cd8929a4",
-      "rejected_at": "2026-12-21T23:06:27.540341+07:00",
-      "scope": "hot_only",
-      "ttl_hours": 6
-    },
-    {
       "link": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
       "fingerprint": "c336e78bb4e5a5f5",
       "rejected_at": "2026-12-22T02:48:54.227804+07:00",
@@ -3075,6 +3018,41 @@
       "rejected_at": "2026-12-22T02:48:54.227898+07:00",
       "scope": "all",
       "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMk9aR2Z4OV9rXzZCc1Zrbk9qbGx0dUZxUXNWNGhkWFBFV0lPcEVaNUhTbmJkR1FFUURRTU5sSEtPT01jLVdkNVBmaXRkUGo5S1p2NHR2bExxU0tISkxBcmtLSXhnZFhUTnpvbnF4WkdSVk9pSlo4eVpoMVlFUXprTVBiMHhuWXpBQkllVUVxc1ZhM09udEFDT0E0a3NxRzhNTFR0N1pEd2FLUQ?oc=5",
+      "fingerprint": "5960bc3d1757dc50",
+      "rejected_at": "2026-12-22T07:07:09.465322+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+      "fingerprint": "c50532520610e71d",
+      "rejected_at": "2026-12-22T07:07:09.465387+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
+      "fingerprint": "f3dfaadbd241784e",
+      "rejected_at": "2026-12-22T07:07:09.465434+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSWI5blVrMmowU01WZW9tQndVbks2TllxM1RFWE54VmVfampRWE1UMlJCQzZKWXpyc0JCT0dsYWZKMkNLTS1HRW5MYnBObVd5amJZYnpmQUhFdGduTmFyVm1FNldXME1GZmY1YlhVbE9vbmVmUlE3NnBvUjdOVUp5UE5FQlljbmd5RDRyRFhRcm9HdG9KT3d6OG9UcUtPUdIBVkFVX3lxTFBvNjhOVUxyTTNFZWtlSHlucFBZVzItY2lkdXJIMklSTXZDdXZGTnhZMHgzb0FtLTVZMUJFYXBPSDZHQi1PYmwtMkRzYVNheUZrSXQ2dFRR?oc=5",
+      "fingerprint": "deb60ba295e90aa4",
+      "rejected_at": "2026-12-22T07:07:09.465480+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZjM5aGZKTXJfbG90Nm1nN0dXNXZ6Rkdocl9yVjctcm5kRWo4ekY1LWRibFotQ1NPSDJxbUpMb0dCN2J5NlA2c0R1dmMtLS0yZ3BEaUZ6OWw3djlUUzBnQUxPYTdyRzhFZkh0cVAwcVNkZDZHUENZTnlRdHpId2dnNlRmWTNYUnFsUXBsZE12R3N3dnNn?oc=5",
+      "fingerprint": "e30b0cc328413e2d",
+      "rejected_at": "2026-12-22T07:07:09.465524+07:00",
+      "scope": "all",
+      "ttl_hours": 36
     }
   ]
 }
