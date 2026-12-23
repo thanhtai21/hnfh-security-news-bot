@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-24T02:57:29.065550+07:00",
+  "last_run": "2026-12-24T05:06:21.630464+07:00",
   "daily_posts": {
     "2026-11-24": 2,
     "2026-11-25": 1,
@@ -3159,6 +3159,13 @@
       "link": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
       "fingerprint": "e5bc951b3e56fab8",
       "rejected_at": "2026-12-24T01:06:22.364139+07:00",
+      "scope": "hot_only",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYXFyS3YtZGgteEtOZjBHX1l5SFNjVUNTbGpkNUVQdkdsemhFTGQ0djV1VWRsNXpKaWcwem5rY3VYcldKZ044TWRheW5meko5amhYM3VHNjRvcFdDLUNjUlM5aFotRlBjOGhUajJsS3M0dXRYbDFGUl93eTY3Um5MRFpoXy1zUTd5WXhNUGNOMA?oc=5",
+      "fingerprint": "f69c26d022f83f5c",
+      "rejected_at": "2026-12-24T05:06:21.630316+07:00",
       "scope": "hot_only",
       "ttl_hours": 6
     }
