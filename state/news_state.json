@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-23T12:55:41.607492+07:00",
+  "last_run": "2026-12-23T15:07:18.072273+07:00",
   "daily_posts": {
     "2026-11-24": 2,
     "2026-11-25": 1,
@@ -31,7 +31,7 @@
     "2026-12-20": 2,
     "2026-12-21": 2,
     "2026-12-22": 2,
-    "2026-12-23": 1
+    "2026-12-23": 2
   },
   "daily_hot_posts": {
     "2026-11-19": 3,
@@ -2950,6 +2950,30 @@
         "economy",
         "yazio"
       ]
+    },
+    {
+      "title": "The Faces Behind ShinyHunters: US Charges Two French Hackers Over BreachForums",
+      "link": "https://thecyberexpress.com/shinyhunters-members-behind-breachforums/",
+      "source": "The Cyber Express",
+      "score": 69,
+      "fingerprint": "dc1e142d80041204",
+      "day": "2026-12-23",
+      "posted_at": "2026-12-23T15:07:18.070855+07:00",
+      "kind": "normal",
+      "keys": [
+        "alleges",
+        "breachforums",
+        "charges",
+        "december",
+        "english-language",
+        "faces",
+        "france",
+        "french",
+        "indictment",
+        "lenoir",
+        "mainy",
+        "prosecutors"
+      ]
     }
   ],
   "ai_rejected": [
@@ -3146,6 +3170,62 @@
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTmRmWnNMdFJCUVMxNmt1LUNhVmQ2clB4LU9fZmxhTWI5OUZZZlRuVU5qYVFLNEdzdzhnaThPNnhKUnRmYllIUWR0WkMzdjdXZ2ZXWkttdTZQdGFyejZqLUZIOXJnUThtNmc3SHBZMmRTRUJpU2lxLTdseVd6VDZidjJ2bWZ3TWU5al83T0ZQMlNkZWxra1ZBaU5OazhsT2d3WGFFbW42WkcxZDhQR2Q2eTNIRGkzb3VaQWNzQWwxcw?oc=5",
       "fingerprint": "4b664a719098fbe0",
       "rejected_at": "2026-12-23T06:01:56.982865+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQmFYVzhwNkJxZHpkY0FVQ3dwRVBuZV9DUW5XbkxmX1B4amt3XzFmdVJWeTZKSWVuVWNFWjFnRTU3elZ2RUU1T3FESkhFYUFxMDhDa2xRRFdGNTd2ek1VS3hiaWdRdEcycDc1ZGtoWXZtRnlWX2MzRVBvbkpTcGxVXzNveEdTT3NsYVJqQlJpZWFHSGgtMy1VNGxQYzhVWFJXangtcFNXR0pacjllS2c?oc=5",
+      "fingerprint": "b5fea2145435cc9a",
+      "rejected_at": "2026-12-23T15:07:18.071300+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcy03Y1ZGdl9OM1R0Smk2S2hOUTR0cnJHQkFIVU5fMHcwaDBnQldJcXU0emZ2ekJCdTlveU9LbHFRU3l1cXdjSzNVVEVFMFUtYk5CTHVmd05teVRUM05faGV4RVhQR3kxQUtIMklUYzVrZ1JpOUZJM0Q1RnJuVFNGSTlSekotMllGcGFNeVBtMHJxblR3XzhkbnQwSVJvbWtKU1VDcw?oc=5",
+      "fingerprint": "09aa44ae578776cf",
+      "rejected_at": "2026-12-23T15:07:18.071452+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+      "fingerprint": "21cf71e0cd0260f0",
+      "rejected_at": "2026-12-23T15:07:18.071563+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+      "fingerprint": "7ea183c0780c9ea0",
+      "rejected_at": "2026-12-23T15:07:18.071661+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://tuoitre.vn/ai-gia-lam-con-moi-tiep-can-hang-tram-ke-lua-dao-100261223074454946.htm",
+      "fingerprint": "eacbb8859895c8a4",
+      "rejected_at": "2026-12-23T15:07:18.071820+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOVpNaGNOR25qMWp5MnZRTUJ3ZGc5bHJRc0tFWW1hcmtVYUh0Z1AxMDFnU01RLW1ka1BvMUZCZFZ2QTRON1JxWThhWkJQWng4bzg5bWRFdkdpUFN1X1BubmxDNm4zUXZYTXZKb2kycjM4bG9SQ1BubHhkQnlKYTlnQ3Rna2RMYXd3ZUVKVjBZYk5mYzZaYXhiSHp1ZGJXX2s5d0ZmaXM1ZG05TnluNFA4?oc=5",
+      "fingerprint": "d436a318b2c5be63",
+      "rejected_at": "2026-12-23T15:07:18.071925+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbHF0U0tKSURwX0NGdWNpeUszWGZfN3N4TDRZWENzd2JXeG9EN1FweFJaWGs4blFRSDVRNWdhVXJsMDg0TUxGZUI4cmZ2aHk3aDFNM0swUC1KUXd2TlZ3NFd2V0s4ZHFtX3dpUHE4cWVHaWJHWFFrdnBESVdHaEw1MG1WRTNma2djb1IwaXdOWlFNRFZ3Z0RaeW9Ka0YxZXNLZzhmWTdDZ2NQcFhqNFBRRA?oc=5",
+      "fingerprint": "21c42a5bfbc53175",
+      "rejected_at": "2026-12-23T15:07:18.072027+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObkhoVm9oclRUN09RNE91TFdSZnhCRTYtMXRlNWZXQ3NUY3gwSEVLbk5fYmZtNTdLcUp4NTZUMDZpYTJCeHcyWlFCYjBpMEJPXzdRbkJLdlhQT1Y5YjNBOXpVOUlMUnBEWURBemVpSld6ZWM0Rk1DMmpMeEEyWUdoMFVIbEg1cS1KbU84Vi1vd0pLWGc?oc=5",
+      "fingerprint": "2610e44cf008d6e1",
+      "rejected_at": "2026-12-23T15:07:18.072125+07:00",
       "scope": "all",
       "ttl_hours": 36
     }
