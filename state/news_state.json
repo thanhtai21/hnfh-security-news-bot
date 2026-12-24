@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-25T00:15:34.812478+07:00",
+  "last_run": "2026-12-25T05:06:30.470043+07:00",
   "daily_posts": {
     "2026-11-25": 1,
     "2026-11-26": 2,
@@ -3047,55 +3047,6 @@
     }
   ],
   "ai_rejected": [
-    {
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcy03Y1ZGdl9OM1R0Smk2S2hOUTR0cnJHQkFIVU5fMHcwaDBnQldJcXU0emZ2ekJCdTlveU9LbHFRU3l1cXdjSzNVVEVFMFUtYk5CTHVmd05teVRUM05faGV4RVhQR3kxQUtIMklUYzVrZ1JpOUZJM0Q1RnJuVFNGSTlSekotMllGcGFNeVBtMHJxblR3XzhkbnQwSVJvbWtKU1VDcw?oc=5",
-      "fingerprint": "09aa44ae578776cf",
-      "rejected_at": "2026-12-23T15:07:18.071452+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
-      "fingerprint": "21cf71e0cd0260f0",
-      "rejected_at": "2026-12-23T15:07:18.071563+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-      "fingerprint": "7ea183c0780c9ea0",
-      "rejected_at": "2026-12-23T15:07:18.071661+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://tuoitre.vn/ai-gia-lam-con-moi-tiep-can-hang-tram-ke-lua-dao-100261223074454946.htm",
-      "fingerprint": "eacbb8859895c8a4",
-      "rejected_at": "2026-12-23T15:07:18.071820+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOVpNaGNOR25qMWp5MnZRTUJ3ZGc5bHJRc0tFWW1hcmtVYUh0Z1AxMDFnU01RLW1ka1BvMUZCZFZ2QTRON1JxWThhWkJQWng4bzg5bWRFdkdpUFN1X1BubmxDNm4zUXZYTXZKb2kycjM4bG9SQ1BubHhkQnlKYTlnQ3Rna2RMYXd3ZUVKVjBZYk5mYzZaYXhiSHp1ZGJXX2s5d0ZmaXM1ZG05TnluNFA4?oc=5",
-      "fingerprint": "d436a318b2c5be63",
-      "rejected_at": "2026-12-23T15:07:18.071925+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbHF0U0tKSURwX0NGdWNpeUszWGZfN3N4TDRZWENzd2JXeG9EN1FweFJaWGs4blFRSDVRNWdhVXJsMDg0TUxGZUI4cmZ2aHk3aDFNM0swUC1KUXd2TlZ3NFd2V0s4ZHFtX3dpUHE4cWVHaWJHWFFrdnBESVdHaEw1MG1WRTNma2djb1IwaXdOWlFNRFZ3Z0RaeW9Ka0YxZXNLZzhmWTdDZ2NQcFhqNFBRRA?oc=5",
-      "fingerprint": "21c42a5bfbc53175",
-      "rejected_at": "2026-12-23T15:07:18.072027+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObkhoVm9oclRUN09RNE91TFdSZnhCRTYtMXRlNWZXQ3NUY3gwSEVLbk5fYmZtNTdLcUp4NTZUMDZpYTJCeHcyWlFCYjBpMEJPXzdRbkJLdlhQT1Y5YjNBOXpVOUlMUnBEWURBemVpSld6ZWM0Rk1DMmpMeEEyWUdoMFVIbEg1cS1KbU84Vi1vd0pLWGc?oc=5",
-      "fingerprint": "2610e44cf008d6e1",
-      "rejected_at": "2026-12-23T15:07:18.072125+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
     {
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPX0NSM3dWTEtyMFkxc2ZpbVJzamF5TkRUWnBnb2x3TDNGeS0xVzJocEhRSnNlZ29HWGdSbGhDUUlZS1oxVE9sZGM4RXk5a2d0X2hhRnlQcjZYRlQ4elluLVM3Z0UxU2MtLXNNb2ZudjRUeG81U09tTllMNDIxMWhaQ2xGRFY0cjczQWMxX3UtQVpwZnZKbEI4ZDZpM1MtY2dDaUE?oc=5",
       "fingerprint": "0262873151fc56f5",
