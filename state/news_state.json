@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-24T15:07:02.156446+07:00",
+  "last_run": "2026-12-24T19:05:30.422064+07:00",
   "daily_posts": {
     "2026-11-25": 1,
     "2026-11-26": 2,
@@ -3048,62 +3048,6 @@
   ],
   "ai_rejected": [
     {
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
-      "fingerprint": "d0daf8de60bbbf13",
-      "rejected_at": "2026-12-23T06:01:56.982623+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://www.helpnetsecurity.com/2026/12/22/archetyp-market-founder-sentenced-nine-years-prison/",
-      "fingerprint": "a5da0b60aea9f50f",
-      "rejected_at": "2026-12-23T06:01:56.982665+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-      "fingerprint": "854699bfb930cbe5",
-      "rejected_at": "2026-12-23T06:01:56.982699+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSzJnNFRZOXpOQS1Yc1MyaXFVMGhoVzZmVE1XSG91Q3E4b093d3lkY1h2N2M4dW9ZQmJaeE54OUJsNWhTUWh6bHZxUktXVW5sdVVvWTRpczZaZ3R2bzNUNWNWV0NTYXM0b1lDQWMzS1F4U09rSUtXdFZ5UUd3eExLUC01OUxfazNkNEh4WUtXSHVtS2N6VHlPTTNmYnFRRG9DeEduZDBQME1uRFFveWZCcVJ4eDRIWXFscWRNYVZrSERHeV9TSXc?oc=5",
-      "fingerprint": "2a98345a747607bc",
-      "rejected_at": "2026-12-23T06:01:56.982733+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTOG83UDBQYlhvVy1hMEhSUXhxYUhrQnBtOWpLTmZDZlBJcGU3STVDNjdFNmtQNG5WamlPN2RuZWgtcUYzbXdxdGtwSjBuUkp1X2l0TGlhM3ptQUN0V2xIUDVYemVWWFR1clhB?oc=5",
-      "fingerprint": "62ff8667595db881",
-      "rejected_at": "2026-12-23T06:01:56.982767+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
-      "fingerprint": "eb60a8a25b051ab8",
-      "rejected_at": "2026-12-23T06:01:56.982801+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-      "fingerprint": "40e65806ace3de15",
-      "rejected_at": "2026-12-23T06:01:56.982834+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTmRmWnNMdFJCUVMxNmt1LUNhVmQ2clB4LU9fZmxhTWI5OUZZZlRuVU5qYVFLNEdzdzhnaThPNnhKUnRmYllIUWR0WkMzdjdXZ2ZXWkttdTZQdGFyejZqLUZIOXJnUThtNmc3SHBZMmRTRUJpU2lxLTdseVd6VDZidjJ2bWZ3TWU5al83T0ZQMlNkZWxra1ZBaU5OazhsT2d3WGFFbW42WkcxZDhQR2Q2eTNIRGkzb3VaQWNzQWwxcw?oc=5",
-      "fingerprint": "4b664a719098fbe0",
-      "rejected_at": "2026-12-23T06:01:56.982865+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcy03Y1ZGdl9OM1R0Smk2S2hOUTR0cnJHQkFIVU5fMHcwaDBnQldJcXU0emZ2ekJCdTlveU9LbHFRU3l1cXdjSzNVVEVFMFUtYk5CTHVmd05teVRUM05faGV4RVhQR3kxQUtIMklUYzVrZ1JpOUZJM0Q1RnJuVFNGSTlSekotMllGcGFNeVBtMHJxblR3XzhkbnQwSVJvbWtKU1VDcw?oc=5",
       "fingerprint": "09aa44ae578776cf",
       "rejected_at": "2026-12-23T15:07:18.071452+07:00",
@@ -3186,13 +3130,6 @@
       "rejected_at": "2026-12-24T07:07:37.396780+07:00",
       "scope": "all",
       "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNFFoejA2ZlRUZnZFelpERTZTeGppTVpKUVdRZnpRUFNzV043X0FrN3lqalF4Rm1WVHRQQUsxZ0ZsUWVGVjRtLVU4clFUZXREYkxxcFItek1RRVJDUlp5bVNNSEdubHgwX0hCd0VxVmlXMEJCVGpjWmFlVmYwNnM0Yk5MTHJlYjhtMXdKamxXWWdyblhfSmtkbG14b01mRDdoOUVzUHpRSHNaVWZPLVZDQTF5cG96Wk9memFSSHM1bUlfaW1YVHVfeDY5dEUySVRDSHU3TlVkZV90WnIteVlvOXZIVzBRZw?oc=5",
-      "fingerprint": "0238121d11126b71",
-      "rejected_at": "2026-12-24T11:07:33.373159+07:00",
-      "scope": "all",
-      "ttl_hours": 6
     },
     {
       "link": "https://thanhnien.vn/ngan-hang-so-gian-doan-dich-vu-rui-ro-tan-cong-tu-ai-185261224092027822.htm",
