@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-26T01:06:08.830619+07:00",
+  "last_run": "2026-12-26T02:49:18.633280+07:00",
   "daily_posts": {
     "2026-11-26": 2,
     "2026-11-27": 2,
@@ -34,7 +34,6 @@
     "2026-12-25": 2
   },
   "daily_hot_posts": {
-    "2026-11-21": 1,
     "2026-11-22": 2,
     "2026-11-24": 1,
     "2026-11-25": 2,
@@ -63,7 +62,8 @@
     "2026-12-22": 2,
     "2026-12-23": 2,
     "2026-12-24": 2,
-    "2026-12-25": 1
+    "2026-12-25": 1,
+    "2026-12-26": 1
   },
   "posts": [
     {
@@ -3088,6 +3088,19 @@
         "laodong",
         "#860"
       ]
+    },
+    {
+      "title": "Pháp đình chỉ thanh toán tiền phạt trực tuyến sau vụ tấn công mạng nhằm vào cổng thông tin chính phủ",
+      "link": "https://baothanhhoa.vn/phap-dinh-chi-thanh-toan-tien-phat-truc-tuyen-sau-vu-tan-cong-mang-nham-vao-cong-thong-tin-chinh-phu-314295.htm",
+      "source": "GNews VN Tan cong mang",
+      "score": 80,
+      "fingerprint": "d7765a4320d894ed",
+      "day": "2026-12-26",
+      "posted_at": "2026-12-26T02:49:18.632852+07:00",
+      "kind": "hot",
+      "keys": [
+        "thanh"
+      ]
     }
   ],
   "ai_rejected": [
@@ -3269,29 +3282,29 @@
     {
       "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "fingerprint": "72c67c60d0aeae6a",
-      "rejected_at": "2026-12-25T19:06:14.818722+07:00",
+      "rejected_at": "2026-12-26T02:49:18.633061+07:00",
       "scope": "all",
       "ttl_hours": 6
     },
     {
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOR25hbmFfelBOSGlwQjRXcnJ2c2pucEFBQlVMSHNHdlBDOGZQUGc1RVZKSFZOOHNFSUR0QkVwUXE5bVNPVVRVQTdGY1NhdlFqNzMzLUtCMjlvLVhXYnNaZEVTT1VFQzdja1FEcXZTRkN4ZlFWTl9jaWVyY1RLOGZxT3MxaGtJdWZ5N1hBRW9kUmQzVDVYbWpyNWhIRU1Id0xWVWNXY0w2Z3lpY1JreEhLQ3FjengtbzBOa1c2b3VIMGZ2MFJJQVJyQUQtTDIzSlE?oc=5",
-      "fingerprint": "d7765a4320d894ed",
-      "rejected_at": "2026-12-25T19:06:14.818845+07:00",
+      "link": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+      "fingerprint": "b4fc86e0a32cb9fd",
+      "rejected_at": "2026-12-26T02:49:18.633126+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOR0FuTnFnQ1kwaGk0WU5qTENMLXRmcjI3dEdCbmhURzh4RERQSlpQcks3X1RqdFV3eTdaVHJXN3duNTk5NkxCakJmdUd0bE5QRV9aLUdGQ0VMUWhaTnpNTktNRzE2X0FsY1hsTVNtNTNwSENPTFA4N0h3VDM0bnhLbi1ZUVFHWFhtX0E2Tkd3?oc=5",
+      "fingerprint": "b4135723c30dce02",
+      "rejected_at": "2026-12-26T02:49:18.633169+07:00",
       "scope": "hot_only",
       "ttl_hours": 6
     },
     {
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd2tWX2FQRzRIR2ZVaFpiVENHNzFyMnU2cnVTMkFvTmdlZTNydFFXRUgweVZ5RDNld2Zkdk9hdU9MZmVWakViYW1QcGFxYXlETjZrdjBQRzZIQjRfM1pudlVsaXJkb2hIUlB4LVBweGRYSVNqN0U2WVNOd0dUVGN0Nmc1S3pDejZCcVI1Y1IwcUlONlNOaFR5QzY4MHZkLVhoejVDb3JfenZKVEd2blpJUUhuQWR2WTBDZlAyeUY1Wmw?oc=5",
       "fingerprint": "4acdeb44d18a45ef",
-      "rejected_at": "2026-12-25T19:06:14.818949+07:00",
+      "rejected_at": "2026-12-26T02:49:18.633212+07:00",
       "scope": "all",
-      "ttl_hours": 6
-    },
-    {
-      "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "fingerprint": "b7d57ec3a6397470",
-      "rejected_at": "2026-12-25T20:40:51.409252+07:00",
-      "scope": "hot_only",
       "ttl_hours": 6
     }
   ]
