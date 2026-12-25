@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-25T11:07:04.259174+07:00",
+  "last_run": "2026-12-25T15:06:42.940669+07:00",
   "daily_posts": {
     "2026-11-26": 2,
     "2026-11-27": 2,
@@ -31,7 +31,7 @@
     "2026-12-22": 2,
     "2026-12-23": 2,
     "2026-12-24": 1,
-    "2026-12-25": 1
+    "2026-12-25": 2
   },
   "daily_hot_posts": {
     "2026-11-21": 1,
@@ -3074,6 +3074,20 @@
         "weekly",
         "@apple"
       ]
+    },
+    {
+      "title": "Dữ liệu 860.000 người dùng có thể bị lộ trong vụ tấn công bằng AI tại Hàn Quốc",
+      "link": "https://laodong.vn/cong-nghe/du-lieu-860000-nguoi-dung-co-the-bi-lo-trong-vu-tan-cong-bang-ai-tai-han-quoc-1822748.ldo",
+      "source": "GNews VN Tan cong mang",
+      "score": 58,
+      "fingerprint": "03452da53d3faec0",
+      "day": "2026-12-25",
+      "posted_at": "2026-12-25T15:06:42.939860+07:00",
+      "kind": "normal",
+      "keys": [
+        "laodong",
+        "#860"
+      ]
     }
   ],
   "ai_rejected": [
@@ -3291,6 +3305,48 @@
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdTN5alo3azRYVTFfY0wtREQtMTNLOC1XR1VtZWRmZmdQOUhOS0VKNnY0cmlUamtBd3YzbDhNNWNzNnhSSUtYd3gxX0FVbXA3eEhJRXU4bXBUeU9fd2tjSm9qX2VJOFRYb0h3elhGRFpFRjRGM21lNDAyVVM3VXNQYlgtY1BqaHNyYmxSamI3cTNKSDBiTmdYZlhBX2ZWeGR0TWg5QWlDZDQtZjlzejRPd1JCS2RXdw?oc=5",
       "fingerprint": "410bef91d5cf58d2",
       "rejected_at": "2026-12-25T11:07:04.259060+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE01aThPT2pfSkxBc0VOVGJ6eEVfNE5SVVdfOEFvMXRxR2pYcTZRby1tYVY4WlpUdVVtTDNIU29ZRXdxa1M1NUgzTTd0UVNpeS1rZEV4Q1Nzaw?oc=5",
+      "fingerprint": "43c039d0eacb4999",
+      "rejected_at": "2026-12-25T15:06:42.940138+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeWRBa0thSWpCN2NId1BkRUdJUk5YSEllUWUxbWR1RU14M253RWk1SnkyWVd3VzJyTktSVUU0RndjWXNETmltLVFqWkxXWWk1VjlEVWJQaGFDSWtnME0yRk9TeFY4N2cxMXJ5WEJpRXBCUDNSRy1rSzJHckJ5VzRLaWxwSVJCd3c1YUY5Vl9EMlFSRnRMMm1RWkVvR1poX0hEZzlRZHQzR21nUXVoNi1YN1U5QnJBekVHZ1l2RHA4YmNlZw?oc=5",
+      "fingerprint": "1cc83ca8492747d1",
+      "rejected_at": "2026-12-25T15:06:42.940241+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT29aUTYzSGNOcmtKQ3lNN2JyamRHUDlWR1psdjE1LTR2WS1wMDQwR05lQlh5X0xXQzRvN3hDeDAtVENkZXl6b1k1bWpfNXBzSnhVS3R6NEFYNUkyLWNELWxxbnBCRTVPaEt3Q0dEMHFta25xZjFHd3dlNktMb2JPcllwZTVpdmNPRVdLdDRfMW8wemJxdXBBc19CczVkX1ZJLVhLWTIwdXZtcjVOQl9kT3lnWUs1UjN0Zlc3MFY5cXZKUGs?oc=5",
+      "fingerprint": "caabf70da1ead640",
+      "rejected_at": "2026-12-25T15:06:42.940330+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "fingerprint": "b0f343dad6c49fb4",
+      "rejected_at": "2026-12-25T15:06:42.940394+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY0tVU05nVjJ1empUWHJPRVlKWlJmZnNudFBwVjYyYTZGZkNGUHkyQ2RxLTY5QmhWRURBRHREZW9WU0pjTnBwekRHdmxuc1JlRXhUcVo3d1daYWlLTC1kbFhVaGdqNTQ4Q2FlWllhMTVUWnRnSm9OS1M0VkZVSmY0NHAxenBhRWUzcEVmQTJuOHpBdFlMU2RyZ3R6alRDZkM5NVNjVHZ6cXFhYXc?oc=5",
+      "fingerprint": "2570197267613d7c",
+      "rejected_at": "2026-12-25T15:06:42.940467+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU1ZfRlg1aklqcUVvcVdDa1JFYjdGNHZuY21abnZDcHphSml6SDl3NGVwOS1IazFMYUNydHdqSFEtVDBQMlU5cWNNcEdqcHpNdTBRWEdwTFZILXppaTZpSTlkNDJIYVp4dFF1ZlpvLTlJQkV2YUZCWGNReUUtVS1NZHZidld6QTdJV040NTRHMnlQWGZ3NjBrUENxMUctUVXSAaQBQVVfeXFMT3FCb1hTR3drVjZjWklKQkdHYXo3SUk1a1FKTHFxVU5mTkkyMTdMcHliUzlUeFkxeUNjZ3dCb1hDdG5PVlFsblFmR0dzLUNqY2U5b1FqWXJPbHUzWG1sQmJxeEJJNjY2RThtSjFmelhuV2w4eGQtOU5nUDBSSUhhdmdsTGR1OUt5TzRJbnpCcE9OZEhCWjdjNEtXaHZpWTZWYWZ0eko?oc=5",
+      "fingerprint": "ba8b76854509e9ad",
+      "rejected_at": "2026-12-25T15:06:42.940552+07:00",
       "scope": "all",
       "ttl_hours": 36
     }
