@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-25T15:06:42.940669+07:00",
+  "last_run": "2026-12-25T19:06:14.819086+07:00",
   "daily_posts": {
     "2026-11-26": 2,
     "2026-11-27": 2,
@@ -3253,13 +3253,6 @@
       "ttl_hours": 36
     },
     {
-      "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "fingerprint": "72c67c60d0aeae6a",
-      "rejected_at": "2026-12-25T11:07:04.258387+07:00",
-      "scope": "all",
-      "ttl_hours": 6
-    },
-    {
       "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
       "fingerprint": "d2ed69eaf3153d4c",
       "rejected_at": "2026-12-25T11:07:04.258508+07:00",
@@ -3349,6 +3342,27 @@
       "rejected_at": "2026-12-25T15:06:42.940552+07:00",
       "scope": "all",
       "ttl_hours": 36
+    },
+    {
+      "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "fingerprint": "72c67c60d0aeae6a",
+      "rejected_at": "2026-12-25T19:06:14.818722+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOR25hbmFfelBOSGlwQjRXcnJ2c2pucEFBQlVMSHNHdlBDOGZQUGc1RVZKSFZOOHNFSUR0QkVwUXE5bVNPVVRVQTdGY1NhdlFqNzMzLUtCMjlvLVhXYnNaZEVTT1VFQzdja1FEcXZTRkN4ZlFWTl9jaWVyY1RLOGZxT3MxaGtJdWZ5N1hBRW9kUmQzVDVYbWpyNWhIRU1Id0xWVWNXY0w2Z3lpY1JreEhLQ3FjengtbzBOa1c2b3VIMGZ2MFJJQVJyQUQtTDIzSlE?oc=5",
+      "fingerprint": "d7765a4320d894ed",
+      "rejected_at": "2026-12-25T19:06:14.818845+07:00",
+      "scope": "hot_only",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd2tWX2FQRzRIR2ZVaFpiVENHNzFyMnU2cnVTMkFvTmdlZTNydFFXRUgweVZ5RDNld2Zkdk9hdU9MZmVWakViYW1QcGFxYXlETjZrdjBQRzZIQjRfM1pudlVsaXJkb2hIUlB4LVBweGRYSVNqN0U2WVNOd0dUVGN0Nmc1S3pDejZCcVI1Y1IwcUlONlNOaFR5QzY4MHZkLVhoejVDb3JfenZKVEd2blpJUUhuQWR2WTBDZlAyeUY1Wmw?oc=5",
+      "fingerprint": "4acdeb44d18a45ef",
+      "rejected_at": "2026-12-25T19:06:14.818949+07:00",
+      "scope": "all",
+      "ttl_hours": 6
     }
   ]
 }
