@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-26T02:49:18.633280+07:00",
+  "last_run": "2026-12-26T05:05:33.426205+07:00",
   "daily_posts": {
     "2026-11-26": 2,
     "2026-11-27": 2,
@@ -3104,48 +3104,6 @@
     }
   ],
   "ai_rejected": [
-    {
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BcXJ5a1dfaHVRTTNWRUkydDhmeDdmRzh1YVBUSzZiUlNwZWNkSE94ZjNHT1FQNnJnMGRRQzZZSUVQelU0YUxHM1pSRzdSN2ZXeDY1ZkZ3MHZqelBiRGV2eFVySXRUUGcyYTMzV1ZVaWlET2Z4?oc=5",
-      "fingerprint": "d8b69209e6944798",
-      "rejected_at": "2026-12-24T15:07:02.156167+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://thanhnien.vn/thay-doi-camera-tren-iphone-18-giup-giam-chi-phi-ra-sao-185261223115018175.htm",
-      "fingerprint": "3a2bc21242f45290",
-      "rejected_at": "2026-12-24T15:07:02.156230+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://thanhnien.vn/ban-va-loi-gia-tren-github-danh-lua-ai-de-phat-tan-ma-doc-18526122413384875.htm",
-      "fingerprint": "c4f021170d23b5ef",
-      "rejected_at": "2026-12-24T15:07:02.156271+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVl9aTl9pSEQtcmZIYmlVc1hTV0N2dU1XVzVWME5mTFIycTdRelRKOXhrQkpEVEd4dGVNbnJwY05mdUh5VG9relhrbzIwVm4yOVpGd1hRblN5dHNQY203UGp3ZkJDVFJ6YzlmNWxVajZQQzdMVHdLVW92V255dUVZclR2dVowSWQzMFdZ?oc=5",
-      "fingerprint": "63a79c72c5f9e590",
-      "rejected_at": "2026-12-24T15:07:02.156309+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS0QzU2JORDY2OFNobjJmOE9KS21YbVhwSzhrSFZ5eEk5TndrN3ZKQk1MRWc5VFM3STBlOG9pLUVtSlNvQ09vT0s0ZHRqc0dhTDZtY2ZSSU9pQ3RUZEp4bU81SGJwZ0h2ZllMbXpmbkNZSGdFcmlzZERCMzRZaVk1UnJpanRVVjItejRnekIzbGtfWGpkVVU1Y2xyNA?oc=5",
-      "fingerprint": "adcca9c1855103ae",
-      "rejected_at": "2026-12-24T15:07:02.156347+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-      "fingerprint": "597d16059c9f98f9",
-      "rejected_at": "2026-12-24T15:07:02.156383+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
     {
       "link": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
       "fingerprint": "f5517623cdd0c630",
