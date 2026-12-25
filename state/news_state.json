@@ -1,8 +1,7 @@
 {
   "version": 1,
-  "last_run": "2026-12-25T07:07:36.222177+07:00",
+  "last_run": "2026-12-25T11:07:04.259174+07:00",
   "daily_posts": {
-    "2026-11-25": 1,
     "2026-11-26": 2,
     "2026-11-27": 2,
     "2026-11-28": 2,
@@ -31,7 +30,8 @@
     "2026-12-21": 2,
     "2026-12-22": 2,
     "2026-12-23": 2,
-    "2026-12-24": 1
+    "2026-12-24": 1,
+    "2026-12-25": 1
   },
   "daily_hot_posts": {
     "2026-11-21": 1,
@@ -3059,6 +3059,21 @@
         "orcarouter",
         "payco"
       ]
+    },
+    {
+      "title": "Apple Patches Exploited iOS MobileBackup Zero-Day in 27.3.1",
+      "link": "https://aiweekly.co/alerts/apple-patches-exploited-ios-mobilebackup-zero-day-in-2731",
+      "source": "GNews EN Zero-day",
+      "score": 62,
+      "fingerprint": "287ece131b5a2ef7",
+      "day": "2026-12-25",
+      "posted_at": "2026-12-25T11:07:04.258032+07:00",
+      "kind": "normal",
+      "keys": [
+        "mobilebackup",
+        "weekly",
+        "@apple"
+      ]
     }
   ],
   "ai_rejected": [
@@ -3220,6 +3235,62 @@
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNFB5WDRQN2RoT2FUdWp5ZG03bUJVYUV6N0h6c2p6ZGpqYUdmQ2RkUURreXI0TG1OVUk3YmJaZlpqQmN6SUhxeGZGNU5aOEVNQ3ZoQ18wN29FeGpsU1JoX0hzUHd4N0U4eE1yS3ZBZVRGQ1FOTlVfSnk2NU9fb0taRTFQWHN2RVdpZU1zaGV3?oc=5",
       "fingerprint": "5a8ad482929b948c",
       "rejected_at": "2026-12-25T07:07:36.222099+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "fingerprint": "72c67c60d0aeae6a",
+      "rejected_at": "2026-12-25T11:07:04.258387+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "fingerprint": "d2ed69eaf3153d4c",
+      "rejected_at": "2026-12-25T11:07:04.258508+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNnlQN2M4NU93cG9JYW9wUnhvSnhwbHBsQ2FEaHk3OFRXTmo1OFhCbER0U0lqMERwSmZoYWpoVno5aE9WdzNHVHl3SVUxbnJSeVUydy1FbG5wR3RfNGMzRmRfUi1IV3ZRZjJ5MDZYSjNrLXMyOFlNc0dDeTRSb09tNzJDekRuTFNSdEhkeGMwYnA4eHlHcmJ6Rk81VWVsYnVTYTRTQlk4VQ?oc=5",
+      "fingerprint": "5bbc3f38403e9f20",
+      "rejected_at": "2026-12-25T11:07:04.258606+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSVRCVUxyRG1hcGd2UWJMVXBYNENuLWlVWnJRd0VuWXhfakcwWlJqRmNUcVFWM09KWWxnMENJSVhia1VKX2dQc1lfSDN4ZlZsdVhLMUJOWF9vajFvZEdEdUZSWGs3LTNBTHhKanR3eDY4cWJqTmRHVGRQRGtVOTBtdjRYMmR1a0h4aEtjSVM5bFFKX2dhdWt4OHVRV1hLZTlFM2Rnc2lLR1lpOWdGdVFfZzNlSQ?oc=5",
+      "fingerprint": "3cf73a26b4d23617",
+      "rejected_at": "2026-12-25T11:07:04.258694+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNekdoRV9Sdkh5YWFuYmRuRnRlQUVmWmVUWGlUdXdHdDhXQ1NZTTBpa0VoZFpYU2o5T2dVREYzY21SUi1vZ1lsN3Z4YkxaY1ZpYWVNd3pKZ0tvYnVPSG9aQ2VXZ01vQWRjQV9nNzlDSFR5Nk11MGc5ZUFzbEp4YXNiV2NnZllTdmpyZkhNbFNMd2R6MkMwOVZhV1VpVXI?oc=5",
+      "fingerprint": "9f74331e0bb4dae8",
+      "rejected_at": "2026-12-25T11:07:04.258800+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlJpSHBDNWxpbXk0UjR4THU2OEZxSm56VENOaHBBcWdfdWFrUTNDYm1OZkdBRmJzbHRhQm15WnNpcmtOZ2xBc0R3NEtuVk5VUWFaMG94c1V5bVVjXzQ4Q3FRN3VCY3JXTkNlUUkyV3g3ZHdWV3dkeC1NSFpGZTE3WXlHTG5fODlFRzcyM3E3M3c3SW4wVFBR?oc=5",
+      "fingerprint": "85a617f543f735b7",
+      "rejected_at": "2026-12-25T11:07:04.258887+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRV9PZnhNMTgzVmRSbTNwOWlVMkN6MEtoV19yS3lFQm54cE10OFM5RGtIMUdUdVJOaVpab0VPMkJ2c1Y0SWg0X2pSVThPb016d3ZUcWdHd1REaWRyeHNWSkV4ZmVJS0xKbXU0czZmTC1JaDhUMDN6S3VuT0pzaFkxMGFkY3NoNkRzeldWTnBPZw?oc=5",
+      "fingerprint": "89c97c742590dc2d",
+      "rejected_at": "2026-12-25T11:07:04.258975+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdTN5alo3azRYVTFfY0wtREQtMTNLOC1XR1VtZWRmZmdQOUhOS0VKNnY0cmlUamtBd3YzbDhNNWNzNnhSSUtYd3gxX0FVbXA3eEhJRXU4bXBUeU9fd2tjSm9qX2VJOFRYb0h3elhGRFpFRjRGM21lNDAyVVM3VXNQYlgtY1BqaHNyYmxSamI3cTNKSDBiTmdYZlhBX2ZWeGR0TWg5QWlDZDQtZjlzejRPd1JCS2RXdw?oc=5",
+      "fingerprint": "410bef91d5cf58d2",
+      "rejected_at": "2026-12-25T11:07:04.259060+07:00",
       "scope": "all",
       "ttl_hours": 36
     }
