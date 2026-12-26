@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-26T19:56:27.551684+07:00",
+  "last_run": "2026-12-27T01:06:21.963511+07:00",
   "daily_posts": {
     "2026-11-27": 2,
     "2026-11-28": 2,
@@ -3151,55 +3151,6 @@
   ],
   "ai_rejected": [
     {
-      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "fingerprint": "d2ed69eaf3153d4c",
-      "rejected_at": "2026-12-25T11:07:04.258508+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNnlQN2M4NU93cG9JYW9wUnhvSnhwbHBsQ2FEaHk3OFRXTmo1OFhCbER0U0lqMERwSmZoYWpoVno5aE9WdzNHVHl3SVUxbnJSeVUydy1FbG5wR3RfNGMzRmRfUi1IV3ZRZjJ5MDZYSjNrLXMyOFlNc0dDeTRSb09tNzJDekRuTFNSdEhkeGMwYnA4eHlHcmJ6Rk81VWVsYnVTYTRTQlk4VQ?oc=5",
-      "fingerprint": "5bbc3f38403e9f20",
-      "rejected_at": "2026-12-25T11:07:04.258606+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSVRCVUxyRG1hcGd2UWJMVXBYNENuLWlVWnJRd0VuWXhfakcwWlJqRmNUcVFWM09KWWxnMENJSVhia1VKX2dQc1lfSDN4ZlZsdVhLMUJOWF9vajFvZEdEdUZSWGs3LTNBTHhKanR3eDY4cWJqTmRHVGRQRGtVOTBtdjRYMmR1a0h4aEtjSVM5bFFKX2dhdWt4OHVRV1hLZTlFM2Rnc2lLR1lpOWdGdVFfZzNlSQ?oc=5",
-      "fingerprint": "3cf73a26b4d23617",
-      "rejected_at": "2026-12-25T11:07:04.258694+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNekdoRV9Sdkh5YWFuYmRuRnRlQUVmWmVUWGlUdXdHdDhXQ1NZTTBpa0VoZFpYU2o5T2dVREYzY21SUi1vZ1lsN3Z4YkxaY1ZpYWVNd3pKZ0tvYnVPSG9aQ2VXZ01vQWRjQV9nNzlDSFR5Nk11MGc5ZUFzbEp4YXNiV2NnZllTdmpyZkhNbFNMd2R6MkMwOVZhV1VpVXI?oc=5",
-      "fingerprint": "9f74331e0bb4dae8",
-      "rejected_at": "2026-12-25T11:07:04.258800+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlJpSHBDNWxpbXk0UjR4THU2OEZxSm56VENOaHBBcWdfdWFrUTNDYm1OZkdBRmJzbHRhQm15WnNpcmtOZ2xBc0R3NEtuVk5VUWFaMG94c1V5bVVjXzQ4Q3FRN3VCY3JXTkNlUUkyV3g3ZHdWV3dkeC1NSFpGZTE3WXlHTG5fODlFRzcyM3E3M3c3SW4wVFBR?oc=5",
-      "fingerprint": "85a617f543f735b7",
-      "rejected_at": "2026-12-25T11:07:04.258887+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRV9PZnhNMTgzVmRSbTNwOWlVMkN6MEtoV19yS3lFQm54cE10OFM5RGtIMUdUdVJOaVpab0VPMkJ2c1Y0SWg0X2pSVThPb016d3ZUcWdHd1REaWRyeHNWSkV4ZmVJS0xKbXU0czZmTC1JaDhUMDN6S3VuT0pzaFkxMGFkY3NoNkRzeldWTnBPZw?oc=5",
-      "fingerprint": "89c97c742590dc2d",
-      "rejected_at": "2026-12-25T11:07:04.258975+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdTN5alo3azRYVTFfY0wtREQtMTNLOC1XR1VtZWRmZmdQOUhOS0VKNnY0cmlUamtBd3YzbDhNNWNzNnhSSUtYd3gxX0FVbXA3eEhJRXU4bXBUeU9fd2tjSm9qX2VJOFRYb0h3elhGRFpFRjRGM21lNDAyVVM3VXNQYlgtY1BqaHNyYmxSamI3cTNKSDBiTmdYZlhBX2ZWeGR0TWg5QWlDZDQtZjlzejRPd1JCS2RXdw?oc=5",
-      "fingerprint": "410bef91d5cf58d2",
-      "rejected_at": "2026-12-25T11:07:04.259060+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE01aThPT2pfSkxBc0VOVGJ6eEVfNE5SVVdfOEFvMXRxR2pYcTZRby1tYVY4WlpUdVVtTDNIU29ZRXdxa1M1NUgzTTd0UVNpeS1rZEV4Q1Nzaw?oc=5",
       "fingerprint": "43c039d0eacb4999",
       "rejected_at": "2026-12-25T15:06:42.940138+07:00",
@@ -3373,6 +3324,55 @@
       "rejected_at": "2026-12-26T15:07:33.478158+07:00",
       "scope": "all",
       "ttl_hours": 36
+    },
+    {
+      "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "fingerprint": "264f227f9d872bd5",
+      "rejected_at": "2026-12-27T01:06:21.962877+07:00",
+      "scope": "hot_only",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUmwtT2xpTk8tR3F2V1ZRWEFyX094UEtPMFRldi05aExZUk13RUlPUGNDVDliX093VWVnbGFyWVF3MkxGOHJ2endiWHoyV3NmN2RUR3UwcXVTMnJxcmM4cExjSlFLbU16VlBfdmtPZXU3TllTQlZybDh4VTlfckltSzdEczhMR1UyR2p2a1NZaTZPZmhGWUhKT294Y2Y4cnVBTW55cXRmVGkzakFURkxV?oc=5",
+      "fingerprint": "7b7c6f2eae5f72ad",
+      "rejected_at": "2026-12-27T01:06:21.963051+07:00",
+      "scope": "hot_only",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbE5LLWlpYUJPdl9pdF8yU1hMSnROLW5Dc1ljelhZWmZpTkw3dThLY2xyU254UmJ0SzVheElYZVo0YUdJVDY2akhrNDYxQnVIckNlTWoydkxUSjBvd3d1OS1wQnd5dFJQeERoZGl4QzZlMXpBYXROazlwZkJWZzZ4QzZ3eDBBOWdPVDhYWWdCZFpZMHBYMjFNelFaU19GS1kzMUR1c25EVVNZSVpYeGRfcVNvTkllbDZuTGxtQ3NyTnA2bE1yNGFhVzU2UEdvTUJoZi1z?oc=5",
+      "fingerprint": "5625b1cedfcedaf8",
+      "rejected_at": "2026-12-27T01:06:21.963125+07:00",
+      "scope": "hot_only",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOalJZQTZBcWNyVXhoT1ZvQWJPcy1kdVJtNi1JRUptN0J5S09vbDZiMjVYaG9oWUpNaXZzLVNxUW00dktNcWFEVGdJS1UxYTdSNXlLRHhmelRTMk1CQ3BybmxKbzNYN0d4RXhrcG53c19wSWF4NmdFaGU3T0w0RE1kX1M0bTdWX0NFZGZGSE5CdHNMWWZvZm16eW14U3M1ejlJRkQwN2xZcVEzV2dTUVR0cQ?oc=5",
+      "fingerprint": "1b9c5c488fc8503d",
+      "rejected_at": "2026-12-27T01:06:21.963188+07:00",
+      "scope": "hot_only",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB2bHdkempQeGpVT3RKNmxYV19CcUgtejE0SVplSWM1T0NyOGdmb3d0bmN2aHB3QnFwR1lBNGJ4eVVwaXpFX3kyNGc1bTVKUDhONjhBZm1TZGhYbTRaWHc4a2U2OEtCMXpEWEpjREtlTTV2U2tqN0dlRA?oc=5",
+      "fingerprint": "3227d7aeaf85a08f",
+      "rejected_at": "2026-12-27T01:06:21.963239+07:00",
+      "scope": "hot_only",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUVBSVmtOTkVKLXdiV3gzbF9uZEhxRWIyc3E2Wm03RW1OWVg5X1JnXzFXcGtJY1EwX2JsZTBFS1pkeUF1a0NOVlFCdm1Wa2JkV0dJcmE5cGVvcVRCRWFMeGtVNTZaQTVhRlVJVndqd2ZMV3VCTW45RXBEQXdqZUhHNXRsc0FTVWkyZC1wZF9VWi0zencweGN4MWp6TdIBoAFBVV95cUxQTWJ2UjJTandSeTRERWlUeG1mNFhiMmFGajhfTDJmRmxrVmVfTHhXWXlqUFIyVTB6RUNWZThOSmh4V2hzT0N2Rmp0d3ZKN0EycVNQQm9LcFdqWm1LOVhnSXVaUXh3OGFGMkltcDJfa3liZjlDaU9rYy1pZ1FXMkxtT3lNV1hjckpEZnI3MjBrZC1lcHZ3UjhqRlozRjItV3Zu?oc=5",
+      "fingerprint": "cd02aca8d33ab4c2",
+      "rejected_at": "2026-12-27T01:06:21.963290+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "fingerprint": "1999536975102b53",
+      "rejected_at": "2026-12-27T01:06:21.963342+07:00",
+      "scope": "hot_only",
+      "ttl_hours": 6
     }
   ]
 }
