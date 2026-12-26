@@ -1,8 +1,7 @@
 {
   "version": 1,
-  "last_run": "2026-12-26T09:05:44.806537+07:00",
+  "last_run": "2026-12-26T11:07:48.878222+07:00",
   "daily_posts": {
-    "2026-11-26": 2,
     "2026-11-27": 2,
     "2026-11-28": 2,
     "2026-11-29": 2,
@@ -31,7 +30,8 @@
     "2026-12-22": 2,
     "2026-12-23": 2,
     "2026-12-24": 1,
-    "2026-12-25": 2
+    "2026-12-25": 2,
+    "2026-12-26": 1
   },
   "daily_hot_posts": {
     "2026-11-22": 2,
@@ -3122,6 +3122,20 @@
         "suspects",
         "#142"
       ]
+    },
+    {
+      "title": "Hãng thực phẩm Nhật Fujicco thông báo rò rỉ 2,43 triệu bản ghi dữ liệu khách hàng",
+      "link": "https://ceoeconomy.com/vi/article/japanese-food-maker-fujicco-says-breach-exposed-2-43-million-customer",
+      "source": "GNews VN Tan cong mang",
+      "score": 77,
+      "fingerprint": "aa16d84f6623fd9d",
+      "day": "2026-12-26",
+      "posted_at": "2026-12-26T11:07:48.877499+07:00",
+      "kind": "normal",
+      "keys": [
+        "economy",
+        "fujicco"
+      ]
     }
   ],
   "ai_rejected": [
@@ -3283,6 +3297,90 @@
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUnB0V2hyVkRaQ0dtdnIwdkFldkFtN0xUOG5HSTgwTC1vR3BvaE5RTEt4Ti1uYUVRTkd5R3dIU05DbjE2UUNwQjBZZ1p3Zl9Vb09yZHpYVnBNYXJWNS1lcXhnNlNleVNDSURKTEt3el96WUV6X2NkeS1pRDg2bWtISjRoc19kMExKdkZkQzBMRkJwZ3FiMHFN?oc=5",
       "fingerprint": "b4914e357eea93d3",
       "rejected_at": "2026-12-26T06:59:44.550718+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "fingerprint": "72c67c60d0aeae6a",
+      "rejected_at": "2026-12-26T11:07:48.877734+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUVBSVmtOTkVKLXdiV3gzbF9uZEhxRWIyc3E2Wm03RW1OWVg5X1JnXzFXcGtJY1EwX2JsZTBFS1pkeUF1a0NOVlFCdm1Wa2JkV0dJcmE5cGVvcVRCRWFMeGtVNTZaQTVhRlVJVndqd2ZMV3VCTW45RXBEQXdqZUhHNXRsc0FTVWkyZC1wZF9VWi0zencweGN4MWp6TdIBoAFBVV95cUxQTWJ2UjJTandSeTRERWlUeG1mNFhiMmFGajhfTDJmRmxrVmVfTHhXWXlqUFIyVTB6RUNWZThOSmh4V2hzT0N2Rmp0d3ZKN0EycVNQQm9LcFdqWm1LOVhnSXVaUXh3OGFGMkltcDJfa3liZjlDaU9rYy1pZ1FXMkxtT3lNV1hjckpEZnI3MjBrZC1lcHZ3UjhqRlozRjItV3Zu?oc=5",
+      "fingerprint": "cd02aca8d33ab4c2",
+      "rejected_at": "2026-12-26T11:07:48.877797+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+      "fingerprint": "b4fc86e0a32cb9fd",
+      "rejected_at": "2026-12-26T11:07:48.877838+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd2tWX2FQRzRIR2ZVaFpiVENHNzFyMnU2cnVTMkFvTmdlZTNydFFXRUgweVZ5RDNld2Zkdk9hdU9MZmVWakViYW1QcGFxYXlETjZrdjBQRzZIQjRfM1pudlVsaXJkb2hIUlB4LVBweGRYSVNqN0U2WVNOd0dUVGN0Nmc1S3pDejZCcVI1Y1IwcUlONlNOaFR5QzY4MHZkLVhoejVDb3JfenZKVEd2blpJUUhuQWR2WTBDZlAyeUY1Wmw?oc=5",
+      "fingerprint": "4acdeb44d18a45ef",
+      "rejected_at": "2026-12-26T11:07:48.877875+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "fingerprint": "cf624330d6cd6899",
+      "rejected_at": "2026-12-26T11:07:48.877911+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZmN4bXBTTEpmNmc3ZkNxTC14NVE2Sk9iVTQzVEhra29UUF9wQnhBNUJOOU4xX1NiZWNFZmktSGFLWnA0Zm5zUmM0dURrbk1DN1h2QU5Tdm1LQ2NRczdRUDQ2WDJCX0xFWmQ2WThQX09qZlk3dUNXa3pZb3ZWYW5OcE9ueE80N25QMzBqbU1qc3c4X0NWcWc?oc=5",
+      "fingerprint": "a4f587ff29cac3f8",
+      "rejected_at": "2026-12-26T11:07:48.877946+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVzRYckJyS0w2RFQtVTNSb2ktZFNoM202ZWZlWWp4WkVYRlBrWVJ2NGtCdHpZczE3a2k5S0hYNnVYaTA5cE00R0s2ZnJzRGtFT3I1WnFYQ19mTHQwZGhKNVNtd0t6YnpKczJ1S0s4WDVMMVRuSks1bXYyVFdBQXltZHMzRTR3RWtocW14M2YxS3BJUURacjd6VTZhNlNNcy1Vc29DdDZLVU92TTUtQmtPQjlnQ0VSQzZqTDNSOUVn?oc=5",
+      "fingerprint": "c8abfcb4cad98c71",
+      "rejected_at": "2026-12-26T11:07:48.877985+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSEh0VWJuMDI0Qnh0eWtNNm5YVDhDY1JTTGJVR0U1TXBzbi12UTJYWlRtZEZ2ZUVld2IxcEkxYW5oREZQd1ZkUE4waVZVUVZMQmN2TFJGMEFrYmhfbHhHY1QwVFRHaWVFaTVMSDY4a3pRc3RFcWtjNnpVdGlmdWNhTThOU0pubFU3ME5kYXdUOWFaWk9wakM3MGN4M1hHMEZLOUE?oc=5",
+      "fingerprint": "a76459d5b7cb961f",
+      "rejected_at": "2026-12-26T11:07:48.878022+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS1V6XzNiQ1ZzQ0k0bjh0VXZCN0pfQjVzMXpiZkJQM1FUYzJJQ3p0ODlBMUNWU2M2NXJRQnc1VndNaGdwNmhtWlpULXV2cllYbEZrMkRINmRuUm5YRkZaWTBQQzBrOG5WTnYwVWVKemk4UDRKSGJrYnBUZG81RVlzOFBVbkJmMGRxQ1ZHMFl0YkRyQnZrNVhaa3RnS2FWWEZTSUpSaWpB?oc=5",
+      "fingerprint": "21a93a9fe9cc2841",
+      "rejected_at": "2026-12-26T11:07:48.878057+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWkJjdEJOaXVwOVJtbXdMTzlFc3gwcHRodks4czVnS1JIRmpCSTZQVU5sVDNwUVU0ZmN5YzBaSnFOeTQtYXN1dWk2MHNSVTJlTkZKVDVrS1RybHJQNlV0WlBhYS1fb3VMLUs3Y3o1eGdVZndROC1hU1BTVkh3SE1KTFNaZGVPcXA1VXF1MjJqSkg2MV9UeERqOFFvODRWaEQybzdyb3JFU1dRQVRQRnlHdHBVSXVwb0NoajVuY2JESXQ5QdIBxwFBVV95cUxOMV9YZTNCZGJSaEdRTzNwVWgwcHk1MkE3ZTBXb2p5S3VCWmVOR1hUR1BCSWhPaV9SWUN5YUk2RGNacDh1MHNyZmZ5Y0lKMGxNNV9OaHhBLVJkblZtdEhkdTJPUVFlS1ktVk50N3R4TVFUMko5U0Q1WllhdWVoakdpRmkxT1pDRkp6bDUydmc0eG5Jd1ZVY0ZxdUNKbkxZQ2drMnRPQURydUw3RkpsY1dOaWg2b3hjTV81cFVYaXpXd2JFSzdYWm1j?oc=5",
+      "fingerprint": "a2e008d91b4d09a9",
+      "rejected_at": "2026-12-26T11:07:48.878091+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://thanhnien.vn/nhung-vu-tin-tac-tan-cong-gay-chan-dong-trong-nam-2026-185261223143142771.htm",
+      "fingerprint": "2580a2420d8a7969",
+      "rejected_at": "2026-12-26T11:07:48.878126+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYzVkeEhsNGZLdUhfRzlsVEtLMzhJSktUVUMtYXVuOGU5cnRvS094THFWbFZWbVdfbm5zOV91VVh4elZfTFFRNDVWd1ozb01Ta3R2MUVhTEhZbkpnUkc1MXBVbDRPNDRfUlJFaElKX2ZpTEI2OS1aemlOWVdPc1RqMV9NWTVTUy1ZQU43SklFZEJFcEhCcmhRT2JOT3pfYkpwZElVbmJ4dUdwajg?oc=5",
+      "fingerprint": "1eba2cf9de58a74f",
+      "rejected_at": "2026-12-26T11:07:48.878162+07:00",
       "scope": "all",
       "ttl_hours": 36
     }
