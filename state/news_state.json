@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-26T15:07:33.478276+07:00",
+  "last_run": "2026-12-26T19:05:34.928585+07:00",
   "daily_posts": {
     "2026-11-27": 2,
     "2026-11-28": 2,
@@ -3310,34 +3310,6 @@
       "rejected_at": "2026-12-26T06:59:44.550718+07:00",
       "scope": "all",
       "ttl_hours": 36
-    },
-    {
-      "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "fingerprint": "72c67c60d0aeae6a",
-      "rejected_at": "2026-12-26T11:07:48.877734+07:00",
-      "scope": "all",
-      "ttl_hours": 6
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUVBSVmtOTkVKLXdiV3gzbF9uZEhxRWIyc3E2Wm03RW1OWVg5X1JnXzFXcGtJY1EwX2JsZTBFS1pkeUF1a0NOVlFCdm1Wa2JkV0dJcmE5cGVvcVRCRWFMeGtVNTZaQTVhRlVJVndqd2ZMV3VCTW45RXBEQXdqZUhHNXRsc0FTVWkyZC1wZF9VWi0zencweGN4MWp6TdIBoAFBVV95cUxQTWJ2UjJTandSeTRERWlUeG1mNFhiMmFGajhfTDJmRmxrVmVfTHhXWXlqUFIyVTB6RUNWZThOSmh4V2hzT0N2Rmp0d3ZKN0EycVNQQm9LcFdqWm1LOVhnSXVaUXh3OGFGMkltcDJfa3liZjlDaU9rYy1pZ1FXMkxtT3lNV1hjckpEZnI3MjBrZC1lcHZ3UjhqRlozRjItV3Zu?oc=5",
-      "fingerprint": "cd02aca8d33ab4c2",
-      "rejected_at": "2026-12-26T11:07:48.877797+07:00",
-      "scope": "all",
-      "ttl_hours": 6
-    },
-    {
-      "link": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
-      "fingerprint": "b4fc86e0a32cb9fd",
-      "rejected_at": "2026-12-26T11:07:48.877838+07:00",
-      "scope": "all",
-      "ttl_hours": 6
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd2tWX2FQRzRIR2ZVaFpiVENHNzFyMnU2cnVTMkFvTmdlZTNydFFXRUgweVZ5RDNld2Zkdk9hdU9MZmVWakViYW1QcGFxYXlETjZrdjBQRzZIQjRfM1pudlVsaXJkb2hIUlB4LVBweGRYSVNqN0U2WVNOd0dUVGN0Nmc1S3pDejZCcVI1Y1IwcUlONlNOaFR5QzY4MHZkLVhoejVDb3JfenZKVEd2blpJUUhuQWR2WTBDZlAyeUY1Wmw?oc=5",
-      "fingerprint": "4acdeb44d18a45ef",
-      "rejected_at": "2026-12-26T11:07:48.877875+07:00",
-      "scope": "all",
-      "ttl_hours": 6
     },
     {
       "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
