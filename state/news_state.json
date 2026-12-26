@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-26T11:07:48.878222+07:00",
+  "last_run": "2026-12-26T15:07:33.478276+07:00",
   "daily_posts": {
     "2026-11-27": 2,
     "2026-11-28": 2,
@@ -31,7 +31,7 @@
     "2026-12-23": 2,
     "2026-12-24": 1,
     "2026-12-25": 2,
-    "2026-12-26": 1
+    "2026-12-26": 2
   },
   "daily_hot_posts": {
     "2026-11-22": 2,
@@ -3136,6 +3136,17 @@
         "economy",
         "fujicco"
       ]
+    },
+    {
+      "title": "Mã độc tấn công hệ thống, Bệnh viện Nguyễn Tri Phương phát 3 thông báo",
+      "link": "https://dantri.com.vn/suc-khoe/ma-doc-tan-cong-he-thong-benh-vien-nguyen-tri-phuong-phat-3-thong-bao-20261226112524707.htm",
+      "source": "GNews VN Ma doc Lua dao",
+      "score": 80,
+      "fingerprint": "22ae3011f0908933",
+      "day": "2026-12-26",
+      "posted_at": "2026-12-26T15:07:33.477293+07:00",
+      "kind": "normal",
+      "keys": []
     }
   ],
   "ai_rejected": [
@@ -3381,6 +3392,55 @@
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYzVkeEhsNGZLdUhfRzlsVEtLMzhJSktUVUMtYXVuOGU5cnRvS094THFWbFZWbVdfbm5zOV91VVh4elZfTFFRNDVWd1ozb01Ta3R2MUVhTEhZbkpnUkc1MXBVbDRPNDRfUlJFaElKX2ZpTEI2OS1aemlOWVdPc1RqMV9NWTVTUy1ZQU43SklFZEJFcEhCcmhRT2JOT3pfYkpwZElVbmJ4dUdwajg?oc=5",
       "fingerprint": "1eba2cf9de58a74f",
       "rejected_at": "2026-12-26T11:07:48.878162+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZDhzV1NVWTk3ejh2akptNlRkUlRqT200NVJYRVNzSzVPb2NiTVRfRHBfQndhTVNZM3o2YjVVaXhQbGVIVDR0ZWxtSWpmT2oxYlBlc1VsQmFrTHBmWDVlRnVnZTRSNkxkYU5pU1NHTTVwMHJIcVJ6ZTVRQWN2U2xHYUVveTlmaG0wakdwaktmczRIVkdMdzZLWlhZYTVNTEtXWHFvc3c2VXVCbGvSAbABQVVfeXFMUFIyVE9IZmJ2SF9hQTd1WXpzN255akw0NWtCLThLQXpBUzhLdENHMVY4QkdEbkJ0V1dWNVBSYnh1RDZSdzNjVEtmcXdFc21JQmdMSnYzSlBtbVNhcUlRMGdFWGNZTFFLeldHamx1V0FBVjZ3d0VuQmJMTjN2X0pmZXJLVUdOVlRfT21Ddk5Nenh5T0YteFZNT3hiSjhMNy1SNXNrbUxwanFCTXNBdmFKV0E?oc=5",
+      "fingerprint": "d29e9983cb8eb5da",
+      "rejected_at": "2026-12-26T15:07:33.477616+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRWJiSE0ybXVrd3IxRzQ4SGhYX280eUVtN2hmR2Y2dVB3TjlkTm5aVVhWQkVzYzdtLVFfY25SY1ZSVjRCRE05a2RRbWs0d09ONDk3ZzVsdEhETG92S2ZDWW9XcEp1ZlBwQmFPcXdZZTFRa2x5NTdFS1lqODJMMFJGNzlKOHktRnRYbndXWVQzME5QVW1JcGN4d3lZUlB2UQ?oc=5",
+      "fingerprint": "fed586e05c1b4c6f",
+      "rejected_at": "2026-12-26T15:07:33.477727+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPV01wLXhiSDFGM3dSQmNkLUtEVmZ2Nk40UWVyTklxMXVVWk5qM0VFZ1YxQ1lOQnJzOVRKdTdfR0FvRUZpeThHMzZtVHY2aUZvREJKRXBZaXNza19UTGZtUFpZSHZrMk4zQ1VBU0FqaGF4aHl3Y0ZRU2c1NjhTS2ZNMWZ5Wkprc0taS08tVklzWVU1M182VzBYSmthdXNuM0RzcXFRRTRZb3lKV2FaOGRXVXg5cVRSYllMdDRyR0phQQ?oc=5",
+      "fingerprint": "06ef4cc4d6a0dc21",
+      "rejected_at": "2026-12-26T15:07:33.477813+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "fingerprint": "884bed2031ef6ba3",
+      "rejected_at": "2026-12-26T15:07:33.477899+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZWVJT3dZS0hWdjE3UWZ0UUxyNnYyNDVZZGQ0QU9aYmpFMjI2ekZ6RzFZZ3A3dmNMQVhneVJ2bzFPeXZ6dGFYdHdESTNTcXE4SWd3Smx4WFoxOVl5QnRMeGQwbUZuOG1wQjNMNFJXRGZRaUZNZXJWRFNyM29jWjgybnY1Wm9fdkkxdFE?oc=5",
+      "fingerprint": "a1e77e327f941042",
+      "rejected_at": "2026-12-26T15:07:33.477984+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdzNfSmNEV2tyVXI1OGhMN2lNby1ZRlBDdFF0bE1QOGF1cVNqZzJEaEJHZFRIbGxrcTU3d2kybEdUNU5JNktURkNuM3ZEZnpzSUZBWEZkeEllUVBiajJwcm5ndHhCczY4cVFiNEFzVWN1R3FtaVcxWTJMYzl0MEl2OVZObmo2a2Z0QmtkU0c2V19TUHZNVWJYWGQzdkdmeTdCdkxEVVI5MFFmYndyUDJNTnpFOXF0ZjIt?oc=5",
+      "fingerprint": "b7bad48af3fbfbc2",
+      "rejected_at": "2026-12-26T15:07:33.478069+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZUl1NnhOdV9oc0JmYXNnZTZaeGhVT09NOHBlSVpxUVJkb0dldGI4RXhJOTF4ZTF1Rmw1cExlaWROcUNOQTBhT05PdzhjUXBoLVM3UDVmOHg4U3pkUkI4SEJoQUt6S1EwWFhJdnN4cGpxRm4xVHphcGd2c3UwZGRxV3hWdkNOdjQ?oc=5",
+      "fingerprint": "1eb59798b9e1b7f2",
+      "rejected_at": "2026-12-26T15:07:33.478158+07:00",
       "scope": "all",
       "ttl_hours": 36
     }
