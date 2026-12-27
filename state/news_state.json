@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-27T19:05:34.442095+07:00",
+  "last_run": "2026-12-28T01:06:10.221921+07:00",
   "daily_posts": {
     "2026-11-28": 2,
     "2026-11-29": 2,
@@ -3193,62 +3193,6 @@
   ],
   "ai_rejected": [
     {
-      "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-      "fingerprint": "cf624330d6cd6899",
-      "rejected_at": "2026-12-26T11:07:48.877911+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZmN4bXBTTEpmNmc3ZkNxTC14NVE2Sk9iVTQzVEhra29UUF9wQnhBNUJOOU4xX1NiZWNFZmktSGFLWnA0Zm5zUmM0dURrbk1DN1h2QU5Tdm1LQ2NRczdRUDQ2WDJCX0xFWmQ2WThQX09qZlk3dUNXa3pZb3ZWYW5OcE9ueE80N25QMzBqbU1qc3c4X0NWcWc?oc=5",
-      "fingerprint": "a4f587ff29cac3f8",
-      "rejected_at": "2026-12-26T11:07:48.877946+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVzRYckJyS0w2RFQtVTNSb2ktZFNoM202ZWZlWWp4WkVYRlBrWVJ2NGtCdHpZczE3a2k5S0hYNnVYaTA5cE00R0s2ZnJzRGtFT3I1WnFYQ19mTHQwZGhKNVNtd0t6YnpKczJ1S0s4WDVMMVRuSks1bXYyVFdBQXltZHMzRTR3RWtocW14M2YxS3BJUURacjd6VTZhNlNNcy1Vc29DdDZLVU92TTUtQmtPQjlnQ0VSQzZqTDNSOUVn?oc=5",
-      "fingerprint": "c8abfcb4cad98c71",
-      "rejected_at": "2026-12-26T11:07:48.877985+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSEh0VWJuMDI0Qnh0eWtNNm5YVDhDY1JTTGJVR0U1TXBzbi12UTJYWlRtZEZ2ZUVld2IxcEkxYW5oREZQd1ZkUE4waVZVUVZMQmN2TFJGMEFrYmhfbHhHY1QwVFRHaWVFaTVMSDY4a3pRc3RFcWtjNnpVdGlmdWNhTThOU0pubFU3ME5kYXdUOWFaWk9wakM3MGN4M1hHMEZLOUE?oc=5",
-      "fingerprint": "a76459d5b7cb961f",
-      "rejected_at": "2026-12-26T11:07:48.878022+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS1V6XzNiQ1ZzQ0k0bjh0VXZCN0pfQjVzMXpiZkJQM1FUYzJJQ3p0ODlBMUNWU2M2NXJRQnc1VndNaGdwNmhtWlpULXV2cllYbEZrMkRINmRuUm5YRkZaWTBQQzBrOG5WTnYwVWVKemk4UDRKSGJrYnBUZG81RVlzOFBVbkJmMGRxQ1ZHMFl0YkRyQnZrNVhaa3RnS2FWWEZTSUpSaWpB?oc=5",
-      "fingerprint": "21a93a9fe9cc2841",
-      "rejected_at": "2026-12-26T11:07:48.878057+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWkJjdEJOaXVwOVJtbXdMTzlFc3gwcHRodks4czVnS1JIRmpCSTZQVU5sVDNwUVU0ZmN5YzBaSnFOeTQtYXN1dWk2MHNSVTJlTkZKVDVrS1RybHJQNlV0WlBhYS1fb3VMLUs3Y3o1eGdVZndROC1hU1BTVkh3SE1KTFNaZGVPcXA1VXF1MjJqSkg2MV9UeERqOFFvODRWaEQybzdyb3JFU1dRQVRQRnlHdHBVSXVwb0NoajVuY2JESXQ5QdIBxwFBVV95cUxOMV9YZTNCZGJSaEdRTzNwVWgwcHk1MkE3ZTBXb2p5S3VCWmVOR1hUR1BCSWhPaV9SWUN5YUk2RGNacDh1MHNyZmZ5Y0lKMGxNNV9OaHhBLVJkblZtdEhkdTJPUVFlS1ktVk50N3R4TVFUMko5U0Q1WllhdWVoakdpRmkxT1pDRkp6bDUydmc0eG5Jd1ZVY0ZxdUNKbkxZQ2drMnRPQURydUw3RkpsY1dOaWg2b3hjTV81cFVYaXpXd2JFSzdYWm1j?oc=5",
-      "fingerprint": "a2e008d91b4d09a9",
-      "rejected_at": "2026-12-26T11:07:48.878091+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://thanhnien.vn/nhung-vu-tin-tac-tan-cong-gay-chan-dong-trong-nam-2026-185261223143142771.htm",
-      "fingerprint": "2580a2420d8a7969",
-      "rejected_at": "2026-12-26T11:07:48.878126+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYzVkeEhsNGZLdUhfRzlsVEtLMzhJSktUVUMtYXVuOGU5cnRvS094THFWbFZWbVdfbm5zOV91VVh4elZfTFFRNDVWd1ozb01Ta3R2MUVhTEhZbkpnUkc1MXBVbDRPNDRfUlJFaElKX2ZpTEI2OS1aemlOWVdPc1RqMV9NWTVTUy1ZQU43SklFZEJFcEhCcmhRT2JOT3pfYkpwZElVbmJ4dUdwajg?oc=5",
-      "fingerprint": "1eba2cf9de58a74f",
-      "rejected_at": "2026-12-26T11:07:48.878162+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZDhzV1NVWTk3ejh2akptNlRkUlRqT200NVJYRVNzSzVPb2NiTVRfRHBfQndhTVNZM3o2YjVVaXhQbGVIVDR0ZWxtSWpmT2oxYlBlc1VsQmFrTHBmWDVlRnVnZTRSNkxkYU5pU1NHTTVwMHJIcVJ6ZTVRQWN2U2xHYUVveTlmaG0wakdwaktmczRIVkdMdzZLWlhZYTVNTEtXWHFvc3c2VXVCbGvSAbABQVVfeXFMUFIyVE9IZmJ2SF9hQTd1WXpzN255akw0NWtCLThLQXpBUzhLdENHMVY4QkdEbkJ0V1dWNVBSYnh1RDZSdzNjVEtmcXdFc21JQmdMSnYzSlBtbVNhcUlRMGdFWGNZTFFLeldHamx1V0FBVjZ3d0VuQmJMTjN2X0pmZXJLVUdOVlRfT21Ddk5Nenh5T0YteFZNT3hiSjhMNy1SNXNrbUxwanFCTXNBdmFKV0E?oc=5",
       "fingerprint": "d29e9983cb8eb5da",
       "rejected_at": "2026-12-26T15:07:33.477616+07:00",
@@ -3415,6 +3359,27 @@
       "rejected_at": "2026-12-27T13:07:32.007201+07:00",
       "scope": "all",
       "ttl_hours": 36
+    },
+    {
+      "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "fingerprint": "79b325acb885eb00",
+      "rejected_at": "2026-12-28T01:06:10.221674+07:00",
+      "scope": "hot_only",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON2hyUTNBTkhKRktxWnNpdFctUGNEaGtlZnNHejA3d2dMVEROaW9vNm5mOGE5YTFJRzd5TUEtLS04Vk53dmdaelZZUmdpcXNWZnhEcHZGaEtRbWxDTVlYOFlTNGFHQzB1R0c1TFRkTmdVbjdtTGE1clhPdFVxVWZ3TUtzQ2NkbkVEZ2ZuMXJ4NndwTnBOZ2Q4bXp3?oc=5",
+      "fingerprint": "6d7573e640f01f05",
+      "rejected_at": "2026-12-28T01:06:10.221817+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZnBrM1Bzd2d0cUlYQk9xZTlaNkdaWTlKOWJDSzd3TnRPWHhpR2JLUWtPdWtrem5DZHVMbkM5TG5XWDkwUUxMQjRzTDdCaXQtR3FQTkxmbmlJdTNXMDdTQTJDUkcwODF2MFY2Z3RiQm1LRC1Cd1RxRWI3aUJqWGV4TFBZb2UzU2ZvelFFZm9IU3Z5d2RoaFBBVFRB?oc=5",
+      "fingerprint": "da8361690538ebd1",
+      "rejected_at": "2026-12-28T01:06:10.221867+07:00",
+      "scope": "hot_only",
+      "ttl_hours": 6
     }
   ]
 }
