@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-28T01:51:57.785130+07:00",
+  "last_run": "2026-12-28T03:06:12.444879+07:00",
   "daily_posts": {
     "2026-11-28": 2,
     "2026-11-29": 2,
@@ -3392,6 +3392,13 @@
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdVR3UEpPTDBqYmpsWm5wMmVEVGNPbkNUY3ZkM2VoU2NPSlhRbEtCS1o1ekJTRGdKTWtENG9YZjZoMXZXMVZ0UFRTZ1FuSDk4YUZQSGlDTGdyU2xJTHU2Y1MwOFdVaWhWVVp2ME54UnhBTFE5RFQyNTRwUjdOQnZWMzVWbUlCTEM0N2lyYmRyXzBuMmEwY0daRHhrTzlnamszVEJOQy1VaFBrZGEx?oc=5",
       "fingerprint": "0eade4fbd86881fa",
       "rejected_at": "2026-12-28T01:51:57.784975+07:00",
+      "scope": "hot_only",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY2N2WGhqaGNMTXNOdWVZRFFYZUpxeUs5d01xR3B0QzV0YlFaa1JURXFMczdfSUR3cndiQU5Ia2FUb1J6M2FsMUNyaXdSSllEMTlWMEktLUtyb0I2LU50alhmNzZDVVhrUHhTazJ2LUUzUVpXcTFJb1pPNnQyU0ltZ0VPM0NXYlZ0blFFcXJjUVRGYlhKc1pIVmF0SFNQYXFQQjVXTVBGLXJSUQ?oc=5",
+      "fingerprint": "4b144df1ab38edb8",
+      "rejected_at": "2026-12-28T03:06:12.444758+07:00",
       "scope": "hot_only",
       "ttl_hours": 6
     }
