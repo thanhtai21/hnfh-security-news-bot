@@ -1,8 +1,7 @@
 {
   "version": 1,
-  "last_run": "2026-12-28T05:06:12.917720+07:00",
+  "last_run": "2026-12-28T06:49:42.975074+07:00",
   "daily_posts": {
-    "2026-11-28": 2,
     "2026-11-29": 2,
     "2026-11-30": 2,
     "2026-12-01": 2,
@@ -31,7 +30,8 @@
     "2026-12-24": 1,
     "2026-12-25": 2,
     "2026-12-26": 2,
-    "2026-12-27": 1
+    "2026-12-27": 1,
+    "2026-12-28": 1
   },
   "daily_hot_posts": {
     "2026-11-24": 1,
@@ -3189,6 +3189,19 @@
       "posted_at": "2026-12-27T13:07:32.006718+07:00",
       "kind": "normal",
       "keys": []
+    },
+    {
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "source": "BleepingComputer",
+      "score": 96,
+      "fingerprint": "79b325acb885eb00",
+      "day": "2026-12-28",
+      "posted_at": "2026-12-28T06:49:42.974641+07:00",
+      "kind": "normal",
+      "keys": [
+        "vodafone"
+      ]
     }
   ],
   "ai_rejected": [
@@ -3359,6 +3372,55 @@
       "rejected_at": "2026-12-28T05:06:12.917485+07:00",
       "scope": "hot_only",
       "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNejRtdzJBWmFMQndKM1ZXdWNVWVVxb21qS2pQMnhkRXN2MEJsZmlwQzhCV0dPVnlaTmpscXlyUnd0RW9CbE1ZQXBsNkRuaHZybU1kUXlCcTVnS0NkSlQ1clpsa1p0TG9lTVdzVVdlZTN1ODNtUzVEWHBDNHdjWkpRcmFR?oc=5",
+      "fingerprint": "e53c1aab7536897f",
+      "rejected_at": "2026-12-28T06:49:42.974816+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZUJqSnh1VVRxX3o3R1R3bkdIN1hUNlJINGZrRFRsRl9JNmc3TEtqY2Z4TDk2MXc1MHF2SlRHU0xHdjZBVEVBNGdGU3RUeHpVYnU4Z25yd1kzN1V2OHJtN1R3eEExdnRaelZ4dlhSWXdKM1g5RmpZZ0xua0dUdlZKTVhuNFJjN05waXNLNEtSaE94b1VV?oc=5",
+      "fingerprint": "235f91e5df4f3276",
+      "rejected_at": "2026-12-28T06:49:42.974868+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPb00teW5HV0xqWjJtQ08yXy0yNlFneExFVnlQX2pOZHl0WjVqTVAzSlZJaWI5Tm9TLU1lU3V6TGowSzNHVnJNdUlNNXpMMmJtaHA1bTFiMl9rS0lxeVpCYjZrTVFnWW9ZZmU3U2c2VW1uTFpSc1lLbW5Qd3hkUFdwakVtQ1NTeXFyNEhQdXZ5dkVFY0pKbVIySFJhRlZPSmVuVGMtMFhmMHp3MlRsZG4xRE9XblcyZ0UwSElDWjR3?oc=5",
+      "fingerprint": "b3d011b44f4fd724",
+      "rejected_at": "2026-12-28T06:49:42.974901+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQb2l3UUk4dmxvZXJuSXY1QldqdFZkU2FYU2J0UXhyeWROam9NSTVqdWQyQmh6NmE1OEdpT1l2REtfRUpkMnBtSjZMbjhQMTdPWEtQYnBMU2ZJaGZ3TFJEc3B1R1FJdThEZC1UalY5bFlDODktbXhPQmQ5QnlDVFM4R3kzSkdCb1lVY0VtS1R3dEpGa2JSYlpr?oc=5",
+      "fingerprint": "f37a382593293461",
+      "rejected_at": "2026-12-28T06:49:42.974932+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYmRxMkNvYjZ4X0h1UER6OUZQVDFYNVdhd1g5SWVFZ01BYnVUekQ3OUd0R0lOOEN1aUhrMGgtNzQzdFZiX1oxMWJMRWRxZFhvRWhVX05GUlVPNGk4X1NEdVFzTjFSZlVEYVdQbjZiV1RacG1WS1J6MVZnbERpTnI5REttcy1WT2lKak1uY0lCS0YxRmgzTmp4ZGJQREw?oc=5",
+      "fingerprint": "c06b0924b3dd5ff7",
+      "rejected_at": "2026-12-28T06:49:42.974962+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc1ZuRkhLajZZOVpuZEFSU1Rqd2U1ZHFQbzU0Q0VaeDFSRWdsUkdhZDYwZzVSOGVKVXdLR0ltVl9rTWw1RC05eHlNMzRkTnFpZWhseTV4OEV1RFhvWnUzMURMU3BKamxKeXNKeTlYYVg0eHAyWFN3Q2kwSzM0c0xINjlycDk3RGlvMTBSTWNwMXNrMWltQnc?oc=5",
+      "fingerprint": "63c610ce09560af9",
+      "rejected_at": "2026-12-28T06:49:42.974991+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZl9YRDlXS25DdnZycktqcmFZN2NxMG0xMkVlRHg0UlpRZGxERmtYZmU4emFaZGZsb2tGVi1NUjZNbnk2VDhIZ1N2VjdRTDlnOEJ5U1luSHVVWE9CNVZlT3d5Z0ZWUTVfVm4wSEdldVZEZVJrV2oyZnNQVFI4ZENHbzJXN0ZYNGM4bjREa2JuNjhUWXhELU52Vkc0YjNOTVF1WDdtbHNCNmNoS0hZbnFMMGVB?oc=5",
+      "fingerprint": "4631d74dd6ddaeb4",
+      "rejected_at": "2026-12-28T06:49:42.975023+07:00",
+      "scope": "all",
+      "ttl_hours": 36
     }
   ]
 }
