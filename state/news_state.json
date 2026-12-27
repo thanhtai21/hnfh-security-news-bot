@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-27T05:06:24.279965+07:00",
+  "last_run": "2026-12-27T09:07:54.693782+07:00",
   "daily_posts": {
     "2026-11-27": 2,
     "2026-11-28": 2,
@@ -63,7 +63,7 @@
     "2026-12-24": 2,
     "2026-12-25": 1,
     "2026-12-26": 2,
-    "2026-12-27": 1
+    "2026-12-27": 2
   },
   "posts": [
     {
@@ -3164,6 +3164,20 @@
         "@binance",
         "@coinbase"
       ]
+    },
+    {
+      "title": "Bệnh viện ở TPHCM phải tạm ngưng nhận bệnh nhân vì bị mã độc tấn công",
+      "link": "https://cafef.vn/benh-vien-o-tphcm-phai-tam-ngung-nhan-benh-nhan-vi-bi-ma-doc-tan-cong-188261226213322395.chn",
+      "source": "GNews VN Ma doc Lua dao",
+      "score": 80,
+      "fingerprint": "7b7c6f2eae5f72ad",
+      "day": "2026-12-27",
+      "posted_at": "2026-12-27T09:07:54.692818+07:00",
+      "kind": "hot",
+      "keys": [
+        "cafef",
+        "tphcm"
+      ]
     }
   ],
   "ai_rejected": [
@@ -3301,88 +3315,60 @@
       "ttl_hours": 36
     },
     {
-      "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-      "fingerprint": "264f227f9d872bd5",
-      "rejected_at": "2026-12-27T01:06:21.962877+07:00",
-      "scope": "hot_only",
-      "ttl_hours": 6
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUmwtT2xpTk8tR3F2V1ZRWEFyX094UEtPMFRldi05aExZUk13RUlPUGNDVDliX093VWVnbGFyWVF3MkxGOHJ2endiWHoyV3NmN2RUR3UwcXVTMnJxcmM4cExjSlFLbU16VlBfdmtPZXU3TllTQlZybDh4VTlfckltSzdEczhMR1UyR2p2a1NZaTZPZmhGWUhKT294Y2Y4cnVBTW55cXRmVGkzakFURkxV?oc=5",
-      "fingerprint": "7b7c6f2eae5f72ad",
-      "rejected_at": "2026-12-27T01:06:21.963051+07:00",
-      "scope": "hot_only",
-      "ttl_hours": 6
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbE5LLWlpYUJPdl9pdF8yU1hMSnROLW5Dc1ljelhZWmZpTkw3dThLY2xyU254UmJ0SzVheElYZVo0YUdJVDY2akhrNDYxQnVIckNlTWoydkxUSjBvd3d1OS1wQnd5dFJQeERoZGl4QzZlMXpBYXROazlwZkJWZzZ4QzZ3eDBBOWdPVDhYWWdCZFpZMHBYMjFNelFaU19GS1kzMUR1c25EVVNZSVpYeGRfcVNvTkllbDZuTGxtQ3NyTnA2bE1yNGFhVzU2UEdvTUJoZi1z?oc=5",
-      "fingerprint": "5625b1cedfcedaf8",
-      "rejected_at": "2026-12-27T01:06:21.963125+07:00",
-      "scope": "hot_only",
-      "ttl_hours": 6
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOalJZQTZBcWNyVXhoT1ZvQWJPcy1kdVJtNi1JRUptN0J5S09vbDZiMjVYaG9oWUpNaXZzLVNxUW00dktNcWFEVGdJS1UxYTdSNXlLRHhmelRTMk1CQ3BybmxKbzNYN0d4RXhrcG53c19wSWF4NmdFaGU3T0w0RE1kX1M0bTdWX0NFZGZGSE5CdHNMWWZvZm16eW14U3M1ejlJRkQwN2xZcVEzV2dTUVR0cQ?oc=5",
-      "fingerprint": "1b9c5c488fc8503d",
-      "rejected_at": "2026-12-27T01:06:21.963188+07:00",
-      "scope": "hot_only",
-      "ttl_hours": 6
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB2bHdkempQeGpVT3RKNmxYV19CcUgtejE0SVplSWM1T0NyOGdmb3d0bmN2aHB3QnFwR1lBNGJ4eVVwaXpFX3kyNGc1bTVKUDhONjhBZm1TZGhYbTRaWHc4a2U2OEtCMXpEWEpjREtlTTV2U2tqN0dlRA?oc=5",
-      "fingerprint": "3227d7aeaf85a08f",
-      "rejected_at": "2026-12-27T01:06:21.963239+07:00",
-      "scope": "hot_only",
-      "ttl_hours": 6
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUVBSVmtOTkVKLXdiV3gzbF9uZEhxRWIyc3E2Wm03RW1OWVg5X1JnXzFXcGtJY1EwX2JsZTBFS1pkeUF1a0NOVlFCdm1Wa2JkV0dJcmE5cGVvcVRCRWFMeGtVNTZaQTVhRlVJVndqd2ZMV3VCTW45RXBEQXdqZUhHNXRsc0FTVWkyZC1wZF9VWi0zencweGN4MWp6TdIBoAFBVV95cUxQTWJ2UjJTandSeTRERWlUeG1mNFhiMmFGajhfTDJmRmxrVmVfTHhXWXlqUFIyVTB6RUNWZThOSmh4V2hzT0N2Rmp0d3ZKN0EycVNQQm9LcFdqWm1LOVhnSXVaUXh3OGFGMkltcDJfa3liZjlDaU9rYy1pZ1FXMkxtT3lNV1hjckpEZnI3MjBrZC1lcHZ3UjhqRlozRjItV3Zu?oc=5",
-      "fingerprint": "cd02aca8d33ab4c2",
-      "rejected_at": "2026-12-27T01:06:21.963290+07:00",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUzhzMnl2US05MDhfRHpIMGs1Qll4d0ZpUjQyRXp3OFhpblNjR29KTkVnNzZ6TnU5MlZjUXBVU2lwQzNxNExBTFp4ZjhVVDh6T2tOU3MtM0Z4UWJhRkRDenpUbGozaXZzUF9Qc3M2RTZqMG9uY2FNNlNMOExDV0c4ZWQ4MUhWTU1UZlRtZnVseUtIdm9lSEZYRmRObjk0bTZJOWZ5N05B?oc=5",
+      "fingerprint": "cc9afd6a3ffc581b",
+      "rejected_at": "2026-12-27T09:07:54.693105+07:00",
       "scope": "all",
-      "ttl_hours": 6
+      "ttl_hours": 36
     },
     {
-      "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "fingerprint": "1999536975102b53",
-      "rejected_at": "2026-12-27T01:06:21.963342+07:00",
-      "scope": "hot_only",
-      "ttl_hours": 6
-    },
-    {
-      "link": "https://thanhnien.vn/san-tien-so-lon-nhat-nuoc-my-coinbase-bi-hack-vao-ngay-giang-sinh-185261226171326395.htm",
-      "fingerprint": "e7ce561bc5e106f1",
-      "rejected_at": "2026-12-27T01:51:00.853356+07:00",
-      "scope": "hot_only",
-      "ttl_hours": 6
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVVRDQzlLeldDMG5DYkxuODlLMkZCQk9GcXpIdHhTQnJXSVdrNWxSaGkzREhSLXVvM2E2UWo0S1dGVkFTVF9ZdXNIRElDeDN3SHhjZzlBTV9mbWZ2d2Q5cGpYTE1wQmI4dUdGcEhfbWN5SGV5RlNpNFpsWTBXUjBxZlUtbVk0Mko4RzNwTE9QYm5fWG51dnFlT2w1dEhLUW40VUJ0Z2FUUQ?oc=5",
-      "fingerprint": "419424e36245b0c1",
-      "rejected_at": "2026-12-27T01:51:00.853455+07:00",
-      "scope": "hot_only",
-      "ttl_hours": 6
-    },
-    {
-      "link": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
-      "fingerprint": "b4fc86e0a32cb9fd",
-      "rejected_at": "2026-12-27T01:51:00.853496+07:00",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZENIdE1tWnRLckg2OVdoa2NyRy13U1pDR0cyT01RMW01MlM4ZXFydWpaVmxibXV3LXFpd05lY2tkTEVFeDRXb2FrWm00OXFtUnN4U3lQVWFGZGRGMEEtajdFNmY2LVhIdVhabVh3VW05ZXFDcnFzTHlvQjRxSGVDQWl1M0JvcmtKbDdxd0VWbVM2dmhaT3YwaFdsbm9sNC1IRm1OeDZiaVhNRUxocGJDd0ZnbmJ4Qnk0RzFSSHZYcw?oc=5",
+      "fingerprint": "699f3743297562c1",
+      "rejected_at": "2026-12-27T09:07:54.693208+07:00",
       "scope": "all",
-      "ttl_hours": 6
+      "ttl_hours": 36
     },
     {
-      "link": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
-      "fingerprint": "d430adc656856af9",
-      "rejected_at": "2026-12-27T03:06:30.375132+07:00",
-      "scope": "hot_only",
-      "ttl_hours": 6
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbHo3SkVCVndTeFk5SExULVJ2NS01M2VTX3A1Mk54M0JueWZCRFBCYjhYZ3dSTWNaNWpyVlVKZGE2T2VaZ1RWWDROczNSWW5yMHFmZ2w4dElaaHJjTXFJSnc5aUFjUzhCV1FtMkhYbUlJVWpJN3ljQjRsTHNka2RvdFFORVFOMUtubW8waEU4TQ?oc=5",
+      "fingerprint": "4a6d391dd5281de9",
+      "rejected_at": "2026-12-27T09:07:54.693304+07:00",
+      "scope": "all",
+      "ttl_hours": 36
     },
     {
-      "link": "https://dantri.com.vn/cong-nghe/san-tien-so-lon-cua-my-bi-tan-cong-nghi-that-thoat-hang-chuc-trieu-usd-20261226162616096.htm",
-      "fingerprint": "d36e100d05878356",
-      "rejected_at": "2026-12-27T03:06:30.375283+07:00",
-      "scope": "hot_only",
-      "ttl_hours": 6
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQzJ4R21CbmtHcXA2bmVNVFlIZjVGWmkydFN4TkNibnEzbHk1cEJBZ1VjbHJuT0VwdlRnakNQdFRqaUh5ZEZYN1VBcmItTW15cnNlVXJtVzAxUy1tVUNCVzZsUWRZNXhBeDhWcjcwN19XSkFQZGZhQV8xNW9Ma2RfNjE1S0Qtd1puTkF5X1ppTElnT3lEMkUzN3FtNW5FekluMHQtcw?oc=5",
+      "fingerprint": "720540ba9919220b",
+      "rejected_at": "2026-12-27T09:07:54.693378+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbk1SWWVqTEN4dC11MTZmSGxHYTBBcUtDSGwxbzhBSnNVUWZnYVYxSnNBNEhKZGRjQ3hQSTd6UlF1NVMzN012cFBOU2NkYnFnQWVFWFJrVXB5c3UwRVZ5bUZ4c2t1a0NOMGdkUmNZWnNQdVhhNGlQYzFuTVZKd3IwZXpjbUhDYTlOWTEwUk5kRmo1bFU5?oc=5",
+      "fingerprint": "d4b728941f6e8f33",
+      "rejected_at": "2026-12-27T09:07:54.693448+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbGZEQkVRNTdkTW1PcUJmd1lCYUtrNzdEQUxwYVpIbERwRTl2YzR4bU9hc1ZmeHZDaEsyMFFCakpQeVl1UDItR3JNNkVUSE9pY05fbGtxTEZ4SXFVQUFSZXRoWHR2ZmtFVlpmWVBlU1c2cXJGX2x6dm5FQ1hYR1NPS1lwcTBNS015WUhuX0NXczN4ZEF6WXBhZ01IQ0xUYVVhQU1DQTROeWIyVDRDTW5XR3VZS1JsM3RkOHlneF9xMlBxbHlQakhQS1p3?oc=5",
+      "fingerprint": "0ddff5708aac2df1",
+      "rejected_at": "2026-12-27T09:07:54.693518+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0g1RXBBVk8wVHFHNmxSdWxzSkRHb1lSVFF6MlVfVWNabzB2cFlHalBMN0FGU1JRNzdoT2ZwYkpwU3psRmF0WXJJXzRhRUpTY1psTmxTbXRFczdvT1BLTEFMUkJRWUdndUVVQzNOaXRuMVpFckRMVlk0dnFnTHBIbHV4bU9zTndpQVhSdWIxalN3b1o0eF9pMw?oc=5",
+      "fingerprint": "cfd9d718503f7a69",
+      "rejected_at": "2026-12-27T09:07:54.693593+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://vnexpress.net/cac-nuoc-chuan-bi-cho-kich-ban-72-gio-mat-ket-noi-5159609.html",
+      "fingerprint": "9f26d6b3e9bc9026",
+      "rejected_at": "2026-12-27T09:07:54.693663+07:00",
+      "scope": "all",
+      "ttl_hours": 36
     }
   ]
 }
