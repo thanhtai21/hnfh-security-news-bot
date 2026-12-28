@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-28T13:07:10.584921+07:00",
+  "last_run": "2026-12-28T17:06:29.528416+07:00",
   "daily_posts": {
     "2026-11-29": 2,
     "2026-11-30": 2,
@@ -34,7 +34,6 @@
     "2026-12-28": 2
   },
   "daily_hot_posts": {
-    "2026-11-24": 1,
     "2026-11-25": 2,
     "2026-11-26": 2,
     "2026-11-27": 1,
@@ -63,7 +62,8 @@
     "2026-12-24": 2,
     "2026-12-25": 1,
     "2026-12-26": 2,
-    "2026-12-27": 2
+    "2026-12-27": 2,
+    "2026-12-28": 1
   },
   "posts": [
     {
@@ -3213,6 +3213,19 @@
       "posted_at": "2026-12-28T13:07:10.584427+07:00",
       "kind": "normal",
       "keys": []
+    },
+    {
+      "title": "Ngân hàng lớn nhất Malaysia bị tấn công mạng: 4,5 tỷ đồng bị chuyển trái phép, hơn 1.000 khách hàng bị ảnh hưởng",
+      "link": "https://nguoiquansat.vn/ngan-hang-lon-nhat-malaysia-bi-tan-cong-mang-4-5-ty-dong-bi-chuyen-trai-phep-hon-1-000-khach-hang-bi-anh-huong-335658.html",
+      "source": "GNews VN Tan cong mang",
+      "score": 83,
+      "fingerprint": "ac403a0f3138e8f9",
+      "day": "2026-12-28",
+      "posted_at": "2026-12-28T17:06:29.528114+07:00",
+      "kind": "hot",
+      "keys": [
+        "malaysia"
+      ]
     }
   ],
   "ai_rejected": [
@@ -3383,27 +3396,6 @@
       "rejected_at": "2026-12-28T06:49:42.975023+07:00",
       "scope": "all",
       "ttl_hours": 36
-    },
-    {
-      "link": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "fingerprint": "344ff85c992aa051",
-      "rejected_at": "2026-12-28T11:06:11.983198+07:00",
-      "scope": "all",
-      "ttl_hours": 6
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON2hyUTNBTkhKRktxWnNpdFctUGNEaGtlZnNHejA3d2dMVEROaW9vNm5mOGE5YTFJRzd5TUEtLS04Vk53dmdaelZZUmdpcXNWZnhEcHZGaEtRbWxDTVlYOFlTNGFHQzB1R0c1TFRkTmdVbjdtTGE1clhPdFVxVWZ3TUtzQ2NkbkVEZ2ZuMXJ4NndwTnBOZ2Q4bXp3?oc=5",
-      "fingerprint": "6d7573e640f01f05",
-      "rejected_at": "2026-12-28T11:06:11.983312+07:00",
-      "scope": "all",
-      "ttl_hours": 6
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZnBrM1Bzd2d0cUlYQk9xZTlaNkdaWTlKOWJDSzd3TnRPWHhpR2JLUWtPdWtrem5DZHVMbkM5TG5XWDkwUUxMQjRzTDdCaXQtR3FQTkxmbmlJdTNXMDdTQTJDUkcwODF2MFY2Z3RiQm1LRC1Cd1RxRWI3aUJqWGV4TFBZb2UzU2ZvelFFZm9IU3Z5d2RoaFBBVFRB?oc=5",
-      "fingerprint": "da8361690538ebd1",
-      "rejected_at": "2026-12-28T11:06:11.983357+07:00",
-      "scope": "hot_only",
-      "ttl_hours": 6
     },
     {
       "link": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
