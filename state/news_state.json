@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-29T01:06:22.086631+07:00",
+  "last_run": "2026-12-29T01:59:25.299964+07:00",
   "daily_posts": {
     "2026-11-29": 2,
     "2026-11-30": 2,
@@ -3229,55 +3229,6 @@
     }
   ],
   "ai_rejected": [
-    {
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSDNyd2E4ZzEtbWNYOXVHQV9GbXA3ajJIZHZYLTlGY3lJQUZBMFNQWVZrWEVRYzB4OFhCMkJDem5DTjdQM0RlWTJmVy1LelRVclA2NzNqR2RYMXByblhuNTdXUkh6cTRfM3lZMHFiN3Zza21FRXFSSFBLd2tqQS1lT1h4ODh4cUhKZmNVbVBPaVEzZUtx?oc=5",
-      "fingerprint": "824175f12fb73976",
-      "rejected_at": "2026-12-27T13:07:32.006911+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV0xjalNpM1lZOUViSmx4cV9kWnZnVUJXb2MtTUNJYXRpS3E4bzJOTTdiQWVaTEhtZ0xrODZuLWpvZzYxd2ZQdGtQOHhMN0l6aF9OdUVZYjRlSVJOTGl0d0M4LU5aWEdsNmNscnpZWGdIbzVkbjRpc2Jva1phbkFoVVJaY1poZEE?oc=5",
-      "fingerprint": "3f957329c8ecaf2a",
-      "rejected_at": "2026-12-27T13:07:32.006971+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://bnews.vn/trung-quoc-canh-bao-sau-may-tinh-khai-thac-lo-hong-bao-mat-cua-microsoft/468833.html",
-      "fingerprint": "977672d4d73f61c2",
-      "rejected_at": "2026-12-27T13:07:32.007010+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQb0dzTlYyaHFQY3FZeFNDOVM1LThyUFFqOUZ4Z3RDRXBGMHVDenN4UmoydUw0RW9BTENTMkg4U0JOV0R3TXQ5NzJnSTY5elZKYWEyQlA4WkFrOHA1eXlPeWNxZFFnSW4td3VJaDB5Zkl1Sk9aOXBGWk9GUGJMbjlZT0haQkIwaWlNaEtQRzF6a0pndG4zaGdCWE9oWEhJUTFYVXB6UnNkTlBSU1dKOVJFWTN4Y2IyaGs0MmVFY3BZY2pONkdLbjNnVURGY19VbHlSbDBCal84TVBkQzgwVUFBNmdSb2ZyZ0hRRkdiTnVfQzFCU09TWE1yX1I1clZKQ0pVMHNlVkNwb0NCUzQtRHlnUlBnMFdzRGUyaHc?oc=5",
-      "fingerprint": "d9bd6a564d326395",
-      "rejected_at": "2026-12-27T13:07:32.007061+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mM0dfc2E3ZG93UTY3MEQ4QkY4Qlg4SkUzME8tM1pXX2hEWG84blMyYzNVU3V0VG1kV2tBamI5ZmpEUWF5UFEzNFpHdFpLOUlnS1RCNlRHZEtJdHRMYk9WUTNQNzVkeThVbHJubHpmbE5DbExtckZydGNyNUJlekU?oc=5",
-      "fingerprint": "f06aef087d1eff4e",
-      "rejected_at": "2026-12-27T13:07:32.007103+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdGVoLW1OWmR6VmxOZEhLdVpNSlJLeGZVbzNCSWltY2N4UFVGa1hHUlNPellYR01zYUJya2pNVS1veFFWSUxHc3V6WWhNeHl5UU1ncTgwX2lXUnFzNVhqUC1BdmN4b2w4ZmZPVEVxcVRtNklFdDVWN3pxZ1hUOHM3eVlISmFlYUNoX3hoSi00SVM4U0w2eFhBZWcxNndHa2czeXQ3SW9XSGNMc0dCcU55Zkk5c1loSVFQVl95S3RmZUo?oc=5",
-      "fingerprint": "64fe848cfec1c50e",
-      "rejected_at": "2026-12-27T13:07:32.007159+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNR2NoaGN3RVUyZ05aaWZUWXpEaDBlWTRxdUgzOFRxZVh1UmNTSkNLN0tUR2pFR3lZd0FtelktTDVBa1FjeHpxOE91Mld2NHlXSkJSSFZRY3NWaS1tbjl6c21CS3NyV21YaUpvYV96S2hjRU5FWGxOaS1oelRRMmFCQXF5NklZWUtQYmF0ejJBekg3MXZHQlk3WFJhblRRY2l4enF6SWVuZW01QWlFdnpWZDVEbDNvQ19XbnJxbDdBM2VncGtiSllaUDRyS1pCTzNGWjNKMHFPcDM2VmlLcGlnWkw5ckM3WFFiV29KbUFpZ3oySE12dndBbA?oc=5",
-      "fingerprint": "4e2b3bd9ea8b9b54",
-      "rejected_at": "2026-12-27T13:07:32.007201+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
     {
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNejRtdzJBWmFMQndKM1ZXdWNVWVVxb21qS2pQMnhkRXN2MEJsZmlwQzhCV0dPVnlaTmpscXlyUnd0RW9CbE1ZQXBsNkRuaHZybU1kUXlCcTVnS0NkSlQ1clpsa1p0TG9lTVdzVVdlZTN1ODNtUzVEWHBDNHdjWkpRcmFR?oc=5",
       "fingerprint": "e53c1aab7536897f",
