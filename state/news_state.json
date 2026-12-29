@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-29T15:06:43.879759+07:00",
+  "last_run": "2026-12-29T19:05:31.943025+07:00",
   "daily_posts": {
     "2026-11-30": 2,
     "2026-12-01": 2,
@@ -3274,55 +3274,6 @@
   ],
   "ai_rejected": [
     {
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNejRtdzJBWmFMQndKM1ZXdWNVWVVxb21qS2pQMnhkRXN2MEJsZmlwQzhCV0dPVnlaTmpscXlyUnd0RW9CbE1ZQXBsNkRuaHZybU1kUXlCcTVnS0NkSlQ1clpsa1p0TG9lTVdzVVdlZTN1ODNtUzVEWHBDNHdjWkpRcmFR?oc=5",
-      "fingerprint": "e53c1aab7536897f",
-      "rejected_at": "2026-12-28T06:49:42.974816+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZUJqSnh1VVRxX3o3R1R3bkdIN1hUNlJINGZrRFRsRl9JNmc3TEtqY2Z4TDk2MXc1MHF2SlRHU0xHdjZBVEVBNGdGU3RUeHpVYnU4Z25yd1kzN1V2OHJtN1R3eEExdnRaelZ4dlhSWXdKM1g5RmpZZ0xua0dUdlZKTVhuNFJjN05waXNLNEtSaE94b1VV?oc=5",
-      "fingerprint": "235f91e5df4f3276",
-      "rejected_at": "2026-12-28T06:49:42.974868+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPb00teW5HV0xqWjJtQ08yXy0yNlFneExFVnlQX2pOZHl0WjVqTVAzSlZJaWI5Tm9TLU1lU3V6TGowSzNHVnJNdUlNNXpMMmJtaHA1bTFiMl9rS0lxeVpCYjZrTVFnWW9ZZmU3U2c2VW1uTFpSc1lLbW5Qd3hkUFdwakVtQ1NTeXFyNEhQdXZ5dkVFY0pKbVIySFJhRlZPSmVuVGMtMFhmMHp3MlRsZG4xRE9XblcyZ0UwSElDWjR3?oc=5",
-      "fingerprint": "b3d011b44f4fd724",
-      "rejected_at": "2026-12-28T06:49:42.974901+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQb2l3UUk4dmxvZXJuSXY1QldqdFZkU2FYU2J0UXhyeWROam9NSTVqdWQyQmh6NmE1OEdpT1l2REtfRUpkMnBtSjZMbjhQMTdPWEtQYnBMU2ZJaGZ3TFJEc3B1R1FJdThEZC1UalY5bFlDODktbXhPQmQ5QnlDVFM4R3kzSkdCb1lVY0VtS1R3dEpGa2JSYlpr?oc=5",
-      "fingerprint": "f37a382593293461",
-      "rejected_at": "2026-12-28T06:49:42.974932+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYmRxMkNvYjZ4X0h1UER6OUZQVDFYNVdhd1g5SWVFZ01BYnVUekQ3OUd0R0lOOEN1aUhrMGgtNzQzdFZiX1oxMWJMRWRxZFhvRWhVX05GUlVPNGk4X1NEdVFzTjFSZlVEYVdQbjZiV1RacG1WS1J6MVZnbERpTnI5REttcy1WT2lKak1uY0lCS0YxRmgzTmp4ZGJQREw?oc=5",
-      "fingerprint": "c06b0924b3dd5ff7",
-      "rejected_at": "2026-12-28T06:49:42.974962+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc1ZuRkhLajZZOVpuZEFSU1Rqd2U1ZHFQbzU0Q0VaeDFSRWdsUkdhZDYwZzVSOGVKVXdLR0ltVl9rTWw1RC05eHlNMzRkTnFpZWhseTV4OEV1RFhvWnUzMURMU3BKamxKeXNKeTlYYVg0eHAyWFN3Q2kwSzM0c0xINjlycDk3RGlvMTBSTWNwMXNrMWltQnc?oc=5",
-      "fingerprint": "63c610ce09560af9",
-      "rejected_at": "2026-12-28T06:49:42.974991+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZl9YRDlXS25DdnZycktqcmFZN2NxMG0xMkVlRHg0UlpRZGxERmtYZmU4emFaZGZsb2tGVi1NUjZNbnk2VDhIZ1N2VjdRTDlnOEJ5U1luSHVVWE9CNVZlT3d5Z0ZWUTVfVm4wSEdldVZEZVJrV2oyZnNQVFI4ZENHbzJXN0ZYNGM4bjREa2JuNjhUWXhELU52Vkc0YjNOTVF1WDdtbHNCNmNoS0hZbnFMMGVB?oc=5",
-      "fingerprint": "4631d74dd6ddaeb4",
-      "rejected_at": "2026-12-28T06:49:42.975023+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
       "link": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
       "fingerprint": "8565faaa8e372caf",
       "rejected_at": "2026-12-28T13:07:10.584620+07:00",
@@ -3440,13 +3391,6 @@
       "rejected_at": "2026-12-29T07:08:16.624049+07:00",
       "scope": "all",
       "ttl_hours": 36
-    },
-    {
-      "link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "fingerprint": "418a6a3bdd2229ec",
-      "rejected_at": "2026-12-29T11:07:45.296110+07:00",
-      "scope": "all",
-      "ttl_hours": 6
     },
     {
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1aRmlMeTZYU3QxUmJ3VGRsTDF0WFpkcTJ3T3NORTdEQ1VrMjFyVHpfajkzUG83VWViUXNQYXctWXVtNWR6dWtFVnh4MEljbUZ1UWRMckZma05QWXV6ZS13SXBKd09iLU95UkZrQ0hFZFhHSHBVWWtiRHlUSXhZZw?oc=5",
