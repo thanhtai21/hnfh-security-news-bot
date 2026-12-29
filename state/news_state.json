@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-29T05:06:17.258384+07:00",
+  "last_run": "2026-12-29T07:08:16.624110+07:00",
   "daily_posts": {
     "2026-11-29": 2,
     "2026-11-30": 2,
@@ -34,7 +34,6 @@
     "2026-12-28": 2
   },
   "daily_hot_posts": {
-    "2026-11-25": 2,
     "2026-11-26": 2,
     "2026-11-27": 1,
     "2026-11-29": 2,
@@ -63,7 +62,8 @@
     "2026-12-25": 1,
     "2026-12-26": 2,
     "2026-12-27": 2,
-    "2026-12-28": 1
+    "2026-12-28": 1,
+    "2026-12-29": 1
   },
   "posts": [
     {
@@ -3226,6 +3226,19 @@
       "keys": [
         "malaysia"
       ]
+    },
+    {
+      "title": "Tin tặc Triều Tiên dùng AI và deepfake để đánh cắp hơn 400 triệu USD tiền mã hóa",
+      "link": "https://www.digitaltoday.co.kr/vn/view/144724/north-korean-hackers-use-ai-and-deepfakes-steal-over-400-million-in-cryptocurrency",
+      "source": "GNews VN Ma doc Lua dao",
+      "score": 78,
+      "fingerprint": "ccb748d162e67289",
+      "day": "2026-12-29",
+      "posted_at": "2026-12-29T07:08:16.623490+07:00",
+      "kind": "hot",
+      "keys": [
+        "#400"
+      ]
     }
   ],
   "ai_rejected": [
@@ -3344,9 +3357,72 @@
     {
       "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "fingerprint": "8aef1d7347932125",
-      "rejected_at": "2026-12-29T05:06:17.258334+07:00",
-      "scope": "hot_only",
+      "rejected_at": "2026-12-29T07:08:16.623723+07:00",
+      "scope": "all",
       "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONDdvTnVMZkhxdGxGTG93NEZhbGRQamY3UVNVNzRTTDh5Y1hTYjNzNlRudnF2UGNYU2o2d0k5UDNkT1RvU29mUE5GaWQ2MUxYN1JHSFRRM3pNSTZEOFdhUkZ4QjAtdUFxZXhfTHBtWDJ6bkl3VVkwZlQxMm1iZGZVWEkyQXpPSGhLTllyT2w3SE0yU2MwcTh1cFUtZTlKM0wzbmhodUtJQ0ZWWXFmNFNNd0g1a25OM3RCREp5Ni1abkN5RGF1aEpqNVJ6aWF4NFU?oc=5",
+      "fingerprint": "842a257c778cffe8",
+      "rejected_at": "2026-12-29T07:08:16.623758+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR2ZsLU1abmxCV18tNlBuQm9oSHk2ZS0xT0s2cmJXekRmaEpmRzdNLTgyblQwbHUxNkRLclFVaTZKZEwtSDVPM1Zxdm5ZMGdRa2cwb2pIRDFIQUMtVVVfMkVpY2ZTX2lfWHpQZWVuZXlFV0s1cElSbVdna2VJQTU1aDFFUQ?oc=5",
+      "fingerprint": "b7c691e2e30e8953",
+      "rejected_at": "2026-12-29T07:08:16.623801+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://therecord.media/france-cyberattack-ransomware-anubis",
+      "fingerprint": "e7eba3a36c1ef6b1",
+      "rejected_at": "2026-12-29T07:08:16.623839+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "fingerprint": "93b7f18e925da8e0",
+      "rejected_at": "2026-12-29T07:08:16.623875+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTXZGcjUxODVVc1JOZDVHMTFCaE1Rb1pGQzdreGJyT0VfR3lPVzFncUxOQWp6NHkwZXJVRzhDYmdSNXdXbVoyUEI4V1l3YV9rNkNpMHRqeXNoT2RyeWluLUlMZkRCM0d5VG05TXQxU3N3d1FYVkFfM0dubkV6c2VzWkNfdE1YZFl3Q3NGYm9hak9iV0pwQ2NZZmt5MG1PQkw1ZHREdVJoUjFlcy1rdU9CWDJzbXlaZ3JKSEhR?oc=5",
+      "fingerprint": "18e27b18e48f5831",
+      "rejected_at": "2026-12-29T07:08:16.623909+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWTVZWVlFaG1kOExXUkRxMXY5NEVLdEZXVXFvWGVqNjNSTVNRczUtRE5Ca2RPTTEyTEczZWVFNDllY3ZPTzJyWUZkVFJDTXM0NG9FdXdhcXhZZnI4b1Fyd2lYbkdTR3hpWEZZclZ0Z0s3TlNVVlZhM25Nb3h2bjMtWGFVdmcyai1ocVBhMVFkRUJYMTR3cTg5OWJaR2pZUDhXcEE0?oc=5",
+      "fingerprint": "7d50b80212af86e2",
+      "rejected_at": "2026-12-29T07:08:16.623947+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://dantri.com.vn/cong-nghe/thong-tin-ro-ri-moi-nhat-ve-iphone-20-pro-20261228105907006.htm",
+      "fingerprint": "d7884ac04d4a7ddc",
+      "rejected_at": "2026-12-29T07:08:16.623981+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZnNwaDB2WnNqVGpNUDA5cTNMT2RCd0Uzc0h0VjhtVGx5Vlk0ckZ2R2xva2tWeW15bmlfS2NyckZCcHljT1lfV01GeUVBUHVpcXhXOEctcEpTRFZTTzR5VjdhMDRDSk9MNmdCdHVGMGFXRDQtZFpxdkFNcUUwZUhXSjRXWE5BQ2JHamhYNW00QU9yNFNKVGwxZklBV18xbkx3NnRtRWF2cHFJQ1ZVMm55ODg1SnlQQQ?oc=5",
+      "fingerprint": "c90b18655db6677a",
+      "rejected_at": "2026-12-29T07:08:16.624015+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQY052NnpSaFpCRGpUMHhjWVlHbWtzZ1M1Uk15ZllUeFNreXdQRzNITG5xb1UwSlpnYkRYUGdsNHZBbHJaVHR6S3RQZUoxOXpWOTFIOW1EMENrVl90UUQyNW5rdnNjQmlOa2VRcnhMSG5ZQ0FHUU1DWWJqZmtVYUU2MlRLXzYwR19JR0tCQXZrZ2F4VHp5SGZnbUhfaFJpWS01YkktSEl0WGgxNGFnNXVYQWZxTG5xU29HeFA1TnEtb05PT1I4OHFDWDNBaFBJdw?oc=5",
+      "fingerprint": "2f1c5d9b33a5a6a4",
+      "rejected_at": "2026-12-29T07:08:16.624049+07:00",
+      "scope": "all",
+      "ttl_hours": 36
     }
   ]
 }
