@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-30T21:05:30.925960+07:00",
+  "last_run": "2026-12-31T01:06:20.802089+07:00",
   "daily_posts": {
     "2026-12-01": 2,
     "2026-12-02": 2,
@@ -3313,62 +3313,6 @@
   ],
   "ai_rejected": [
     {
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1aRmlMeTZYU3QxUmJ3VGRsTDF0WFpkcTJ3T3NORTdEQ1VrMjFyVHpfajkzUG83VWViUXNQYXctWXVtNWR6dWtFVnh4MEljbUZ1UWRMckZma05QWXV6ZS13SXBKd09iLU95UkZrQ0hFZFhHSHBVWWtiRHlUSXhZZw?oc=5",
-      "fingerprint": "5a468ab2104b0e75",
-      "rejected_at": "2026-12-29T11:07:45.296183+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM21DekZfOGlqWnlDLWNOWG9fbzg3U25QTzJpaVI5NF9WS3d5cmx2MGI5QWRqOXRlOWM3QW8wVzlzRXYwckZtNHZSNENNTW9ENHh1eVFnblJjYk53dWtjbC1tLUtkZnByUElxMEY4MXVmamROVEtBMUFxYVhtQ28xbFVEeEVCTWdmRldNYWxtM20yT0pCeFE0Vll2djdqei1ONjdkQlJhd25USU0?oc=5",
-      "fingerprint": "602e4e9aa425744b",
-      "rejected_at": "2026-12-29T11:07:45.296236+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNXzRzdjhfVDVfWHpUeFFuRzBfRDNxWEcxSzJleThRSXoyczQteTNzOUEtN2xjYWhUQzd2TWU2RTJnUDA2OEgxN3BUNG0zVmdHejkyYVU5TTZ3THByRm9rRWJNYWcya094S1ZBR1Y1WWQ4S0xvcjgxYjVYTDR6S1FMZU96OGpieWdaYzZ0bE1iY3NOSDU1Z1R3YnI1azlkUQ?oc=5",
-      "fingerprint": "fec4f065839db9b7",
-      "rejected_at": "2026-12-29T11:07:45.296287+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnB4YUdGWVNoMnNsdE9LZVZjZ0pRc09ZVTE1OTZQZ3RHbFJfckFSWldtdjZwSmV0enNId3k1cHYtcFdQa2xnaGlTeTFZOG9RTTYtX0VEZGxFS3hoMTZPaXB4TFpvazNJcjA0TlBXMFc3MnVldjl1NVlQZm85enA0QlZZMnlGS1hJWW5lOU9kckJITkJOeXVfRUpBUmlTd1g2SlNSUURMX2ZtcFNtay1FQTZPUQ?oc=5",
-      "fingerprint": "8c623e6f189a151c",
-      "rejected_at": "2026-12-29T11:07:45.296331+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR19lSTNkU19rM0IyUnN5eXJqRzd5UGF4OFlDQ2pSUGhkLWFaU3E0SFZDZWp5bVNFUWVIdHVueW12Zk9VaGhpbUR2OFhKVEpvbll5RW9aY3M4UklqQ1dIV3dpUElJMmZzLS1RbF9qTDZqXzd6LUdwY3NDV3BldXNsVVF5ZnhTQXNqcTZud1pKX1BSb1dDbkFESWJfaXcyZVE3Z0E?oc=5",
-      "fingerprint": "090ab4c02d3567b9",
-      "rejected_at": "2026-12-29T11:07:45.296373+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOG1lMW5yRTJGTGtnZGxkRVVIZGpGV09PLXlfMElnTVFOS1ZmZFlTQjNrZmJPNmc5MU1fclJQUi1iZnpkV0VxS1Q0RDctV0lCU3pOUDRsMWlubHdsc0dIZmNVRHJMVlkxM2ExWFFlTkRpd09kSlZ2V3ZwY1FraGlaZ0lHR3NzTmpHZkJQWVVMTXE5MzdBcVRpNXhXZ2JsZ1hNcVYyWUdhVm5INklHVlpnUWRB?oc=5",
-      "fingerprint": "982b5ffff1246cc0",
-      "rejected_at": "2026-12-29T11:07:45.296419+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTlFkTS1ubUM4Wmc2OENuNnIyMGxSalhsMTV2NFU4VDVDRFRTZXZoWkVxVlpNSXFULXU5aU13T2JtbXhzMm1hRk5kMEVQUV8zcVZLZjE2cW1VOXAwUk1iUzJ0eEJDVS03ZWx2Z2ZfdUZFNjdBRzhmc0lSNjlVSXREbzktTXI1al92NE9xS19RS1pMaXJHLWJYaFczZENUUV9RRTBvZjJSMUQ5MUlibG54S0tDa9IBrwFBVV95cUxNeXhUZ0NpT2R2UkZYbW8yMDgtcG54UndOOGQ4T1pHOTBvQmtJTUJ3cXp0R2VQNkJFelE5WWhiTE8tM2ttekNmaHJYcEoyWHd3eW1UM3ZiYkh3X3dvYlBNMVZfMmVrUzZvZGRHYXktUzA0N0x0dzNvYm93cm1OZDNmVHJuTE90d01iamttenVJbkFNTWE1YlZ3c0ZWcWc1d3JsdlA1SlRPTXZMZUt1ZjdB?oc=5",
-      "fingerprint": "6efc42f1209f7739",
-      "rejected_at": "2026-12-29T11:07:45.296461+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWczZWJkSlJIQXBwaTd1MEdNXzlfYkN6aGVKVUtWdmdFM2pIVW5FM2FfRFh2TUtvWmowWlo4YWhzSHhLaDlYSlBWY25CQUtKc2NVSXpza3VZVEdjMGFGZk82dWhZRGZJN3pudjNzSzFYSU9DLXRGN0g2bVExa1Y4SlZFYzJJTkV1cElxY1FzUGNWWWJESVhpN3Jsb1YybjdkRW53czJrZk90Vk1mVlEyb0ViV2ZmRVJrNEktRA?oc=5",
-      "fingerprint": "5221e9cb7775f548",
-      "rejected_at": "2026-12-29T11:07:45.296503+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
       "link": "https://www.helpnetsecurity.com/2026/12/29/public-safety-cybersecurity-report/",
       "fingerprint": "470a2bdcd1c17394",
       "rejected_at": "2026-12-29T15:06:43.879360+07:00",
@@ -3577,6 +3521,34 @@
       "rejected_at": "2026-12-30T13:07:31.328175+07:00",
       "scope": "all",
       "ttl_hours": 36
+    },
+    {
+      "link": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+      "fingerprint": "81c4e94d5fbd334b",
+      "rejected_at": "2026-12-31T01:06:20.801754+07:00",
+      "scope": "hot_only",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNnpHVUV2a2lhb0hXVmJ6M08wcjMyZmFZdHBOWFZJcm9jbGlYN3VhTVFTMVdLOUdQNEJBZ3JFeWsxTWJjZWd2d0h0Nnd2Uzg1UG9YdXBIVEF5TjA5SXpZQTR2S3VPTDV5UFRwWHZ2bWZzQkMyWUJKWThSZERVYkJRMHk4S2phN1IwY0MxODhUYU0xcWlzZGZiTzgzRl91TkN2anFxOVFZMEtVM1NKR3YtSi12ZmlrTERWU3EzcVF0ZzRhNUJBQWR4N3BxX3pLSFN1NDg2XzBWTnlwNkZpcFE?oc=5",
+      "fingerprint": "37f471007482789a",
+      "rejected_at": "2026-12-31T01:06:20.801900+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://tuoitre.vn/bo-cong-an-trung-quoc-co-dong-thai-sau-khi-ai-tan-cong-he-thong-tai-chinh-100261229180711669.htm",
+      "fingerprint": "54be981c8829a133",
+      "rejected_at": "2026-12-31T01:06:20.801953+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdmVBSkE4NTBhZ1hyMmNDdXJxMlVrdzdEcTFFYVI3Umd0ejVfZEdqcGcwOEwtaVl3dmdFT3JEcGVsM2FobHNhOGpBTW90NDdXZHR3OUUtTTZoX0dTM1oyc3FhWWtTNmc5eldoS3h5TEZEejRORGdMTVhhNVZiRGZ1cjNaSGRvWUhmQlRnWHp3?oc=5",
+      "fingerprint": "fbfb547050f40666",
+      "rejected_at": "2026-12-31T01:06:20.801996+07:00",
+      "scope": "all",
+      "ttl_hours": 6
     }
   ]
 }
