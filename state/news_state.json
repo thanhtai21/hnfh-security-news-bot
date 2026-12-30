@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-30T03:05:32.783675+07:00",
+  "last_run": "2026-12-30T07:07:22.686481+07:00",
   "daily_posts": {
     "2026-11-30": 2,
     "2026-12-01": 2,
@@ -63,7 +63,7 @@
     "2026-12-27": 2,
     "2026-12-28": 1,
     "2026-12-29": 2,
-    "2026-12-30": 1
+    "2026-12-30": 2
   },
   "posts": [
     {
@@ -3285,6 +3285,17 @@
         "reuters",
         "@google"
       ]
+    },
+    {
+      "title": "Bệnh viện bị mã độc tấn công, chuyên gia Hiếu PC cảnh báo những rủi ro người bệnh có thể đối mặt",
+      "link": "https://nguoiquansat.vn/benh-vien-bi-ma-doc-tan-cong-chuyen-gia-hieu-pc-canh-bao-nhung-rui-ro-nguoi-benh-co-the-doi-mat-335936.html",
+      "source": "GNews VN Tan cong mang",
+      "score": 80,
+      "fingerprint": "7edc398f20ee189a",
+      "day": "2026-12-30",
+      "posted_at": "2026-12-30T07:07:22.685961+07:00",
+      "kind": "hot",
+      "keys": []
     }
   ],
   "ai_rejected": [
@@ -3457,25 +3468,60 @@
       "ttl_hours": 36
     },
     {
-      "link": "https://tuoitre.vn/bo-cong-an-trung-quoc-co-dong-thai-sau-khi-ai-tan-cong-he-thong-tai-chinh-100261229180711669.htm",
-      "fingerprint": "54be981c8829a133",
-      "rejected_at": "2026-12-30T01:06:22.045617+07:00",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdmVBSkE4NTBhZ1hyMmNDdXJxMlVrdzdEcTFFYVI3Umd0ejVfZEdqcGcwOEwtaVl3dmdFT3JEcGVsM2FobHNhOGpBTW90NDdXZHR3OUUtTTZoX0dTM1oyc3FhWWtTNmc5eldoS3h5TEZEejRORGdMTVhhNVZiRGZ1cjNaSGRvWUhmQlRnWHp3?oc=5",
+      "fingerprint": "fbfb547050f40666",
+      "rejected_at": "2026-12-30T07:07:22.686138+07:00",
       "scope": "all",
       "ttl_hours": 6
     },
     {
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR0NJaXhVWXNGUzEwYjBuZlhaR0xjZXNzTV9Ca2VWaXBybDNLdndJLUNaN05IZDF3TW4zS1BueTFHN0VPNmxqaWNsVm56TmVQZExSWFVSbEtMWmp5ZVZLTmxxRUpNRVFyVDBNOGNCd0YxS29jN0NOX0NTMFczb1FYeW1FeHY1MnRLTHhSZ3QtdVpUMzJnNktKMExCQWJDR0d4UWwtY2FhdFg4cG9YeEhXMzNOS2FFa2NqajBNRE03Skg3SV93S2ZLakkxZw?oc=5",
-      "fingerprint": "7edc398f20ee189a",
-      "rejected_at": "2026-12-30T01:06:22.045750+07:00",
-      "scope": "hot_only",
-      "ttl_hours": 6
+      "link": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
+      "fingerprint": "d749aa5f7917e7bb",
+      "rejected_at": "2026-12-30T07:07:22.686192+07:00",
+      "scope": "all",
+      "ttl_hours": 36
     },
     {
-      "link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "fingerprint": "418a6a3bdd2229ec",
-      "rejected_at": "2026-12-30T01:06:22.045839+07:00",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQm1NZDdSV1FEUTlCTEE3NUdzc0xKR1k2dnZ1RXlMY0J6Wm9mTE9wZXl0blUyODVKWUprXzdJV0ZjQS1XS1JTbTZDLUI5OEhVR04zNFNhN1ZLejRfdnRNcVcyUUpMMzkwOHFNVU5COWsxZlFNTDRKenJHY1VmWVdwVF9zdkZVU1RLYmdLSkhNMlEyenp0cVZzRk5aWFRNN1d3bEV5OU1oMldFOWxKc0daVTR2RkVKV1ZxcGZnYm5FVlNlRm0xN3NMMFFBY3Rwdw?oc=5",
+      "fingerprint": "c0cae9221e805c47",
+      "rejected_at": "2026-12-30T07:07:22.686249+07:00",
       "scope": "all",
-      "ttl_hours": 6
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc3M2SFF4MkUyMVBrUUVyR05CS01LeVBhU2wtQ3NBNDBFR2t6SHA1dV9wcEtJbWVmMS0yNjhqV1NRcFB5c2hnUWFVaHJBNWNJNFlNamNWSDJfOGhWU2hEMUpudFRiN3gxRFJqeFo2b1F2Y3NkRWp4dDBuRTVIZlZVOWw0UEZHN1RkNVY3cjR4QXludFp2cTF3cGoybjV6V09JLXV4alYtUEY?oc=5",
+      "fingerprint": "977108563569402d",
+      "rejected_at": "2026-12-30T07:07:22.686286+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1US0d5LThYRmtoNnh5MnFQYXdwcDV0NXFtYzJoeFM1alNzdFdoWGhzMHFyZHFEckxycjJ2eHdmZGpEbG5EenB6dDR1R01iYVZKZmdWU09WeVhpdDJFZkZPRElDQnlaOFI5N2ZhV0lXeXJmV09y?oc=5",
+      "fingerprint": "becc139ab2a70808",
+      "rejected_at": "2026-12-30T07:07:22.686322+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSGlHdjh0X0lYalNNVnNmY0Itb1NmQUozdzExRUM1RnEycndtV2pGemdiZWl6eDJDMk41QUtDMGZVamZ0eWNMMU4wN1E4MUx6blFCUzYzSHMxU1ZSdGhFbUhJRVBWRlhqNkM3cW1HWEFiSG94TFFkcENySWZ2VThsdXFtcERZQVdpTVNNVzBaeDRjYjdf?oc=5",
+      "fingerprint": "b7733b9771c75b7a",
+      "rejected_at": "2026-12-30T07:07:22.686355+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaUtWbGZkeTZvd1UyWkIxMGdPeDJwbUxNUWdTd2ZtMWVKUVpGLUxFWkNKTVJIdzRUZHFzalV6UEdUN2M3SnJDem1UZExjcVc4d1NzYXMwczZtR1dWVVpvYjhZdnVWdWVUMzJnbGtJZHNsQWk5aVh0NjJobWpQMEpUUE1RQ1Qzb2ZZZUl6ektxb3d6MWdxT0JOMmszaVUwMVQ3SUJabA?oc=5",
+      "fingerprint": "9527b7c1f99758df",
+      "rejected_at": "2026-12-30T07:07:22.686390+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "fingerprint": "86defb405818a548",
+      "rejected_at": "2026-12-30T07:07:22.686424+07:00",
+      "scope": "all",
+      "ttl_hours": 36
     }
   ]
 }
