@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2027-01-01T00:53:27.508773+07:00",
+  "last_run": "2027-01-01T03:05:53.109636+07:00",
   "daily_posts": {
     "2026-12-02": 2,
     "2026-12-03": 2,
@@ -3373,69 +3373,6 @@
     }
   ],
   "ai_rejected": [
-    {
-      "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-      "fingerprint": "30b836793f150332",
-      "rejected_at": "2026-12-30T13:07:31.327422+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-      "fingerprint": "a4bf01bdc21d401c",
-      "rejected_at": "2026-12-30T13:07:31.327534+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaWV3WTRWMHNJRG5mMHpYQjlDU1BqSE81MXA1WWhQdjZQUzRJcnpiRlpvM201RGtmVzJJSG5ERzkzeTJEMXRmYnc5Tm1fWUxoR04wXzhsV0RleGhvMGlRbkx3d3YwM2tDX1N3bVZUY3pzV2xJNHFPaEJTY08wOEp3RnVuYWoza05SVTFxVHY1U254UGliWC1RUFpB?oc=5",
-      "fingerprint": "db4856a02e2bf28c",
-      "rejected_at": "2026-12-30T13:07:31.327631+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMXItY0hyM1A4TWU3X2JXajFSd01fVDdVZWZ5WDBNUm5aQk1lYW1vNjJZaEZSVkp0OUt0UE4wTkhWaGVmSE5LQ2NhYWVSMEdTYmVISDZXcUR6c0Y1QUJFMXZMRDJsY0VOaUJRd0F0eElSTEl2WkRjb2dqVkJVQlhiV196cEF6NWF3UWow?oc=5",
-      "fingerprint": "76f3331957f1d7ea",
-      "rejected_at": "2026-12-30T13:07:31.327718+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOV0Z2MC1NZU9BRG5GaFdGb0QzX1FLWXQ4R0dPNmN0S1E4RG9qTFN3UkRpOFlfUGZXTmhkMkx4VXE1NjJHM0lnVTBZX1AwSzBqUVR6X3d5UXRqREQ2N05oNXV0LXlMU0RkZVgzY05Rc2xiSExDXy1zR0doT214Y05ReVZZZ0psVHRpd3dFc0s3SC1iVF9vMEZFVFRjcmo2d2RVa1ZWMkR5bUhhQWNVcEdubmtEcVlLdmlGYmJlS0NoZkprQkIwSU1JNnBnZ1UxMWhGeGtDaEdKbVVJUEMzOFNRZTAtNVR3QQ?oc=5",
-      "fingerprint": "600166641ac9abe6",
-      "rejected_at": "2026-12-30T13:07:31.327802+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUWdSdS1iOGFTOEVrTF9aRE4tQWZlYVNzQWhhR3Q5c09kXy1zRXduZ092MW9NWTY1a1pLNXZweXEtSkVRWGZldFdrSGc2LVhaRVAxSldyRmFmcExIVW9UQzNHSnJaT2VNVTB3eE1YUl9kRTZxaUVpRjlDb2FtQWc3azhVVXR2T0k1S0xydl9YMDNRWkNRYjlsN1k1M1I2d1N6a25tMGFNZWRMZFZzNnJXR1ZNcVRFSlhqS1E?oc=5",
-      "fingerprint": "500ef4de2f32d6c1",
-      "rejected_at": "2026-12-30T13:07:31.327893+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZV9DSnRZTVR1eERtWnlPRWpvZXRSSnE3cGlRTkljMkNCMVlGbmcybC1YUjF3aWx1Rk1GMzNaUUNmdm94TVZwUnhOZEhhc0o1SUZzNUU5TDRTWXRhc2ZNT3M5MHdfelVneEhYbElSc2FNc0pra0pqRF9YWUkxeGxYOXdjaDBzeXBrd0Q3RUpTSHV3eWhiclY0UFlBaTZGYkU?oc=5",
-      "fingerprint": "caac40ff7ebebd92",
-      "rejected_at": "2026-12-30T13:07:31.327979+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFAwTHRzLXdfaEtfMU1LaUdUU3M1UWxXS2dQbWJWOTBkVEFDekh3S2NZQzF0c1VoV3RQS0l2Y2hDQTlRRFZj?oc=5",
-      "fingerprint": "e1b39316ec043359",
-      "rejected_at": "2026-12-30T13:07:31.328060+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVkVwOTJXQlpxM3c2eHdtaTQwMXRhQ0tSY1hsLUF3NnNMTWw2UE54N045YldWNE10SUVVenkxRTBaUEdZWG1LWVg4bGZHT0FyeFpGTlRydVpBbldJV0Y5eW1MUWhtZkJiSjhMQXhIa1lEZHQtMXBQMHBZaXBDV2JxM3QzdUNhV1hJSElYdjNUS3VpRlVncE8tZXpIQ1ZtUE1nT2gtTlJzYzJ0N2twWF9HQklndmtxSVFfQzJkdm94dHRHMmt3eFlkZ3B2bnhSUDdldFRWSw?oc=5",
-      "fingerprint": "6c2b887f0f7266f2",
-      "rejected_at": "2026-12-30T13:07:31.328175+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
     {
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRklFTGxEd1VfQ1FtU3U5Y3k3SUJMUW83bGNlODBHblZoVmdheDlxRWNMX1NROEI2eExEZmRTQW05amIxbWMwbC0yaWJ1VXlCdTVhYXpuOXZ2aEdoTFhhMGRnbWZCak9iU1lSRFhfa2xjVktBWUo3blNnc2RFUFJIUlVEREpiU3ZtcnJPYklZUURZWWVXU2ROUlRXT2dQXzBtQU5tSmhLQQ?oc=5",
       "fingerprint": "b2ecddd76d5dc99b",
