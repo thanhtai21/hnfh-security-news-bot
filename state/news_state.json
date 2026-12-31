@@ -1,8 +1,7 @@
 {
   "version": 1,
-  "last_run": "2026-12-31T16:22:44.763782+07:00",
+  "last_run": "2026-12-31T17:06:43.827104+07:00",
   "daily_posts": {
-    "2026-12-01": 2,
     "2026-12-02": 2,
     "2026-12-03": 2,
     "2026-12-04": 2,
@@ -31,7 +30,8 @@
     "2026-12-27": 1,
     "2026-12-28": 2,
     "2026-12-29": 1,
-    "2026-12-30": 1
+    "2026-12-30": 1,
+    "2026-12-31": 1
   },
   "daily_hot_posts": {
     "2026-11-29": 2,
@@ -3341,6 +3341,21 @@
         "australia",
         "bnews"
       ]
+    },
+    {
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 80,
+      "fingerprint": "a946783298100b6c",
+      "day": "2026-12-31",
+      "posted_at": "2026-12-31T17:06:43.826444+07:00",
+      "kind": "normal",
+      "keys": [
+        "australian",
+        "woolworths",
+        "#647"
+      ]
     }
   ],
   "ai_rejected": [
@@ -3775,6 +3790,48 @@
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZGYtTlNEdGFWNXpRUUpGRjhldVVyUC1XQVZERVBwX2dwcVpleVZJVzJJMUw1dzU2SmlNcHhhV1AzTWtSY1RweEFOSElXcGw1OG1ybWhMR1MyMkNnZ0xlNV81V3BwMFpuQWx5cXNWM3FvSEFVWGQtWUQ2RmpBR3ZmTzlVaC1mS0w0eG1RZHZwYTJFOFpwaGFXcTgzRFhnOFFRSlBwbWpxbllaSmtPbW0takpPQmFhSmprS0tMQ2NjMklQTXdsYjFWLS1FYW85anFxams5ZkQxUmJaWFdG?oc=5",
       "fingerprint": "00cf6bdb300c2264",
       "rejected_at": "2026-12-31T16:22:44.763703+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdm1EU05kWmNtdkhkVVRjWk5TbktOd3NqckdSckROYWFOaFdFRThnTWlWQzRtQVVoeXNoNmFTT19US1h3X0hmSVlSWjhlY3ZUdEhCR2RXLW9wNkJ1SUdQUHhMLUFNUWJXYkx2ZjFndE1SZUxuZy1aemZpOG1rTHhWNTJlMHdIMFRYTGQwaG8yYk8zTHFkNHRiWm9JWW9VSmstNzBNQTNjVzJyaG5sbG9Bcg?oc=5",
+      "fingerprint": "860382a3f0d530dc",
+      "rejected_at": "2026-12-31T17:06:43.826703+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbEhQcHBYOGlKR0pURFlQLThVOFNBbE9yT0xWUWFKLWdLcGk3YUtfcWwxcm5XRUZyOERiaUtEay01b214Y3A4QkFYbm9ESFo5TXJRaHpVNFRnNDR0RktjdzVPOVVBcWNaalFMWEhxOW9oNkJWbWlFNDF2bGljNzdSZ2FkZkdWdTREbGhSX3MzYUFubVV1bU5NcTB2RVBCaHdhMUEzZ3kwTGNZaHozcVUxYTA1dlprNjR3c2FPd3pwczVaOXVzdm43RmNYVm5EOGZsUTdxQQ?oc=5",
+      "fingerprint": "c088f508843b07a8",
+      "rejected_at": "2026-12-31T17:06:43.826788+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdDR6QU9TMFZBVlB5cHJLLXE5NDU5MjZkTTFCdGpYQUdNUm1kS0pwZlg2Njdic1ZYVnRSOG1KRVV4UFRGRHRwV3p0SXNQT3l1NFZwcXVrVWRwelEtUmFCUkYzSDdROVBuNlIta2dFWTBvZ0I0Z21BNlg1X2cyaDdKa1Fja29uc00xbTYwOG5NVQ?oc=5",
+      "fingerprint": "c0a7fedcbf75d710",
+      "rejected_at": "2026-12-31T17:06:43.826855+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWkJ3Y19pSF9HT3YwdjB5OG0yVGNFcVhDWkdUTjNFQVJHRGZwQjJkZF9IenphOXk4RkpHN3kwVTdkUkRVeEhsWXhHOWxYU0FkcDBidnNocFhmemZmR3JBX2VmbVQ5UkFtMWpNY3VHWFBnSnA5ckdldTZjUTRvWjY5TmRLT3VIalhIUFVicGZyZlpleWNyMFo4Tmh6ZGZPRjdtQUE3YzlvdjhXZHR5QUEyT3Q4M0dLX2FUclBlRzhnVkpzSTZaZ2tyS0hiQXBoMFNrYUZEUVgyM1BaQQ?oc=5",
+      "fingerprint": "af4a83b50e67f243",
+      "rejected_at": "2026-12-31T17:06:43.826915+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9EWjlQUEkyejRXSnBIWmRXTEhjQm40REQ4RGtJaGZFbTBROUVJU0xKcng4alhPOEVLSTFpYm1OQjBQMTZSak5QTk1vdS1IMkFVTm5ZTTNfdHdWODAxX2xWTXFBVUs5RFpXTk5kLVA1NUFNQjRMZjRXWC1LblJsQQ?oc=5",
+      "fingerprint": "e5f2ca9724f9476f",
+      "rejected_at": "2026-12-31T17:06:43.826965+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://thecyberexpress.com/rbi-regulated-entities-cyber-incidents-2026/",
+      "fingerprint": "d93904db4107d67b",
+      "rejected_at": "2026-12-31T17:06:43.827022+07:00",
       "scope": "all",
       "ttl_hours": 36
     }
