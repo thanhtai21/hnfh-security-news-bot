@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-31T13:07:39.797399+07:00",
+  "last_run": "2026-12-31T16:22:44.763782+07:00",
   "daily_posts": {
     "2026-12-01": 2,
     "2026-12-02": 2,
@@ -3712,6 +3712,69 @@
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbGhsTk1lNUs5NFJMNXZ0eFFRdVZQYVRGU0pob2JYTUJtbGhLYzhDMGw3T25OS203QkxQeUxuNWxrYVh4ZHdQQ1FhYWlFNHBXSkNsUHF0Q2lCa1BQckg3b3NENkRXZnRJZUlkNy1EUEdiOGlkdGZaU0tPRkpNMllqa0lMd092ckpSTTRJSEswWHE5RU1tUUNsUXNpd1hnZEVSSjZOdC1R?oc=5",
       "fingerprint": "0b24a368f654c50e",
       "rejected_at": "2026-12-31T13:07:39.797332+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ0pEOVNZbVdZVFZhcWlBMldPU2xkYWtpVEtTNGo0bUNQMU1waFVvSVJXLVZFa1BHN1k1ZjZDdGZsM1BhN21OXzZLbDljdWpPYnROc0Z3TVZ2TmRUa2t5dEtybkVVSUpxcW13eDFoZTlpTG13VklGbENkYk5KVXpXbUY3SzZyUkdNMWVpXzBGZ3BKdFRyejluVXpPYi1rLVBxT3RGRlRGbWpwRVE1?oc=5",
+      "fingerprint": "ca3727f94613d1fa",
+      "rejected_at": "2026-12-31T16:22:44.763192+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOeGhZcUZfb2g0dHFBUU5HazNOZDAzSWQybVJIQjdkUXRyVEpDa2I0UVpTTDl1ak93cUd4TDNzX2dCdkJVVlNrVWdVc0tqU1JjeFhSQVpSRjZfeTBXamxGYy1xVWlmaFNiNnI0NGZjQXhDX2tvVDRQaHlfaFBfelFnbHZxbkFfZlJnRGNVRUFkRjZOT0Nra0hjeWd2N2dfVzJKMjBMLTVfTzd4S29qcGU4N2h1UUFZQ3E0THhQZzdUcUNZdHNDS19LNUE1SlN0VWRHU2FoaW9ZaG14ampBbFVWT2VKR1E4NmVqS2ZsQ3BnMEV0NHZLZzV1WFdBOHhoUWR6NVU4?oc=5",
+      "fingerprint": "cedb71d090295a58",
+      "rejected_at": "2026-12-31T16:22:44.763327+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUnlQQi14QzM4X0t6enAtRnNtS29nTlpfUUc0cXBkTGNsbXFJZlpobGN1d21sNVF6aXdwYzZ4SFB6MDJ1c1JybVpYZW5WSXZOdUNYZ2cwdTZtbHNTSG9WVVBUMWJPN0ZlSDBRWmNMN2RadXc1ekZYNHgxbWE5dmhRdkhyWE1GQ1JxWVlaaWtQUHZxb3otYnVPWXlwdWRwV2s?oc=5",
+      "fingerprint": "95305bc02c330984",
+      "rejected_at": "2026-12-31T16:22:44.763388+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQakNzcjQ1MURGaW8xX0RHcC1pdjZHNG0taWF6VkxSb2VpUDAyLXJtRkxaTGlYTDc3UXQ4Zi1GQzl4clAxU0ZoMHdTSUtEZGlQMlpRRjJZemltQzI2UDlwUmVSQTBxNzJBQVBBNHExUl9wY25YRnB3Nmt0VWFIb2VPQWRSaWFFSGVpdHdNOWZzOXJ4UFhReUE?oc=5",
+      "fingerprint": "d7ebeacc79eac3c0",
+      "rejected_at": "2026-12-31T16:22:44.763440+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdU1UOXBvQWRKS21iYjlJdlhBNFV6QmpHVTExbzdZS0lnZ2VadklQekVYeldLZ3NhNGVjWHowTFU1d2lyOS1YT2Z1enZGeVFGVHhjUS1HU0ZzNmJEdVRXQllsekJkamc0aWR0WGQ5LWs3XzBjNTJwZWEyckZDMTZfVmRqamlyTjlLZm9VT1FjaE1fMlpIcDFSN2hXQXcxX2hZYmpjRnpkUQ?oc=5",
+      "fingerprint": "09c12cc91725a230",
+      "rejected_at": "2026-12-31T16:22:44.763489+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE44VzdUaXVubUJNZWl6amg2cUdYNE90eEJ5Y0pxR25ieGxRcXhuV29wM2xDQmFLSTNoRkptckhBSDY?oc=5",
+      "fingerprint": "e39b3189f1be2b65",
+      "rejected_at": "2026-12-31T16:22:44.763537+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZU1VWUU5WVo3X0tDVTlTRE1MYkw1aS1ZN0h2WTVEdEM0c2J1Uk4wT0lfbXJ3c1VyOGRjRlVTd0R4TGxsdklpSG9Ja2Ytb05IMUphTjl5ZlUxUmtlLTc3eTV3T2c2NUwxYlBxUHgzY0ZlcUQ1eTNmeEhrNUF0RDBSZkowU192eE9CYy0wS21Md3lWc19Hck4xc2gtQVNPMUFkTzVUZQ?oc=5",
+      "fingerprint": "3e7df28c1b7d667b",
+      "rejected_at": "2026-12-31T16:22:44.763585+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ3ZBOWpFaHNmVl94c3AzZ0ZKVXJtLUFnM3Z5d0pGeVZGV3l5SHFfZkNRZVN5Z0Q1S1NmUWcwV2xxS1N2UHZKdVJhNXYwRFlKdXJTYmRzd3dCeFJPSW82M1N3RWQ0NHRhV0FPYWVJUzNYQW8wV2JoejRqX3kwMmJXMg?oc=5",
+      "fingerprint": "d528c4700eeb7729",
+      "rejected_at": "2026-12-31T16:22:44.763634+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZGYtTlNEdGFWNXpRUUpGRjhldVVyUC1XQVZERVBwX2dwcVpleVZJVzJJMUw1dzU2SmlNcHhhV1AzTWtSY1RweEFOSElXcGw1OG1ybWhMR1MyMkNnZ0xlNV81V3BwMFpuQWx5cXNWM3FvSEFVWGQtWUQ2RmpBR3ZmTzlVaC1mS0w0eG1RZHZwYTJFOFpwaGFXcTgzRFhnOFFRSlBwbWpxbllaSmtPbW0takpPQmFhSmprS0tMQ2NjMklQTXdsYjFWLS1FYW85anFxams5ZkQxUmJaWFdG?oc=5",
+      "fingerprint": "00cf6bdb300c2264",
+      "rejected_at": "2026-12-31T16:22:44.763703+07:00",
       "scope": "all",
       "ttl_hours": 36
     }
