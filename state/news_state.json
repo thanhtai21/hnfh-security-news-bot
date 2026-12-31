@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-31T11:08:01.670013+07:00",
+  "last_run": "2026-12-31T13:07:39.797399+07:00",
   "daily_posts": {
     "2026-12-01": 2,
     "2026-12-02": 2,
@@ -63,7 +63,7 @@
     "2026-12-28": 1,
     "2026-12-29": 2,
     "2026-12-30": 2,
-    "2026-12-31": 1
+    "2026-12-31": 2
   },
   "posts": [
     {
@@ -3327,6 +3327,20 @@
         "securityweek",
         "social"
       ]
+    },
+    {
+      "title": "Chuỗi siêu thị Australia “bốc hơi” 1 tỷ AUD doanh số vì tấn công mạng",
+      "link": "https://bnews.vn/chuoi-sieu-thi-australia-boc-hoi-1-ty-aud-doanh-so-vi-tan-cong-mang/469425.html",
+      "source": "GNews VN Tan cong mang",
+      "score": 83,
+      "fingerprint": "fe5794eda73b9688",
+      "day": "2026-12-31",
+      "posted_at": "2026-12-31T13:07:39.796388+07:00",
+      "kind": "hot",
+      "keys": [
+        "australia",
+        "bnews"
+      ]
     }
   ],
   "ai_rejected": [
@@ -3621,6 +3635,83 @@
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPU1B2cWVJdkR6NlNDTXJzTXE2ajZqb2lrdVNjWl9pTTgwT3A3XzkyWWh4OHZJOFlBN2w4c3dUMkwwTVdKNWxOcG1yUU5sVlIyVE9Pb3BhdHhCSXRubUtEakFrRTBtY0d2eUM3cGx1M0dKNTVqVmg2c3VyRkxNdGdPcUpYMndHUEFYMXZnbkNKWQ?oc=5",
       "fingerprint": "48c15a765b0a8f82",
       "rejected_at": "2026-12-31T11:08:01.669944+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+      "fingerprint": "6599d4cb5f831ecf",
+      "rejected_at": "2026-12-31T13:07:39.796694+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY1ZnNC1jcjJQVWR6WllNYV8yb2V0QnJNQVcyREZNUllXOUszaHhHN3RVMUxsNjdQOW1TVm1aMndIT2hrTzFkOHo1TGRhcUR4cHQ4Tjc2Qjc5aWc3cFlRaGhUWmV0ZzlKNlQyNUJMU1lGcmk4MVpnX25HS1J5LTNxNC05YTNLbFNuOUJiR1l1V1ZvTEtiU25hSmEwc2kyUTJlRDE0?oc=5",
+      "fingerprint": "a14d936a7bb675b6",
+      "rejected_at": "2026-12-31T13:07:39.796792+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZXFfQ0laSllvNmdGRU1PdHdHM1pRNVJEaXdCa3Y1VGJaMXJ6RElWNG11UmZJb2JuczFHZ3VhdkQ4eDdPNU9xckx3b3pvaHB6ZzhFVm9LYzdjbXNYN3JwVzhnR2FTTG0xT0otMEMtYkdQT2JWbzk4RmQ0Zmo3SDZrSVM0NE4xaGUzTnVyTjFjOWtmVWd3NGNweWRkWXNOTjVTVjFZ?oc=5",
+      "fingerprint": "4ea47e811c704773",
+      "rejected_at": "2026-12-31T13:07:39.796866+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://vnexpress.net/cong-cu-ai-dung-sau-loat-vu-tan-cong-mang-toan-cau-5161985.html",
+      "fingerprint": "ad8a73ac632e1c69",
+      "rejected_at": "2026-12-31T13:07:39.796928+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://vnexpress.net/hang-nghin-iphone-dinh-ma-doc-an-tren-logo-5162142.html",
+      "fingerprint": "30de9b7700e8a5bd",
+      "rejected_at": "2026-12-31T13:07:39.796989+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://thecyberexpress.com/zoho-data-breach-sensitive-information/",
+      "fingerprint": "ef12bfabfb7282b6",
+      "rejected_at": "2026-12-31T13:07:39.797048+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQlBFdDZGaW93QWx2bFJfVkdjSE1CckR1YzVjN3FUVzZod2hyM0p6ajltY0lUNU1oS0dqSERUNXVXSTdnRnlNMlVDLWN5dXdHRmZJYktsM2VmQmN0MU9BWk9Ed1NtN1RYLWo4MTY2ZFVsenZFTkNnWDlsTW5tS0VtX01WYmpINGtN?oc=5",
+      "fingerprint": "574633530f0ca293",
+      "rejected_at": "2026-12-31T13:07:39.797110+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX01pX0c2TlN3WUxGMWNydlBVVnRNWU5sZVZuelRiSTlZanRMLUFzUnd5UGZRNk1QbkRualR4NDRJQTlWTk9QbU9VUmFiZVhNOFlKMG1pOWJib2dMRVpFc0dDYWphTFYzdG1pMkJmV1dEYXNreXZQck9YbUhwWGQ1Y2dsR0g?oc=5",
+      "fingerprint": "d63c917b7281c740",
+      "rejected_at": "2026-12-31T13:07:39.797169+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWGVFZTJhck4zdzUwSlU5MHZGdzJsTkNVUzJnU2N1Tnl6NkgzRFBqZ1dxY3hPSFBVMU52X0h2c29XVVFWQ2ROMlBUUGRpaVNYbGJjdU90ejRZWWlGN29pZHdpWXdmdEtPaDlxMUgwQkhTcF9EUkZzQmh4aTA3cnZkRDBJTFVmbFM2NG1YMno5S1VBeFNvNkJyclltN28?oc=5",
+      "fingerprint": "1f3e847a66fc928b",
+      "rejected_at": "2026-12-31T13:07:39.797226+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://thanhnien.vn/ma-doc-windows-moi-vuot-bao-mat-chrome-chiem-doat-tai-khoan-185261230161455009.htm",
+      "fingerprint": "88249fe90b0e6e03",
+      "rejected_at": "2026-12-31T13:07:39.797281+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbGhsTk1lNUs5NFJMNXZ0eFFRdVZQYVRGU0pob2JYTUJtbGhLYzhDMGw3T25OS203QkxQeUxuNWxrYVh4ZHdQQ1FhYWlFNHBXSkNsUHF0Q2lCa1BQckg3b3NENkRXZnRJZUlkNy1EUEdiOGlkdGZaU0tPRkpNMllqa0lMd092ckpSTTRJSEswWHE5RU1tUUNsUXNpd1hnZEVSSjZOdC1R?oc=5",
+      "fingerprint": "0b24a368f654c50e",
+      "rejected_at": "2026-12-31T13:07:39.797332+07:00",
       "scope": "all",
       "ttl_hours": 36
     }
