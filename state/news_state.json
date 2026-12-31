@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-31T21:05:33.202332+07:00",
+  "last_run": "2027-01-01T00:53:27.508773+07:00",
   "daily_posts": {
     "2026-12-02": 2,
     "2026-12-03": 2,
@@ -34,7 +34,6 @@
     "2026-12-31": 1
   },
   "daily_hot_posts": {
-    "2026-11-29": 2,
     "2026-11-30": 1,
     "2026-12-01": 2,
     "2026-12-02": 2,
@@ -63,7 +62,8 @@
     "2026-12-28": 1,
     "2026-12-29": 2,
     "2026-12-30": 2,
-    "2026-12-31": 2
+    "2026-12-31": 2,
+    "2027-01-01": 1
   },
   "posts": [
     {
@@ -3356,58 +3356,23 @@
         "woolworths",
         "#647"
       ]
+    },
+    {
+      "title": "Tin tặc tấn công có sức tàn phá lớn đến mức nào: nhà bán lẻ Úc thiệt hại 648 triệu USD trong 23 ngày",
+      "link": "https://vnreview.vn/threads/tin-tac-tan-cong-co-suc-tan-pha-lon-den-muc-nao-nha-ban-le-uc-thiet-hai-648-trieu-usd-trong-23-ngay.96001/",
+      "source": "GNews VN Tan cong mang",
+      "score": 83,
+      "fingerprint": "b5ea3184f6efca4d",
+      "day": "2027-01-01",
+      "posted_at": "2027-01-01T00:53:27.508163+07:00",
+      "kind": "hot",
+      "keys": [
+        "vnreview",
+        "#648"
+      ]
     }
   ],
   "ai_rejected": [
-    {
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-      "fingerprint": "367322626a7c2766",
-      "rejected_at": "2026-12-30T11:07:08.605802+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://thanhnien.vn/hai-sinh-vien-thuc-hien-cuoc-tan-cong-chua-tung-xay-ra-doi-voi-ang-ten-starlink-185261229145723582.htm",
-      "fingerprint": "92c51e8d0d66e1a2",
-      "rejected_at": "2026-12-30T11:07:08.605837+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbEpMYS0zRURZakd0U2ZIYjk2ZzIzbHlkZWZLUVFCVWdSRkJ0ZVpUd1l4LUFPRTNoelhKT0xVMVVJcU1OSmpzTUptZ0hyTDFqay1Fc3hOYTVBenBsbUdXdXZtVDlldGk1VEFjaUEyanZpLUJUOExjdG14d2NlbmU0TTItMG1mcGVPdnlSQkZ2NUxMQ3d2WVVFZmNxY1ktSTRmR21CQXlOQTRXVVJld203ZEZTdS1FLTVtT3ZpNUpQZjg4ZzlMN2QyeFV5bnBZQkdNY1VaZmtvYnp5dVVWZGRHaHkzYktnOUl1T2VjSEdHNThLNlVjSFhBOGVn?oc=5",
-      "fingerprint": "b0b702b4a084c4eb",
-      "rejected_at": "2026-12-30T11:07:08.605870+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV0trcElfWFRXTl9hVEdsLWs1MGdsUjN3d3Z0Rkx6TU01ZXVmbTdwa1F6ZTVYX2doMVlCSW9MajVRSFpVb3E1bXFHUHdHQ2s1V1h0QmFYTGtOZ0tkVHNJaTJhaXlvYnpWNnBaN18tcS1yUjNHUXVPZ1VKVy1pcktoQjQyZGVHLWVFNUt2R1psMnNOLVRULUk4?oc=5",
-      "fingerprint": "2776804055ca0eeb",
-      "rejected_at": "2026-12-30T11:07:08.605902+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM3BXdWs4V2VaN1NQN3loYnh5S1hQc2xVT2FIV2FVWDN6Q0xha2FrTWZEOHNzSkZjajNiSkVlUHhQWGQxV1BuVWFVekxkbDUwQWdfVERtLTd6YzF2bXc3ekl1ZWJRWHNoSHQ1ekhZZzZxWUhJdWdFODRqWWFOVkpMRmhkSFJDMXRQeXVsU05xdnFEYTFkcE9uRmw3ZnpaLWV3ODY3SzBNaUpKZ29KWkE?oc=5",
-      "fingerprint": "f066f9b54a877b89",
-      "rejected_at": "2026-12-30T11:07:08.605935+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSUxOYXlkajMtbWY5aHJOc2hDY3p4M2d3b21KLVFOQ1VmVmdwTzRFOFptTVdlODViWmQ1LUJQNUNKcGxWQjhWNHo2TkQzMWNuTVMzVzBVWVd0Tld6SXlOa0R0WWdUNHotTWM4ZnUtRUtpWnI2VTZwMWtSWkRwZUxXcTVEeUhwYk5lWHZKR2ZCSE50Y3lnNnF3dlMzcUUxSUNnY2NtN0ZKR184RVJXdW1zblpNTQ?oc=5",
-      "fingerprint": "7ff951ad62dd7824",
-      "rejected_at": "2026-12-30T11:07:08.605974+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOVRxS3ExWlFKRUpKUjhpZ3ZKVE5pNU1hUXFqS3BETFNPaEc5QUZjX3I3ZmdBNTlLU25SN1JZdXRlcm5sdUY2NUV6c2ZlQ0dxQ0lVbUk3OE1PbkxGS3dKUUY0ME8xbEQ0ckN5X05FMk5zTlZzZ21yaEhNX1YxTzRWTEZ0OWxYZW5QU0g0Qmg1NEZkX3JWczFFWUpNa05XTV9PSEdiWENMT18yMEVwdFRZSlk3R3RER2U5bXZaaVRDTnZEa0h5VGkxdl9tZw?oc=5",
-      "fingerprint": "2330cad7c4ea4bf6",
-      "rejected_at": "2026-12-30T11:07:08.606008+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
     {
       "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
       "fingerprint": "30b836793f150332",
@@ -3764,6 +3729,41 @@
       "rejected_at": "2026-12-31T17:06:43.827022+07:00",
       "scope": "all",
       "ttl_hours": 36
+    },
+    {
+      "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+      "fingerprint": "6599d4cb5f831ecf",
+      "rejected_at": "2027-01-01T00:53:27.508402+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://tuoitre.vn/sinh-vien-lam-ung-dung-ai-giup-ngu-dan-ghi-nhat-ky-bang-giong-noi-nhan-tai-tro-150-trieu-dong-100261231141659854.htm",
+      "fingerprint": "073f988fa39bcb7a",
+      "rejected_at": "2027-01-01T00:53:27.508498+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNZUhMREs4SE9KUVFhbjAzdzFKNGYzX2NSWUpGS2Fvd3RQRlBpQ2xvVVplSEkzNWhBamlROXhqMDdZeHl5V2JWWVFHSjBoZTdSOHA0dksxUTFZX2h5MkZiUzJFNnktS2s5UmNNb3h1bkhpaU94eUVWSzhCQ1lwdkUwTGxPNUltZmY3SzRJWm1LYjhoT05wUDZHYjNveUJQWXJzQms1dFN6eTJxMnZfMmxmOUxiSURsVFlKUlhiZGY0OVFFTThiNlpZOXBoQzNFNkFBdU53RExJWG9BUUZXOTVzNTk0SEtXLUw4amF3RUJtOC1DcXJhOW5JWUNiaWctZklnaW1CWkxZd3FDNVN0SUEyNFQzZW4yNFU4ZFBOVERhdVk?oc=5",
+      "fingerprint": "61bfe193db079267",
+      "rejected_at": "2027-01-01T00:53:27.508561+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "fingerprint": "794530920436e49f",
+      "rejected_at": "2027-01-01T00:53:27.508621+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0R2k0TG1RWmp5QnUxNkpsa3BqQ2dMQ1JNUVBqcGNFNW5mYmlNWGhmVFd6SndfemUtLWJjX2lKOTB5SXp0R2pfd19jMmVKX1UxLVFTN1g4X2VBNWQxNW92ZkZhTWJjTXdtX0RHQVlDQnkydW0zQ0pJWV9R?oc=5",
+      "fingerprint": "44b4be6186182456",
+      "rejected_at": "2027-01-01T00:53:27.508678+07:00",
+      "scope": "all",
+      "ttl_hours": 6
     }
   ]
 }
