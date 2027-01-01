@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2027-01-01T09:07:23.698285+07:00",
+  "last_run": "2027-01-01T13:07:15.275895+07:00",
   "daily_posts": {
     "2026-12-03": 2,
     "2026-12-04": 2,
@@ -3695,20 +3695,6 @@
       "ttl_hours": 36
     },
     {
-      "link": "https://tuoitre.vn/tin-tac-xam-nhap-google-danh-cap-ma-nguon-hai-mo-hinh-ai-gemini-100261230100912211.htm",
-      "fingerprint": "74fd78472a3cdda1",
-      "rejected_at": "2027-01-01T05:06:17.310422+07:00",
-      "scope": "hot_only",
-      "ttl_hours": 6
-    },
-    {
-      "link": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
-      "fingerprint": "d087c980a44409c0",
-      "rejected_at": "2027-01-01T05:06:17.310510+07:00",
-      "scope": "hot_only",
-      "ttl_hours": 6
-    },
-    {
       "link": "https://tuoitre.vn/sinh-vien-lam-ung-dung-ai-giup-ngu-dan-ghi-nhat-ky-bang-giong-noi-nhan-tai-tro-150-trieu-dong-100261231141659854.htm",
       "fingerprint": "073f988fa39bcb7a",
       "rejected_at": "2027-01-01T09:07:23.697423+07:00",
@@ -3789,6 +3775,55 @@
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZElGaldSQlVrR1F5Q2piUDVJaWEyVUVvaS1Mb1pqc201UmpzNGlwYUhGMHBPR3lHaEt3cUhZbkxlUm1KaUNSbUN5Q18wdGdGakttVDRFbU9XRnEyQk5DUTR0MnlhekJyNVRQTGs0dWxpR3M4MGVhdTVuVkF2bEVrZW5vQ1BFdUhUdzZLSFJwUTBfblVWaVhkazdBVVQ1RmI2bFZUWVpZX1pCMzQ5VWhkR1h0T0cwX1dFMC1hVzh2OVFIZUJKeGgtWG8xMjIxSlJMX2tESGN1U1ZwamUzZFZoQ1pCY2FJQ0FHZWdzRm40LXFrLVl4QjRmWE5n?oc=5",
       "fingerprint": "85c330274d113119",
       "rejected_at": "2027-01-01T09:07:23.698184+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "fingerprint": "89d7b5ba8597345b",
+      "rejected_at": "2027-01-01T13:07:15.275153+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaW04NVg0aXRUYUxfZWVqeDdBZVNxQkUzODZGdGt5anVzT0VlRzJzRGRmOWJyLWM2TmJaSG4zSDlXbjNhSzNhanpFamZLSVdzZ3NHVmhHXzEwOHJoc2ZwdlpMRlNFd3NiWTZsZ2UyLWhsemktSUEtdUlQUjFxS1Q5Q0VCWHltV3A0TDR1WEJqTW5CNksxa3dMTXAzZUNwbUtsN3VEYW1lYw?oc=5",
+      "fingerprint": "b30288ef9e7c0031",
+      "rejected_at": "2027-01-01T13:07:15.275352+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWlFBcm95Z1d6UDBiaWYzRjhWMzVLSEIyTXlqdUZyLWxFUG51ZVNJcmZfejJWTWJpN05ldUVtWW10YkhDY2RINjZvNjV3VHRMMzQ1aVNXVGdFeWRBYmpIY1hFWmo4VnV3QU5zczhTdGV5WWJGYnpSWXJoZGZTN0twazkwZU1Kcl9ZdDNhZjF2bjA2bWZFNDRRRnUyUUNHLXctNG84?oc=5",
+      "fingerprint": "bbaf08450ee209f0",
+      "rejected_at": "2027-01-01T13:07:15.275446+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTFZFWjJObkZsZVRlanBEM09ZUjY1Z1ltLWhET3Y1bmtlaVZXVFpLMFk1MVhkRUlnSzNwQng0UlJuXzRXR2VWYlRDNVNSbnFqQmF6TTVPemtNQVJLZTl2WFBrbTJYNW1heXkzRlM0Z25tNEZodjVfNnFId2dQQjMydVJfWU9pYWRuaXphZFpCVW1ZTTlYN1ZXYVJ4dENobnJrRThZUzlNOEJSaHFqUlNrbmZMZmxKd283N0ppNzN3UjJpYmtDdzhpdA?oc=5",
+      "fingerprint": "47856d682b8c48bf",
+      "rejected_at": "2027-01-01T13:07:15.275526+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbk5tOFVhSHdsSmd2LVlsOGRUbDU3NVF1YWNVT0hOcnlrUkRxUE11VDVvLS1WYzRBNEl2V0NrVlJ3QnlBdXM1UXh2RENCN3d5Q3F1X25jeG05V0N3WDlweEJMT1lGaEdlSDNsbktTcUxGdFZOeVotd3E5ekViRWFrYWpyc290QWV3andaeG9pb1I5VUxic0IzZEZMbzRmdDZVSHFlbjZwQ1J0ZENtNnc?oc=5",
+      "fingerprint": "01771752f116fec5",
+      "rejected_at": "2027-01-01T13:07:15.275621+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYmlKU2pxb3o3R1NPZWhKTEJranktVHJXN2wtUjNTQUZJYWNxcEZXWW80cUZETTdGb01YX1BkQ2QxbkZWMjJFT1hHSXlkYm5tYWNzd25ITm1mdFNIUjRzYW16d1dvbERObnpiUDRyd3Y4R3U3R3E4NDJSeXZmVVNMVTBGRHBmemxB?oc=5",
+      "fingerprint": "5e39f1edcb5d77ad",
+      "rejected_at": "2027-01-01T13:07:15.275699+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOeW9TTWg0X0U5X3RUUHVWanZMdER6YnR5NEUzNEVUZ05VMVR6dFhjUFEtVWl3RUZ4bHJ1OE1QQ0ozMUVyTzZhaElFLUlRR09ZM0M4c0RhV3JlcFZYU2dPank0QllFR1VVZGEzeFlEUG9Kc2VnWWZMdVdHdTNxaWZGQWk1LXFIaXRiLV9VdGFGYm55WEVuYzcxbTdWRkYxcWRxVG5iQVdlV2hmVGszN2dSNEFkbUxZSFJJX2Rnc3RUQ0pILWpiZW94UjZEVnFFM1c2b3J5d0tyVm1WVGZsd0I5akNlSnlBVk84ZTBnMjBFMGN1dUNOZnBkNE1fQVJPT1RFSzc5T3RDVHRkRXRPMm5Mc1FPRQ?oc=5",
+      "fingerprint": "499dd0d5a841681a",
+      "rejected_at": "2027-01-01T13:07:15.275774+07:00",
       "scope": "all",
       "ttl_hours": 36
     }
