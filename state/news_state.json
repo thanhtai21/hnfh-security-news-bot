@@ -1,8 +1,7 @@
 {
   "version": 1,
-  "last_run": "2027-01-02T05:06:06.625825+07:00",
+  "last_run": "2027-01-02T06:34:02.818714+07:00",
   "daily_posts": {
-    "2026-12-03": 2,
     "2026-12-04": 2,
     "2026-12-05": 2,
     "2026-12-06": 2,
@@ -31,7 +30,8 @@
     "2026-12-29": 1,
     "2026-12-30": 1,
     "2026-12-31": 1,
-    "2027-01-01": 2
+    "2027-01-01": 2,
+    "2027-01-02": 1
   },
   "daily_hot_posts": {
     "2026-12-01": 2,
@@ -3422,51 +3422,27 @@
       "posted_at": "2027-01-02T01:06:57.859939+07:00",
       "kind": "hot",
       "keys": []
+    },
+    {
+      "title": "Crypto.com Warns Exchange Customers Of Transaction Data Exposure Following ScyllaDB Cloud Breach",
+      "link": "https://smbtech.au/news/crypto-com-warns-exchange-customers-of-transaction-data-exposure-following-scylladb-cloud-breach/",
+      "source": "GNews EN Microsoft",
+      "score": 50,
+      "fingerprint": "608564d20c2bace3",
+      "day": "2027-01-02",
+      "posted_at": "2027-01-02T06:34:02.817883+07:00",
+      "kind": "normal",
+      "keys": [
+        "exchange",
+        "exposure",
+        "following",
+        "scylladb",
+        "smbtech",
+        "transaction"
+      ]
     }
   ],
   "ai_rejected": [
-    {
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdm1EU05kWmNtdkhkVVRjWk5TbktOd3NqckdSckROYWFOaFdFRThnTWlWQzRtQVVoeXNoNmFTT19US1h3X0hmSVlSWjhlY3ZUdEhCR2RXLW9wNkJ1SUdQUHhMLUFNUWJXYkx2ZjFndE1SZUxuZy1aemZpOG1rTHhWNTJlMHdIMFRYTGQwaG8yYk8zTHFkNHRiWm9JWW9VSmstNzBNQTNjVzJyaG5sbG9Bcg?oc=5",
-      "fingerprint": "860382a3f0d530dc",
-      "rejected_at": "2026-12-31T17:06:43.826703+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbEhQcHBYOGlKR0pURFlQLThVOFNBbE9yT0xWUWFKLWdLcGk3YUtfcWwxcm5XRUZyOERiaUtEay01b214Y3A4QkFYbm9ESFo5TXJRaHpVNFRnNDR0RktjdzVPOVVBcWNaalFMWEhxOW9oNkJWbWlFNDF2bGljNzdSZ2FkZkdWdTREbGhSX3MzYUFubVV1bU5NcTB2RVBCaHdhMUEzZ3kwTGNZaHozcVUxYTA1dlprNjR3c2FPd3pwczVaOXVzdm43RmNYVm5EOGZsUTdxQQ?oc=5",
-      "fingerprint": "c088f508843b07a8",
-      "rejected_at": "2026-12-31T17:06:43.826788+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdDR6QU9TMFZBVlB5cHJLLXE5NDU5MjZkTTFCdGpYQUdNUm1kS0pwZlg2Njdic1ZYVnRSOG1KRVV4UFRGRHRwV3p0SXNQT3l1NFZwcXVrVWRwelEtUmFCUkYzSDdROVBuNlIta2dFWTBvZ0I0Z21BNlg1X2cyaDdKa1Fja29uc00xbTYwOG5NVQ?oc=5",
-      "fingerprint": "c0a7fedcbf75d710",
-      "rejected_at": "2026-12-31T17:06:43.826855+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWkJ3Y19pSF9HT3YwdjB5OG0yVGNFcVhDWkdUTjNFQVJHRGZwQjJkZF9IenphOXk4RkpHN3kwVTdkUkRVeEhsWXhHOWxYU0FkcDBidnNocFhmemZmR3JBX2VmbVQ5UkFtMWpNY3VHWFBnSnA5ckdldTZjUTRvWjY5TmRLT3VIalhIUFVicGZyZlpleWNyMFo4Tmh6ZGZPRjdtQUE3YzlvdjhXZHR5QUEyT3Q4M0dLX2FUclBlRzhnVkpzSTZaZ2tyS0hiQXBoMFNrYUZEUVgyM1BaQQ?oc=5",
-      "fingerprint": "af4a83b50e67f243",
-      "rejected_at": "2026-12-31T17:06:43.826915+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9EWjlQUEkyejRXSnBIWmRXTEhjQm40REQ4RGtJaGZFbTBROUVJU0xKcng4alhPOEVLSTFpYm1OQjBQMTZSak5QTk1vdS1IMkFVTm5ZTTNfdHdWODAxX2xWTXFBVUs5RFpXTk5kLVA1NUFNQjRMZjRXWC1LblJsQQ?oc=5",
-      "fingerprint": "e5f2ca9724f9476f",
-      "rejected_at": "2026-12-31T17:06:43.826965+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://thecyberexpress.com/rbi-regulated-entities-cyber-incidents-2026/",
-      "fingerprint": "d93904db4107d67b",
-      "rejected_at": "2026-12-31T17:06:43.827022+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
     {
       "link": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
       "fingerprint": "961ec53026c58aee",
@@ -3718,6 +3694,69 @@
       "rejected_at": "2027-01-02T05:06:06.625640+07:00",
       "scope": "all",
       "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zYUtjVnJLd2tieHhVb21lSFRxWkVXR3hvcFRIeW85RkZfTkJOUGZSRWF2VEVpb294TXZzdEM5TmU4WVI0bnE1TGxlbEhoVkc4ZUh6WWZ1bjMxWXRaLXpFXy1ieVF0eDdJQkI0RFpKSHNIdkF6Y0E?oc=5",
+      "fingerprint": "46a249d38d344145",
+      "rejected_at": "2027-01-02T06:34:02.818118+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPcjlUY1VrZjNKU211VTNiWmdSd1ROODE1THg2QWd3RGkwSG1ObXMxZEMyRWF3d1JCbE5vN2xFT21MV1paZGpvQ2lCNnQ2RVRUOEVhZk85MjVFSTdDVjdyVy1STG94cnhhR3Y5SU5sd0Z4UUk1WFRUYkFUN2VINklTUkt2X1BtS2JrdUVhRFEtWjB0VVVIZ1MyMDNGSnpUdllfdEhxR3NzdXYzaWdUV2hpVjdEWHJ4S3RuTm9oS3ctclFEVi1hLVhZcmt5MDZrbDFnZUpHNmNEdWQ4WWoyTEJHQWl2VnNGd3gwYmQ1NUtmNXVwb2IyM2FqY1hkU0d1U0JlbkFDUWVHZjh0Nl9pbnVCSEFob2JJc2duUUZXUzJFZHFqZVk?oc=5",
+      "fingerprint": "a51f50783f505278",
+      "rejected_at": "2027-01-02T06:34:02.818202+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNzNkb3ROSFJTQUt4WjJSUVVvbWF0N0JZLXZsTzhMTi1lU2Y1ODI0aHFobDRMSmk1dkhiZ0YwQldEWmltYTVVaml5bTZ2bURTM3BYdHNKZndoaTgzRDZaYlFhZVlzbDNaVDJtU1AtYlpITE1RREkzdWdhSlFIQjgwN3BMVFFUcllRQnJKdFRxY0xiaHVDNmVOeWNWUmFBWEo5MVE?oc=5",
+      "fingerprint": "a10212c52878b021",
+      "rejected_at": "2027-01-02T06:34:02.818266+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPclprWE5tYUtyYXM3UU00c0FSMWZiTjlLUllWTUtfQ3k2c1NYTE5QVVBVMzFzZkNLOE1GNTFRRXllZVktWVNxaUxHZEt0VnJ3LTFhYS11NVRFT0lhNllQeWtBQzZRV3dNRTFkWEUxdW9tTTRCaFF5THlUNVdIM25wZDNNZ2piMWE1YnVjTWVQajF1Zw?oc=5",
+      "fingerprint": "d1c1a8030c83ee3b",
+      "rejected_at": "2027-01-02T06:34:02.818341+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPaUQtby0yY3piaklEMWV1bkVKRWNvWVlCYm5QWmVGVUd6ejZiM0ZLOVk0cTJTaHlIZ1pkY1RVRFZxd000dzRVQTNuTWlsSDBzbTRmc0Y5TVhEOHdKTmU5TmxiYTBWaFA2dnEyX1Vhc1J2RGlnTnNTbm9oTE1qUXhuTDQwVmxRZ2hTc2ZLdktFMHZsd0FqUWs1OXlmMllmMV9XWWlUWEVBWEdLaG5UNy12Um5nYmJiOEQxVUJOTmRZZDdsbURrQmFqbVFlM0ppUUtUTEdEc3d1WTkxZm5JXy13WUQ3alBPckYxX3lZSmVZRHREd3c?oc=5",
+      "fingerprint": "295a421beccb107c",
+      "rejected_at": "2027-01-02T06:34:02.818398+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWmxvYmEzZVF3QmE0N3FnUWxJR2lrTVN6NWpNcUNYLXc0MGVOVjcwT08wb21YQlhmNVVSd25GMmg2TTNzMmFIbUt6N1NZdndvM21RSTJ4dHhPYTh1cElQSUZ1YVlkNm1JMElvQmh0T1JncnluZFQ1d0hTNVdpak9qYTVMbk1idGZqaHp5c1EwSFdodw?oc=5",
+      "fingerprint": "781fc321dd3a6c1f",
+      "rejected_at": "2027-01-02T06:34:02.818452+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTlFPZmtLWUs1eG1RUVpYNnNWZzlHcmNKcHpNb3dIbXpMbGNxMEtVRlZTWDNYTWJUSjJqdzdPeWxnQm5uc1lQaElLcXh4b2lwTmVVRXVDbU10M2g5UUp2eW12VjVpbHktNVV3enVISnZhbDVGdmZQdmV4aWtwU2R5cjFjbw?oc=5",
+      "fingerprint": "a3233ddb1387f553",
+      "rejected_at": "2027-01-02T06:34:02.818511+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOY0NfeFo4eFlVdHpFYVZLNlZxVGRwRW1IUmlnWS1GTWVlZHZjR2dQZ3k1TFRPbDE4eE5rR0IwZEFFUDVWQUJVWVRmQ2pucDhpaU5YeXdFOWJLU0lHWHF0eGQ0bF9VcHNBLTFKb0VVTTJLVE9Ma3dTSGFOc3hvaFd1V3pVTkQwUkt2WVV6TUVPbEtiTWtWT0xuSXNpTDNncjc2cDM4MWEwRkVVcnUwMmJzeEhqWkY5a05qMDU4QTI4bXlEWFZma1A0bzN3?oc=5",
+      "fingerprint": "ef3c907393dc0399",
+      "rejected_at": "2027-01-02T06:34:02.818568+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLWdVM29zeEtkbmRfOVhtMzdhaTdFMFEzbGxwQnVsUi00ZTdDalRlZGthRHJic3VBYVNkUmI5T25IbDhOT1laTFZvdDZzZEw0ZlpIWnRON3pBaXlGVC1hbFY3bVRuOG56azIweElXRkFqUDR4ZFNNNjlraFJaVEVDVlpzZWpjVDBEOXAwb0c1SWJidUJwbjhMb2Z2WWxSSTY4T1RKQWE3TjFGWEpQaXc?oc=5",
+      "fingerprint": "a8a1219bf15d7983",
+      "rejected_at": "2027-01-02T06:34:02.818624+07:00",
+      "scope": "all",
+      "ttl_hours": 36
     }
   ]
 }
