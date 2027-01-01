@@ -1,8 +1,7 @@
 {
   "version": 1,
-  "last_run": "2027-01-01T07:05:23.626333+07:00",
+  "last_run": "2027-01-01T09:07:23.698285+07:00",
   "daily_posts": {
-    "2026-12-02": 2,
     "2026-12-03": 2,
     "2026-12-04": 2,
     "2026-12-05": 2,
@@ -31,7 +30,8 @@
     "2026-12-28": 2,
     "2026-12-29": 1,
     "2026-12-30": 1,
-    "2026-12-31": 1
+    "2026-12-31": 1,
+    "2027-01-01": 1
   },
   "daily_hot_posts": {
     "2026-11-30": 1,
@@ -3381,6 +3381,22 @@
       "posted_at": "2027-01-01T05:06:17.310175+07:00",
       "kind": "hot",
       "keys": []
+    },
+    {
+      "title": "Google Bị Tấn Công Mạng, Tin Tặc Đánh Cắp Mã Nguồn Của 2 Mô Hình Trí Tuệ Nhân Tạo Gemini",
+      "link": "https://littlesaigontv.com/google-bi-tan-cong-mang-tin-tac-danh-cap-ma-nguon-cua-2-mo-hinh-tri-tue-nhan-tao-gemini/",
+      "source": "GNews VN Tan cong mang",
+      "score": 77,
+      "fingerprint": "d7a1db359c985443",
+      "day": "2027-01-01",
+      "posted_at": "2027-01-01T09:07:23.697157+07:00",
+      "kind": "normal",
+      "keys": [
+        "gemini",
+        "little",
+        "saigon",
+        "@google"
+      ]
     }
   ],
   "ai_rejected": [
@@ -3691,6 +3707,90 @@
       "rejected_at": "2027-01-01T05:06:17.310510+07:00",
       "scope": "hot_only",
       "ttl_hours": 6
+    },
+    {
+      "link": "https://tuoitre.vn/sinh-vien-lam-ung-dung-ai-giup-ngu-dan-ghi-nhat-ky-bang-giong-noi-nhan-tai-tro-150-trieu-dong-100261231141659854.htm",
+      "fingerprint": "073f988fa39bcb7a",
+      "rejected_at": "2027-01-01T09:07:23.697423+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNZUhMREs4SE9KUVFhbjAzdzFKNGYzX2NSWUpGS2Fvd3RQRlBpQ2xvVVplSEkzNWhBamlROXhqMDdZeHl5V2JWWVFHSjBoZTdSOHA0dksxUTFZX2h5MkZiUzJFNnktS2s5UmNNb3h1bkhpaU94eUVWSzhCQ1lwdkUwTGxPNUltZmY3SzRJWm1LYjhoT05wUDZHYjNveUJQWXJzQms1dFN6eTJxMnZfMmxmOUxiSURsVFlKUlhiZGY0OVFFTThiNlpZOXBoQzNFNkFBdU53RExJWG9BUUZXOTVzNTk0SEtXLUw4amF3RUJtOC1DcXJhOW5JWUNiaWctZklnaW1CWkxZd3FDNVN0SUEyNFQzZW4yNFU4ZFBOVERhdVk?oc=5",
+      "fingerprint": "61bfe193db079267",
+      "rejected_at": "2027-01-01T09:07:23.697543+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "fingerprint": "794530920436e49f",
+      "rejected_at": "2027-01-01T09:07:23.697614+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+      "fingerprint": "961ec53026c58aee",
+      "rejected_at": "2027-01-01T09:07:23.697677+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+      "fingerprint": "c4c2dd9c5c8db242",
+      "rejected_at": "2027-01-01T09:07:23.697744+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "fingerprint": "d2e116d3d6c2bc25",
+      "rejected_at": "2027-01-01T09:07:23.697806+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087",
+      "fingerprint": "f7f64a9eddf82cb1",
+      "rejected_at": "2027-01-01T09:07:23.697871+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOHlwd2p6WWVTUVhTWGNGeEF6VEdVQnJtWkk5WTFYRzVkN013dFdaMl91VVNGMTFpcFJMaFpPLVp6QW1OUHNHQzZadkNlVTgzaXloWkNyUXNpVkhRZ2Qxdkd1U0tXOTlHOEtlY2YycWhFdEIzRm1sSlFzeHlfSmZoVWQ5TlJFSzE5WXpGV0dTMW1KMkVRek1sMU4zOE9XeUlzMTVTYmhjWQ?oc=5",
+      "fingerprint": "a25067bb59f63c7f",
+      "rejected_at": "2027-01-01T09:07:23.697937+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdXhPN08xSUE4ekZqbzFMNm43Z1k0cXhITlAyV25VVS0wcl8weG9hNlNLWnJPa2dTak0wT3NnNXJVdFZCd1RZb0tNNmF4ZU9qYS1heDFZRVEtalY2dG5sblpZOFYtbEZGd0ZJT1hnN1I1SldXYkxmRF9IQ1puaE5XbTNEUHhUTDFUb19Bd2pkMzVrTzYxSjNHbVg1d2NVVVU?oc=5",
+      "fingerprint": "92cecc70ea99f131",
+      "rejected_at": "2027-01-01T09:07:23.698002+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONk1lc054Tmt6RVBTN2JUcWlWcEJZNnJ0Z1ZkMzJQXzgweTVpa3cydU1nVkd1X0lDRWVnc2VMUVJHbEdIVzhZX2RJT2Jmc2tTUjZFa014aXoyRGJyLXFzbXdxYTJITnZFZmNVQU4yZnpESDFkMFFGWFFOUHJOVk1Cd2k4QWRCbEtDakhsRjB5TmZJMGpsLV9Ndk04TXhLVHMxNXFESHlmOTAxTE9tRDlV?oc=5",
+      "fingerprint": "230ac91f00e63196",
+      "rejected_at": "2027-01-01T09:07:23.698062+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT3BobUplbFZpUlZSbnBLakEwM1hhZWxsN2dzd3M4R2k2aVZ3bGlJU0R5M0I0cUlDZUtmX2prOGtBOE1pMGU5c1pZSmRoZ1FaeDBIOGFreG4tRm9iZ3BkeFdsbHFiZnlnR2kzd0FhWmNrZUNVd1dkeUtQNDRpTXVSRHhJaHVoQUJxaVlmOVQ1WVdYRGQxOE9fVlNubkJPSHhXZlhadkdXdDBPVFN5ak5wbkoxTWV1RmZsQkVN?oc=5",
+      "fingerprint": "c3dcb20270b3afff",
+      "rejected_at": "2027-01-01T09:07:23.698122+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZElGaldSQlVrR1F5Q2piUDVJaWEyVUVvaS1Mb1pqc201UmpzNGlwYUhGMHBPR3lHaEt3cUhZbkxlUm1KaUNSbUN5Q18wdGdGakttVDRFbU9XRnEyQk5DUTR0MnlhekJyNVRQTGs0dWxpR3M4MGVhdTVuVkF2bEVrZW5vQ1BFdUhUdzZLSFJwUTBfblVWaVhkazdBVVQ1RmI2bFZUWVpZX1pCMzQ5VWhkR1h0T0cwX1dFMC1hVzh2OVFIZUJKeGgtWG8xMjIxSlJMX2tESGN1U1ZwamUzZFZoQ1pCY2FJQ0FHZWdzRm40LXFrLVl4QjRmWE5n?oc=5",
+      "fingerprint": "85c330274d113119",
+      "rejected_at": "2027-01-01T09:07:23.698184+07:00",
+      "scope": "all",
+      "ttl_hours": 36
     }
   ]
 }
