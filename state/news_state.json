@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2027-01-01T23:05:48.541660+07:00",
+  "last_run": "2027-01-01T23:39:10.968615+07:00",
   "daily_posts": {
     "2026-12-03": 2,
     "2026-12-04": 2,
@@ -3414,62 +3414,6 @@
     }
   ],
   "ai_rejected": [
-    {
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1pZS1BNUJQYjBjaEJiamJneWRXbTN2VWRpelk0TnhFbkpJclNxRVZNR2QxNHFsR3hjUjdR?oc=5",
-      "fingerprint": "33cba8c8198197bc",
-      "rejected_at": "2026-12-31T11:08:01.669634+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZE5EY3NJVmJwSmNWb2h5SE1ldHUtbS1SU2UzczFBMTJqdWM3ZTVYSnBCdXhwTjFZRklyUENaSXNheEhnUnEtQjRZd01PLUdvekhvdVVyTTdMOEdnbFJHbTF6T1R0SGdXRUo0bThtMkNBUVVwd1hyR29oSWFCZ1FHNEdvOTZFMFlhSVFMTTNyaWQ3MnFjSEx6T0V0ZUVBNjNL?oc=5",
-      "fingerprint": "d2da2fee00ab1b49",
-      "rejected_at": "2026-12-31T11:08:01.669690+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVUE4M3E1M1Rjc0RwYWRXbkxWSExTTlBXWlZtLXY0MW04VkFLdkJCNURVVGhpREM1Q0F3UEJIRks4MlFwaWlYRFI4UENmR0VwckVBMUtaUHJXaTlZRl9XdEt6dVM2R24wNlhYWHRTc1pweVRGYTFqTEl2dWRiS0FmZGFTa09HQUM0NDlXb2pRSDVnbWs4LWpxS0k1eDhZeldfUzhIWkFoRmVLSVRkTVZubmZPOGtHQQ?oc=5",
-      "fingerprint": "9c466d4e022c6df5",
-      "rejected_at": "2026-12-31T11:08:01.669735+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRmpsa0ZEbkgxWFhEMDZKWlJKU1BmbGJwX0J1R2pxU2ZaanFfOFU0V29wR3R6eElkNUtiZHJiTUJBdEZCeExNVkdtUXgwdzFJMEFZLTJEXzN2akg0WFNQLTFyN29nXzN1TlRIQ1k4dHRHdGhnMWprV3FSWGR4RzdldEtvVGM2WGlaLTNTdWJ6VUR4eE03ZzlVYWFZZXJMNG1acWZ3VDdpRQ?oc=5",
-      "fingerprint": "fde30b6326a9aae1",
-      "rejected_at": "2026-12-31T11:08:01.669777+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbl9EVERZNHdlOFFtaGRSUEFPM1Zwak5NeEc0UDJ6dHZlTWtONUR2LW5pclkxRXNtWUhveWtTYmE4SFFtbkdrYXJRMDdxX0h3THpjaTM1NFVqVndvX3JJeS1iM1pqS0g0aTdzbEp1LWkyMFVFeEdjVXFoSndlWlJfTUxvQVNBZUVqd2pDLWVDbHZwNkQwdHpycXNWRVhEVnRSSTl4b0ItLWxkRW85MmZXdF9TbHExZUw0cUF6S05iR2p4TGpKM1N6VUxiQktoZGVBbDBtTVdYZExNWk0?oc=5",
-      "fingerprint": "8dec0581fb3fae2f",
-      "rejected_at": "2026-12-31T11:08:01.669819+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zRWc2Y19WSkdSNUk4UmFWM0FuOUI4QU1LNFFTdnNIekhWdjduaWpOc0JsbU90OFhucEFfNlFCUHRaTFBnbXBqUFpQUWFRMmprZlY4dm1UeUp3RXVQb29GX01VNlo4dGJBWTNv?oc=5",
-      "fingerprint": "a1c753a680fd9ac0",
-      "rejected_at": "2026-12-31T11:08:01.669862+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT0lYaHdZOUd6SUs3UGNoVlFNSXBtdFdjdUhhdGlfVHE2a1VzbW9JSnFSWGJjLTNyNE1uN2t1TVZUMzM2dEtZUl9NRkNwQXkwTy0xRHFfQVkxQ1lUVlU0SjlRU0t4alZZNURPZVlLajlKd3Blak1LR2thRlR6dVBaNkpySGNNRTVMODlJWjhYRWtzaDI1Rk5GTXhsN2xtSmlYa213QXZDdDltVHJjVTJrLVlOYV9FQdIBuwFBVV95cUxOTmVCZGRKT3UwNVVVQ3lyMjczRm4wTEdYdmhKV2RzbzZBUGp1aXRwYXlSWWVKcTVYRzBMbWpDdHZtcjNZcFktS0xFbmZUdDUxX1huRTAyYXBIaUxVajZPcTRLY2lNOVM3Y0g4amliRER4WHBJdGg2YU1CRnAzZVFOSERGVFh4TThqcU8ybE1BNkVXZGFUQ044dXBnSGdnYUlLeDRUS1NoNUx0QU9wQlhiSkNIaFY2QVV6cGpj?oc=5",
-      "fingerprint": "922eac5258cfdc0c",
-      "rejected_at": "2026-12-31T11:08:01.669903+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPU1B2cWVJdkR6NlNDTXJzTXE2ajZqb2lrdVNjWl9pTTgwT3A3XzkyWWh4OHZJOFlBN2w4c3dUMkwwTVdKNWxOcG1yUU5sVlIyVE9Pb3BhdHhCSXRubUtEakFrRTBtY0d2eUM3cGx1M0dKNTVqVmg2c3VyRkxNdGdPcUpYMndHUEFYMXZnbkNKWQ?oc=5",
-      "fingerprint": "48c15a765b0a8f82",
-      "rejected_at": "2026-12-31T11:08:01.669944+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
     {
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY1ZnNC1jcjJQVWR6WllNYV8yb2V0QnJNQVcyREZNUllXOUszaHhHN3RVMUxsNjdQOW1TVm1aMndIT2hrTzFkOHo1TGRhcUR4cHQ4Tjc2Qjc5aWc3cFlRaGhUWmV0ZzlKNlQyNUJMU1lGcmk4MVpnX25HS1J5LTNxNC05YTNLbFNuOUJiR1l1V1ZvTEtiU25hSmEwc2kyUTJlRDE0?oc=5",
       "fingerprint": "a14d936a7bb675b6",
