@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2027-01-01T13:07:15.275895+07:00",
+  "last_run": "2027-01-01T13:48:08.983105+07:00",
   "daily_posts": {
     "2026-12-03": 2,
     "2026-12-04": 2,
@@ -3824,6 +3824,76 @@
       "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOeW9TTWg0X0U5X3RUUHVWanZMdER6YnR5NEUzNEVUZ05VMVR6dFhjUFEtVWl3RUZ4bHJ1OE1QQ0ozMUVyTzZhaElFLUlRR09ZM0M4c0RhV3JlcFZYU2dPank0QllFR1VVZGEzeFlEUG9Kc2VnWWZMdVdHdTNxaWZGQWk1LXFIaXRiLV9VdGFGYm55WEVuYzcxbTdWRkYxcWRxVG5iQVdlV2hmVGszN2dSNEFkbUxZSFJJX2Rnc3RUQ0pILWpiZW94UjZEVnFFM1c2b3J5d0tyVm1WVGZsd0I5akNlSnlBVk84ZTBnMjBFMGN1dUNOZnBkNE1fQVJPT1RFSzc5T3RDVHRkRXRPMm5Mc1FPRQ?oc=5",
       "fingerprint": "499dd0d5a841681a",
       "rejected_at": "2027-01-01T13:07:15.275774+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0R2k0TG1RWmp5QnUxNkpsa3BqQ2dMQ1JNUVBqcGNFNW5mYmlNWGhmVFd6SndfemUtLWJjX2lKOTB5SXp0R2pfd19jMmVKX1UxLVFTN1g4X2VBNWQxNW92ZkZhTWJjTXdtX0RHQVlDQnkydW0zQ0pJWV9R?oc=5",
+      "fingerprint": "44b4be6186182456",
+      "rejected_at": "2027-01-01T13:48:08.982690+07:00",
+      "scope": "all",
+      "ttl_hours": 6
+    },
+    {
+      "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "fingerprint": "9e455242f0ae7deb",
+      "rejected_at": "2027-01-01T13:48:08.982811+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+      "fingerprint": "6b0b07e48832883d",
+      "rejected_at": "2027-01-01T13:48:08.982847+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeHpGOGFUcm43RjdMc0Y1ck8wVDZmNHNCMGdRYXdkc2xranhJVVFwZDlGVnBQcUxOT0lIbFdtQWNGR1ZRcTltTzdrUHllZ18ySjd5emVVSGdDMnprSmFuQ0ZSVVB2dVQwcjA0NExRVUNUN1k1dmpGVF9qRG9CXzVEemo4RjNLbl94aHpWSWZQUUJFcS1jam5OVF9FZ0hHTXRraHdjTS1WYw?oc=5",
+      "fingerprint": "73dc5e9423aa33d3",
+      "rejected_at": "2027-01-01T13:48:08.982877+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVGlKTGZBemFuWDFtRjBVM05uZHlFNFJxT2RjdkJfUjNzaTFDZjh3VzZ4Z3ZJNjY0Y0VlMEhDRF8zRXl6SWFNQ2VKX1dFYU90OHdqdkNWcWlvRW42d21jcjJZeUhsWkRnZU10UWNwVXZzOUYtRWllNXE0Z01KS09XS3lFYTVyY3hHdVJmYUtMYy1GeHExS3VScmlGNHhpRkpqTDZuVkZVRDQwd2FqZWR1dkNUWExpR2tleVg3SFBuVUQtdmV0S2V6NXh4RmJEeUt1OUE?oc=5",
+      "fingerprint": "e46e4f2e9171e890",
+      "rejected_at": "2027-01-01T13:48:08.982907+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV1NwWU05YWY0R00tTmR3YTBhU0Z4NUVyb2Jtclh4YU1Vb1lwbk5HX1VNeTkzOHVOQW92RjdsSzNCOVpHWHhVSEFoQkNPbXJzaXVnbkgtTDVtT2M1bE9OcXl3bVZUcXo5MkdxbkZfRV92TEpiYk9nUEFBdXVuNEJESFRMQTRWTENGc3FkS1E4eUVsYjNB?oc=5",
+      "fingerprint": "7a2c27b9896b4075",
+      "rejected_at": "2027-01-01T13:48:08.982935+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPM05PQTVqcjcwOGVJcWJMbGZZWHp6cHdmY2I3VllRVncyVmoyMkhxNTR3VE9ZOUJtUVctMXdYTHhPejRGeXpJWHpmZnJ1UDdxSDJvem5xczQzNDVGZUk4RUlablNib3dXZzMzN0lpTDg5SXY4VWpJMkVSWFdGU2RMS21xRDA1d2d6OFZFU081cWdCRUNTWlRJNHFOcWhDYUFfZWY4WERDc3VIQnZWNmV2NkYxZFoyV0l1TnVQa0pUX0xOUWR6blkwZw?oc=5",
+      "fingerprint": "2d095a519bd9a919",
+      "rejected_at": "2027-01-01T13:48:08.982963+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPalNvVE5BREpzaFRuTnhvc2RSR2V1anB4cmV0R0RQWko3Rl9FcjJYREJfa3JMSy0yWWlndXJNZU9sR3RVcXI4V3VaMUg1MlZGc2JMb2IweEdIWlhnaGJZUGNhM2hxeVJUYjc4RUZUMlZxdDg0ZWU2M2g1dzgxRWo2dnY5U2Z1bVlmT254Q3VXb3pjdTMtcUhMSFJWTWVIUVVIeEg1SXNxZUJtU2hEcU9TbE8yMXBrZm9FdTk0THN2RjhSVGxD?oc=5",
+      "fingerprint": "5b5aa376751a5da7",
+      "rejected_at": "2027-01-01T13:48:08.982996+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZmJJcW1FaWp0SmtQbW9NcDNaSThycldsUVhfU2Jhamc3cXl5Y1NubXVXT1pYZXlDWmJyT0lOYk03Z1c1NkdmSy1xVjRkZGdnbFQzclJhcmtYaXhtUUNBOEhGbGxRUjhxV0pxOXM0XzlTWGVPaG5LMm8wbWo5ZXo3bm8zY1A4MHdxZFptR25Cblc4WjV1eURtbjJmN2ZESDVIQ2c5amRR?oc=5",
+      "fingerprint": "db03b7624ecdf44e",
+      "rejected_at": "2027-01-01T13:48:08.983027+07:00",
+      "scope": "all",
+      "ttl_hours": 36
+    },
+    {
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcEFVOUx5WmNhb2R3bk8zN1lZQ1R0dVZRNEJJTjVUTjRoSzktS3hybGFNX3ZHRl9jZlZmRmxEZG9JdUFrS2ZISHZ1ZW9QeWtfWjJTZjJfczJ0NmhHb0dqenR5c19UdHMwaDhzSjRib01WSHFlakszaUhuUnRwMzNSak42VV9kamRCdTQxcVo3TG5XTHVlWG5GaTV4MjV2MXFtZ25CM3dXTXd4SDJDZVJMeG9sdy1DNzEx?oc=5",
+      "fingerprint": "0c8c0c107b507f84",
+      "rejected_at": "2027-01-01T13:48:08.983059+07:00",
       "scope": "all",
       "ttl_hours": 36
     }
