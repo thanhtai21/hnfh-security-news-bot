@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2027-01-02T01:06:57.860315+07:00",
+  "last_run": "2027-01-02T03:05:27.085287+07:00",
   "daily_posts": {
     "2026-12-03": 2,
     "2026-12-04": 2,
@@ -3425,76 +3425,6 @@
     }
   ],
   "ai_rejected": [
-    {
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY1ZnNC1jcjJQVWR6WllNYV8yb2V0QnJNQVcyREZNUllXOUszaHhHN3RVMUxsNjdQOW1TVm1aMndIT2hrTzFkOHo1TGRhcUR4cHQ4Tjc2Qjc5aWc3cFlRaGhUWmV0ZzlKNlQyNUJMU1lGcmk4MVpnX25HS1J5LTNxNC05YTNLbFNuOUJiR1l1V1ZvTEtiU25hSmEwc2kyUTJlRDE0?oc=5",
-      "fingerprint": "a14d936a7bb675b6",
-      "rejected_at": "2026-12-31T13:07:39.796792+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZXFfQ0laSllvNmdGRU1PdHdHM1pRNVJEaXdCa3Y1VGJaMXJ6RElWNG11UmZJb2JuczFHZ3VhdkQ4eDdPNU9xckx3b3pvaHB6ZzhFVm9LYzdjbXNYN3JwVzhnR2FTTG0xT0otMEMtYkdQT2JWbzk4RmQ0Zmo3SDZrSVM0NE4xaGUzTnVyTjFjOWtmVWd3NGNweWRkWXNOTjVTVjFZ?oc=5",
-      "fingerprint": "4ea47e811c704773",
-      "rejected_at": "2026-12-31T13:07:39.796866+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://vnexpress.net/cong-cu-ai-dung-sau-loat-vu-tan-cong-mang-toan-cau-5161985.html",
-      "fingerprint": "ad8a73ac632e1c69",
-      "rejected_at": "2026-12-31T13:07:39.796928+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://vnexpress.net/hang-nghin-iphone-dinh-ma-doc-an-tren-logo-5162142.html",
-      "fingerprint": "30de9b7700e8a5bd",
-      "rejected_at": "2026-12-31T13:07:39.796989+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://thecyberexpress.com/zoho-data-breach-sensitive-information/",
-      "fingerprint": "ef12bfabfb7282b6",
-      "rejected_at": "2026-12-31T13:07:39.797048+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQlBFdDZGaW93QWx2bFJfVkdjSE1CckR1YzVjN3FUVzZod2hyM0p6ajltY0lUNU1oS0dqSERUNXVXSTdnRnlNMlVDLWN5dXdHRmZJYktsM2VmQmN0MU9BWk9Ed1NtN1RYLWo4MTY2ZFVsenZFTkNnWDlsTW5tS0VtX01WYmpINGtN?oc=5",
-      "fingerprint": "574633530f0ca293",
-      "rejected_at": "2026-12-31T13:07:39.797110+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX01pX0c2TlN3WUxGMWNydlBVVnRNWU5sZVZuelRiSTlZanRMLUFzUnd5UGZRNk1QbkRualR4NDRJQTlWTk9QbU9VUmFiZVhNOFlKMG1pOWJib2dMRVpFc0dDYWphTFYzdG1pMkJmV1dEYXNreXZQck9YbUhwWGQ1Y2dsR0g?oc=5",
-      "fingerprint": "d63c917b7281c740",
-      "rejected_at": "2026-12-31T13:07:39.797169+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWGVFZTJhck4zdzUwSlU5MHZGdzJsTkNVUzJnU2N1Tnl6NkgzRFBqZ1dxY3hPSFBVMU52X0h2c29XVVFWQ2ROMlBUUGRpaVNYbGJjdU90ejRZWWlGN29pZHdpWXdmdEtPaDlxMUgwQkhTcF9EUkZzQmh4aTA3cnZkRDBJTFVmbFM2NG1YMno5S1VBeFNvNkJyclltN28?oc=5",
-      "fingerprint": "1f3e847a66fc928b",
-      "rejected_at": "2026-12-31T13:07:39.797226+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://thanhnien.vn/ma-doc-windows-moi-vuot-bao-mat-chrome-chiem-doat-tai-khoan-185261230161455009.htm",
-      "fingerprint": "88249fe90b0e6e03",
-      "rejected_at": "2026-12-31T13:07:39.797281+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
-    {
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbGhsTk1lNUs5NFJMNXZ0eFFRdVZQYVRGU0pob2JYTUJtbGhLYzhDMGw3T25OS203QkxQeUxuNWxrYVh4ZHdQQ1FhYWlFNHBXSkNsUHF0Q2lCa1BQckg3b3NENkRXZnRJZUlkNy1EUEdiOGlkdGZaU0tPRkpNMllqa0lMd092ckpSTTRJSEswWHE5RU1tUUNsUXNpd1hnZEVSSjZOdC1R?oc=5",
-      "fingerprint": "0b24a368f654c50e",
-      "rejected_at": "2026-12-31T13:07:39.797332+07:00",
-      "scope": "all",
-      "ttl_hours": 36
-    },
     {
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ0pEOVNZbVdZVFZhcWlBMldPU2xkYWtpVEtTNGo0bUNQMU1waFVvSVJXLVZFa1BHN1k1ZjZDdGZsM1BhN21OXzZLbDljdWpPYnROc0Z3TVZ2TmRUa2t5dEtybkVVSUpxcW13eDFoZTlpTG13VklGbENkYk5KVXpXbUY3SzZyUkdNMWVpXzBGZ3BKdFRyejluVXpPYi1rLVBxT3RGRlRGbWpwRVE1?oc=5",
       "fingerprint": "ca3727f94613d1fa",
